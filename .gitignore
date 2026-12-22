@@ -1,0 +1,8 @@
+work/
+output/
+trial/
+docs/
+samples/
+*.epub
+__pycache__/
+.superpowers/
