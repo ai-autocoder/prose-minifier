@@ -10,47 +10,48 @@ Ask a language model to "summarize this book" and you get a report about the boo
 
 ## What it does to a page
 
-Take this passage from an invented book on running computer systems:
+Take this passage from an invented book on running computer systems. The agent labels every paragraph as a heading, point, example or filler, and every cut needs a reason:
 
-```
-c01.0001 Test the Restore
-c01.0002 Let me start with a question. When did you last think about your backups? If you are like most people, the honest answer is that you would rather not say.
-c01.0003 A backup is only as good as the last time you restored it. The job can report success every night and still write files that nobody can read, and you will not find out until the day you need them.
-c01.0004 It sounds obvious when you say it out loud. And yet it is remarkable how few teams ever do it.
-c01.0005 At a small publisher I worked with, the nightly backup had been green for two years. When a disk failed, they discovered that it had been copying an empty folder since an office move.
-c01.0006 A hospital I visited later had much the same story, with a different folder and a different move.
-c01.0007 So restore one file every month, picked at random, onto a different machine. If that works, you have a backup.
-c01.0008 The lesson is simple: an untested backup is a hope, not a backup.
-```
+| No. | Original paragraph | Label |
+|---|---|---|
+| 0001 | Test the Restore | **Heading** |
+| 0002 | Let me start with a question. When did you last think about your backups? If you are like most people, the honest answer is that you would rather not say. | **Filler**: build-up |
+| 0003 | A backup is only as good as the last time you restored it. The job can report success every night and still write files that nobody can read, and you will not find out until the day you need them. | **Point**: A backup only counts once restored; success reports can hide unreadable files |
+| 0004 | It sounds obvious when you say it out loud. And yet it is remarkable how few teams ever do it. | **Filler**: comments on 0003 |
+| 0005 | At a small publisher I worked with, the nightly backup had been green for two years. When a disk failed, they discovered that it had been copying an empty folder since an office move. | **Example**: Two years of green backups had copied an empty folder |
+| 0006 | A hospital I visited later had much the same story, with a different folder and a different move. | **Filler**: second example of 0003 |
+| 0007 | So restore one file every month, picked at random, onto a different machine. If that works, you have a backup. | **Point**: Restore one random file a month onto a different machine |
+| 0008 | The lesson is simple: an untested backup is a hope, not a backup. | **Filler**: repeats 0003 |
 
-The agent first labels each paragraph as a heading (H), point (P), example (E) or filler (F). Every cut needs a reason:
+Then it writes the short version from the author's own sentences. Each paragraph names the original it covers, so a skipped point gets caught:
 
-```
-c01.0001 H
-c01.0002 F build-up
-c01.0003 P A backup only counts once restored; success reports can hide unreadable files
-c01.0004 F comments on 0003
-c01.0005 E Two years of green backups had copied an empty folder
-c01.0006 F second example of 0003
-c01.0007 P Restore one random file a month onto a different machine
-c01.0008 F repeats 0003
-```
+> `0003` A backup is only as good as the last time you restored it. The job can report success every night and still write files that nobody can read.
+>
+> `0005` At a small publisher I worked with, the nightly backup had been green for two years. When a disk failed, they discovered that it had been copying an empty folder since an office move.
+>
+> `0007` So restore one file every month, picked at random, onto a different machine.
 
-Then it writes the short version from the author's own sentences. Each line names the paragraphs it covers:
-
-```
-[c01.0003] A backup is only as good as the last time you restored it. The job can report success every night and still write files that nobody can read.
-[c01.0005] At a small publisher I worked with, the nightly backup had been green for two years. When a disk failed, they discovered that it had been copying an empty folder since an office move.
-[c01.0007] So restore one file every month, picked at random, onto a different machine.
-```
+175 words became 75.
 
 ## How it works
 
 ```mermaid
-flowchart LR
-    A[Extract] --> B[Mark] --> C[Compare<br>chapters] --> D[Write] --> E{Check}
-    E -- fails --> D
-    E -- passes --> F[Review] --> G[Compare<br>again] --> H[Rebuild] --> I[Report]
+flowchart TB
+    subgraph one [1. Understand the book]
+        direction LR
+        A[Extract] --> B[Mark] --> C[Compare chapters]
+    end
+    subgraph two [2. Write it shorter]
+        direction LR
+        D[Write] --> E{Check}
+        E -- fails --> D
+        E -- passes --> F[Review] --> G[Compare again]
+    end
+    subgraph three [3. Make the new book]
+        direction LR
+        H[Rebuild] --> I[Report]
+    end
+    one --> two --> three
     classDef script fill:#1f6feb,color:#fff,stroke:#1f6feb
     class A,E,H,I script
 ```
