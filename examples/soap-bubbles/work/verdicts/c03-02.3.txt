@@ -1,0 +1,71 @@
+c03.0058.01 OK a small quantity of water, say as much as would go into a nut-shell | a small quantity of water, say as much as would go into a nut-shell
+c03.0058.01 CUT suddenly let it go, what will happen | first of two ways to show that weight deforms the water; the second, on the paraffin, is kept
+c03.0058.02 CUT it will fall down and be dashed against the ground | the obvious outcome of the falling case; the effect of weight is shown by the flat cake on paraffin
+c03.0058.03 OK carefully upon a cake of paraffin wax dusted over with lycopodium which it does not wet | carefully upon a cake of paraffin wax dusted over with lycopodium, which it does not wet
+c03.0058.04 OK will squeeze it against the paraffin and make it spread out into a flat cake | will squeeze it against the paraffin and make it spread out into a flat cake
+c03.0058.04 CUT that which makes it fall if not held | gloss on the word weight, which the reader knows; c03.0061 also defines it as the force pulling liquids towards the earth
+c03.0058.05 OK What would happen if the weight of the drop or the force pulling it downwards could be prevented from acting | What would happen if the weight could be prevented from acting
+c03.0058.06 OK the drop would only feel the effect of the elastic skin | The drop would only feel the effect of the elastic skin
+c03.0058.06 OK to make the surface as small as possible | would try to make the surface as small as possible
+c03.0058.07 OK because in no other way can so small a surface be obtained | because in no other way can so small a surface be obtained
+c03.0058.08 OK the weight which tends to squeeze it out or make it fall would be far less | the weight would be far less
+c03.0058.08 OK would in reality have a greater moulding power, though why I cannot now explain | would in reality have a greater moulding power, though why I cannot now explain
+c03.0058.09 OK by taking a sufficiently small quantity of water the moulding power of the skin would ultimately be able almost entirely to counteract the weight | the skin of a sufficiently small quantity of water to be able almost entirely to counteract the weight
+c03.0058.10 OK a very simple illustration will make it clear | A very simple illustration will make this clear
+c03.0058.10 CUT If you have found any difficulty in following this argument | courtesy to the audience, no condition on the content
+c03.0058.11 OK by folding paper to make this little thing which I hold in my hand | by folding paper to make this little thing which I hold in my hand
+c03.0058.12 OK its power of dispelling cats when it is filled with water and well thrown | its power of dispelling cats when it is filled with water and well thrown
+c03.0058.13 OK large enough to hold about half a pint, is made out of a small piece | large enough to hold about half a pint, is made out of a small piece
+c03.0058.14 OK throw it with your full power, and the strength of the paper skin is sufficient to hold it together until it hits anything | throw it with your full power, and the strength of the paper skin is sufficient to hold it together until it hits anything
+c03.0058.14 CUT when of course it bursts and the water comes out | obvious outcome, implied by "until it hits anything"
+c03.0058.14 CUT You may fill it with water and carry it about | "when it is filled with water and well thrown" already says the box is filled; throwing with full power includes carrying
+c03.0058.15 OK the large one made out of a whole sheet of the *Times* | the large one made out of a whole sheet of the *Times*
+c03.0058.15 CUT is barely able to withstand the weight of the water that it will hold | said again by the next sentence, "only just strong enough to allow of its being filled and carried"
+c03.0058.16 OK only just strong enough to allow of its being filled and carried, and then it may be dropped from a height, but you cannot throw it | only just strong enough to allow of its being filled and carried, and then it may be dropped from a height, but you cannot throw it
+c03.0058.17 OK will not make a large quantity take the shape of a ball, but it will mould a minute drop so perfectly | will not make a large quantity take the shape of a ball, but it will mould a minute drop so perfectly
+c03.0058.18 OK This is most easily seen with quicksilver | This is most easily seen with quicksilver
+c03.0058.19 OK A large quantity rolls about like a flat cake, but the very small drops | A large quantity rolls about like a flat cake, but the very small drops
+c03.0058.19 CUT and so breaking it up | implied by "very small drops obtained by throwing some violently on the table"
+c03.0058.20 OK the same difference in the beads of gold now upon the screen | the same difference in the beads of gold now upon the screen
+c03.0058.21 OK they were melted and then allowed to cool without being disturbed | which were melted and then allowed to cool without being disturbed
+c03.0058.21 CUT They are now solid | follows from beads of gold that were melted and allowed to cool
+c03.0058.22 OK Though the large bead is flattened by its weight, the small one appears perfectly round | Though the large bead is flattened by its weight, the small one appears perfectly round
+c03.0058.23 OK if you dust a little lycopodium on the table | if you dust a little lycopodium on the table
+c03.0058.24 OK water falling will roll itself up into perfect little balls | water falling will roll itself up into perfect little balls
+c03.0058.25 OK on a dusty day if you water the road with a water-pot | on a dusty day if you water the road with a water-pot
+c03.0059.01 OK Fig. 15. | Fig. 15.
+c03.0060.01 OK Fig. 16. | Fig. 16.
+c03.0061.01 OK If it were not for the weight of liquids | If it were not for the weight of liquids
+c03.0061.01 OK large drops would be as perfectly round as small ones | large drops would be as perfectly round as small ones
+c03.0061.02 OK who placed one liquid inside another which is equally heavy | who placed one liquid inside another which is equally heavy
+c03.0061.02 ISSUE and with which it does not mix | - | the second condition of the experiment is gone: the two liquids must not mix, or no ball forms. The short version now asks only for equal weight, and the summary that repeats the condition (c03.0065.04) is left out too
+c03.0061.03 OK a suitable mixture of alcohol and water is just as heavy as oil | a suitable mixture of alcohol and water is just as heavy as oil
+c03.0061.03 OK oil does not either tend to rise or to fall when immersed in such a mixture | oil does not tend either to rise or to fall when immersed in it
+c03.0061.04 OK containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in | containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in
+c03.0061.05 OK it becomes a perfect ball as large as a walnut | it becomes a perfect ball as large as a walnut
+c03.0061.06 OK two or three of these balls of oil all perfectly round | two or three of these balls, all perfectly round
+c03.0061.07 OK the large balls recover their shape slowly, while the small ones become round again much more quickly | the large ones recover their shape slowly, while the small ones become round again much more quickly
+c03.0061.08 OK a very beautiful effect which can be produced with this apparatus | a very beautiful effect which can be produced with this apparatus
+c03.0061.08 CUT though it is not necessary to refer to it | speaker's aside about his programme, not about the experiment
+c03.0061.09 OK an axle with a disc upon it to which I can make the oil adhere | an axle with a disc upon it to which I can make the oil adhere
+c03.0061.10 OK disc the oil will turn also | If I slowly turn the disc the oil will turn also
+c03.0061.10 CUT if I slowly turn the wire and disc | the wire is the axle that carries the disc, named in the sentence before
+c03.0061.11 OK the oil tends to fly away in all directions, but the elastic skin retains it | the oil tends to fly away in all directions, but the elastic skin retains it
+c03.0061.12 OK the ball becomes flattened at its poles like the earth itself | the ball becomes flattened at its poles like the earth itself
+c03.0061.13 OK the tendency of the oil to get away is at last too much for the elastic skin | At last the tendency of the oil to get away is too much for the elastic skin
+c03.0061.13 OK almost immediately contracts again on to the rest of the ball as the speed falls | almost immediately contracts again on to the rest of the ball as the speed falls
+c03.0061.14 OK If I turn it sufficiently fast the ring breaks up into a series of balls | If I turn it sufficiently fast the ring breaks up into a series of balls
+c03.0061.15 OK the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets | the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets
+c03.0061.15 CUT by this beautiful experiment of Plateau's | praise; Plateau is named as the originator at the head of the same paragraph
+c03.0062.01 OK Fig. 17. | Fig. 17.
+c03.0063.01 OK Fig. 18. | Fig. 18.
+c03.0064.01 CUT a large ball of liquid can be moulded by the elasticity of its skin if the disturbing effect of its weight is neutralized | recap of c03.0061: large drops would be as round as small ones were it not for weight, shown with the walnut-sized ball of oil
+c03.0064.02 OK is practically of no account in the case of a soap-bubble, because it is so thin that it hardly weighs anything | is practically of no account in the case of a soap-bubble, because it is so thin that it hardly weighs anything
+c03.0064.03 OK must take the form which has the smallest surface for its content, and that form is the sphere | must take the form which has the smallest surface for its content, and that form is the sphere
+c03.0064.04 OK a large bubble oscillates much more slowly than a small one | a large bubble oscillates much more slowly than a small one
+c03.0065.01 CUT The chief result that I have endeavoured to make clear to-day is this | announces the closing recap
+c03.0065.02 CUT so mould the liquid within it that it shall be as small as possible | repeat of c03.0058: the elastic skin "would try to make the surface as small as possible"
+c03.0065.03 CUT especially when there is a large quantity, is too much for the feebly elastic skin | repeat of c03.0058: "the weaker skin of a liquid will not make a large quantity take the shape of a ball", with the flat cake as the example
+c03.0065.04 CUT it is hardly noticed when very small drops are examined, or when a bubble is blown | repeat of c03.0058 on very small drops and of c03.0064 on the thin bubble
+c03.0065.04 CUT got rid of by immersing one liquid in another which is equally heavy | repeat of c03.0061 on Plateau; the condition "does not mix" is raised as an issue at c03.0061.02
+c03.0065.04 CUT the elastic power of the skin is just as great as ever | repeat of c03.0058: "the skin would be just as strong"

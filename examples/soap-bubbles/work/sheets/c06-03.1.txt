@@ -1,0 +1,75 @@
+# *Bubbles and Ether.*
+
+[c06.0061] Experiments with ether must be performed with great care, because, like the bisulphide of carbon, it is dangerously inflammable. The bottle must never be brought near a light. If a large quantity is spilled, the heavy vapour will run along the floor and ignite at a fire, even on the other side of a room. Any vessel may be filled with the vapour by merely pouring the liquid upon a piece of blotting-paper reaching up to the level of the edge. Very little is required, say half a wine-glassful, for a basin that would hold a gallon or more. In a draughty place the vapour will be lost in a short time. Bubbles can be set to float upon the vapour without any difficulty. They may be removed in five or ten seconds by means of one of the small light rings with a handle, provided that the ring is wetted with the soap solution and has *no* film stretched across it. If taken to a light at a safe distance the bubble will immediately burst into a blaze. If a neighbouring light is not close down to the table, but well up above the jar on a stand, it may be near with but little risk. To show the burning vapour, the same wide tube that was used to blow out the candle will answer well. The pear shape of the bubble, owing to its increased weight after being held in the vapour for ten or fifteen seconds, is evident enough on its removal, but the falling stream of heavy vapour, which comes out again afterwards, can only be shown if its shadow is cast upon a screen by means of a bright light.
+  c06.0061.01 Experiments with ether must be performed with great care, because, like the bisulphide of carbon, it is dangerously inflammable.
+  c06.0061.02 The bottle of ether must never be brought near a light.
+  c06.0061.03 If a large quantity is spilled, the heavy vapour is apt to run along the floor and ignite at a fire, even on the other side of a room.
+  c06.0061.04 Any vessel may be filled with the vapour of ether by merely pouring the liquid upon a piece of blotting-paper reaching up to the level of the edge.
+  c06.0061.05 Very little is required, say half a wine-glassful, for a basin that would hold a gallon or more.
+  c06.0061.06 In a draughty place the vapour will be lost in a short time.
+  c06.0061.07 Bubbles can be set to float upon the vapour without any difficulty.
+  c06.0061.08 They may be removed in five or ten seconds by means of one of the small light rings with a handle, provided that the ring is wetted with the soap solution and has *no* film stretched across it.
+  c06.0061.09 If taken to a light at a safe distance the bubble will immediately burst into a blaze.
+  c06.0061.10 If a neighbouring light is not close down to the table, but well up above the jar on a stand, it may be near with but little risk.
+  c06.0061.11 To show the burning vapour, the same wide tube that was used to blow out the candle will answer well.
+  c06.0061.12 The pear shape of the bubble, owing to its increased weight after being held in the vapour for ten or fifteen seconds, is evident enough on its removal, but the falling stream of heavy vapour, which comes out again afterwards, can only be shown if its shadow is cast upon a screen by means of a bright light.
+  LOOK new: will — If a large quantity is spilled, the heavy vapour is apt to run along the floor and ignite at a fire, even on the other side of a room.
+
+# *Experiment with Internal Bubbles.*
+
+[c06.0063] For these experiments, next to a good solution, the pipe is of the greatest importance. A "churchwarden" is no use. A glass pipe 5/16 inch in diameter at the mouth is best. If this is merely a tube bent near the end through a right angle, moisture condensed in the tube will in time run down and destroy the bubble occasionally. I have made for myself the pipe of which Fig. 67 is a full size representation, and I do not think that it is possible to improve upon this. Those who are not glass-blowers will be able, with the help of cork, to make a pipe with a trap as shown in Fig. 68, which is as good, except in appearance and handiness.
+  c06.0063.01 For these experiments, next to a good solution, the pipe is of the greatest importance.
+  c06.0063.02 A "churchwarden" is no use.
+  c06.0063.03 A glass pipe 5/16 inch in diameter at the mouth is best.
+  c06.0063.04 If this is merely a tube bent near the end through a right angle, moisture condensed in the tube will in time run down and destroy the bubble occasionally, which is very annoying in a difficult experiment.
+  c06.0063.05 I have made for myself the pipe of which Fig. 67 is a full size representation, and I do not think that it is possible to improve upon this.
+  c06.0063.06 Those who are not glass-blowers will be able, with the help of cork, to make a pipe with a trap as shown in Fig. 68, which is as good, except in appearance and handiness.
+
+[c06.0064] In knocking bubbles together to show that they do not touch, avoid letting either bubble meet any projection in the other, such as the wire ring, or a heavy drop of liquid. Either will instantly destroy the two bubbles. There is also a limit to the violence which may be used, which experience will soon indicate.
+  c06.0064.01 In knocking bubbles together to show that they do not touch, care must be taken to avoid letting either bubble meet any projection in the other, such as the wire ring, or a heavy drop of liquid.
+  c06.0064.02 Either will instantly destroy the two bubbles.
+  c06.0064.03 There is also a limit to the violence which may be used, which experience will soon indicate.
+
+[c06.0065] In pushing a bubble through a ring smaller than itself, by means of a flat film on another ring, the bubble should not be too large; but a larger bubble can be pushed through than would be expected. It is not so easy to push it up as down because of the heavy drop of liquid, which it is difficult to completely drain away.
+  c06.0065.01 In pushing a bubble through a ring smaller than itself, by means of a flat film on another ring, it is important that the bubble should not be too large; but a larger bubble can be pushed through than would be expected.
+  c06.0065.02 It is not so easy to push it up as down because of the heavy drop of liquid, which it is difficult to completely drain away.
+
+[c06.0066] {img:68} Fig. 67.
+  c06.0066.01 {img:68} Fig. 67.
+
+[c06.0067] {img:69} Fig. 68.
+  c06.0067.01 {img:69} Fig. 68.
+
+[c06.0068] To blow one bubble inside another, the first, as large as an average orange, should be blown on the lower side of a horizontal ring. A light wire ring should then be hung on to this bubble to slightly pull it out of shape. Thin aluminium rings are hardly heavy enough, and so either a heavier metal should be used, or a small weight should be fastened to the handle of the ring. It should be so heavy that the sides of the bubble make an angle of thirty or forty degrees with the vertical, where they meet the ring as indicated in Fig. 56. The wetted end of the pipe is now to be inserted through the top of the bubble, until it has penetrated a clear half inch or so. A new bubble can now be blown any size almost that may be desired. To remove the pipe a slow motion will be fatal, because it will raise the inner bubble until it and the outer one both meet the pipe at the same place, which will bring them into true contact. On the other hand, a violent jerk will almost certainly produce too great a disturbance. A rather rapid motion, or a slight jerk, is all that is required. Before passing the pipe up through the lower ring, so as to touch the inner bubble, and so drain away the heavy drop, it is advisable to steady this with the other hand. The superfluous liquid can then be drained from both bubbles simultaneously. After this the inner bubble must not be allowed to come against either wire ring, nor must the pipe be passed through the side where the two bubbles are very close together. To peel off the lower ring it should be pulled down a very little way and then inclined to one side. The peeling will then start more readily, but as soon as it has begun the ring should be raised so as not to make the peeling too rapid, otherwise the final jerk, when it leaves the lower ring, will be too much for the bubbles to withstand.
+  c06.0068.01 To blow one bubble inside another, the first, as large as an average orange, should be blown on the lower side of a horizontal ring.
+  c06.0068.02 A light wire ring should then be hung on to this bubble to slightly pull it out of shape.
+  c06.0068.03 For this purpose thin aluminium rings are hardly heavy enough, and so either a heavier metal should be used, or a small weight should be fastened to the handle of the ring.
+  c06.0068.04 The ring should be so heavy that the sides of the bubble make an angle of thirty or forty degrees with the vertical, where they meet the ring as indicated in Fig. 56.
+  c06.0068.05 The wetted end of the pipe is now to be inserted through the top of the bubble, until it has penetrated a clear half inch or so.
+  c06.0068.06 A new bubble can now be blown any size almost that may be desired.
+  c06.0068.07 To remove the pipe a slow motion will be fatal, because it will raise the inner bubble until it and the outer one both meet the pipe at the same place.
+  c06.0068.08 This will bring them into true contact.
+  c06.0068.09 On the other hand, a violent jerk will almost certainly produce too great a disturbance.
+  c06.0068.10 A rather rapid motion, or a slight jerk, is all that is required.
+  c06.0068.11 It is advisable before passing the pipe up through the lower ring, so as to touch the inner bubble, and so drain away the heavy drop, to steady this with the other hand.
+  c06.0068.12 The superfluous liquid can then be drained from both bubbles simultaneously.
+  c06.0068.13 Care must be taken after this that the inner bubble is not allowed to come against either wire ring, nor must the pipe be passed through the side where the two bubbles are very close together.
+  c06.0068.14 To peel off the lower ring it should be pulled down a very little way and then inclined to one side.
+  c06.0068.15 The peeling will then start more readily, but as soon as it has begun the ring should be raised so as not to make the peeling too rapid, otherwise the final jerk, when it leaves the lower ring, will be too much for the bubbles to withstand.
+
+[c06.0069] Bubbles coloured with fluorescine, or uranine, do not show their brilliant fluorescence unless sunlight or electric light is concentrated upon them with a lens or mirror. The quantity of dye required is so small that it may be difficult to take little enough. As much as can be picked up on the last eighth of an inch of a pointed pen-knife will be, roughly speaking, enough for a wine-glassful of the soap solution. If the quantity is increased beyond something like this proportion, the fluorescence becomes less and very soon disappears. The best quantity can be found in a few minutes by trial.
+  c06.0069.01 Bubbles coloured with fluorescine, or uranine, do not show their brilliant fluorescence unless sunlight or electric light is concentrated upon them with a lens or mirror.
+  c06.0069.02 The quantity of dye required is so small that it may be difficult to take little enough.
+  c06.0069.03 As much as can be picked up on the last eighth of an inch of a pointed pen-knife will be, roughly speaking, enough for a wine-glassful of the soap solution.
+  c06.0069.04 If the quantity is increased beyond something like the proportion stated, the fluorescence becomes less and very soon disappears.
+  c06.0069.05 The best quantity can be found in a few minutes by trial.
+
+[c06.0070] To blow bubbles containing either coal-gas or air, or a mixture of the two, the most convenient plan is to have a small T-shaped glass tube which can be joined by one arm of the T to the blow-pipe by means of a short piece of india-rubber tube, and be connected by its vertical limb with a sufficient length of india-rubber pipe, one-eighth of an inch in diameter inside, to reach to the floor, after which it may be connected by any kind of pipe with the gas supply. The gas can be stopped either by pinching the india-rubber tube with the left hand, if that is at liberty, or by treading on it if both hands are occupied. Meanwhile air can be blown in by the other arm of the T, and the end closed by the tongue when gas alone is required. This end of the tube should be slightly spread out when hot by rapidly pushing into it the *cold* tang of a file, and twisting it at the same time, so that it may be lightly held by the teeth without fear of slipping.
+  c06.0070.01 To blow bubbles containing either coal-gas or air, or a mixture of the two, the most convenient plan is to have a small T-shaped glass tube which can be joined by one arm of the T to the blow-pipe by means of a short piece of india-rubber tube, and be connected by its vertical limb with a sufficient length of india-rubber pipe, one-eighth of an inch in diameter inside, to reach to the floor, after which it may be connected by any kind of pipe with the gas supply.
+  c06.0070.02 The gas can be stopped either by pinching the india-rubber tube with the left hand, if that is at liberty, or by treading on it if both hands are occupied.
+  c06.0070.03 Meanwhile air can be blown in by the other arm of the T, and the end closed by the tongue when gas alone is required.
+  c06.0070.04 This end of the tube should be slightly spread out when hot by rapidly pushing into it the *cold* tang of a file, and twisting it at the same time, so that it may be lightly held by the teeth without fear of slipping.
+
+[c06.0071] If a light T-piece or so great a length of small india-rubber tube cannot be obtained, then the mouth must be removed from the pipe and the india-rubber tube slipped in when air is to be changed for gas. This makes the manipulation more difficult, but all the experiments, except the one with three bubbles, can be so carried out.
+  c06.0071.01 If a light T-piece or so great a length of small india-rubber tube cannot be obtained, then the mouth must be removed from the pipe and the india-rubber tube slipped in when air is to be changed for gas.
+  c06.0071.02 This makes the manipulation more difficult, but all the experiments, except the one with three bubbles, can be so carried out.

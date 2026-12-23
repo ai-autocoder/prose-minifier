@@ -1,0 +1,5 @@
+c06-01 almost all recipe steps: sizes, quantities, materials and warnings; a second pass found little more to cut
+c04-02 dense: nearly every sentence is a measurement, an experiment step, a result or a reference to a figure; a second pass found little more to cut
+c06-02 instructions for building apparatus: dimensions, steps and conditions; a second pass found little more to cut
+c05-02 step-by-step experiments: what is done, seen and proved; two passes found little more to cut
+c06-03 how-to instructions: steps, measurements and conditions; a second pass found little more to cut

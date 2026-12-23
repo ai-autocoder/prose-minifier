@@ -1,0 +1,12 @@
+c04.0051.01 OK even though imperceptible, develop a thousandfold in depth every fortieth of a second | even though imperceptible, develop a thousandfold in depth every fortieth of a second
+c04.0051.02 OK free water drops vibrate at a rate which may be found as follows | free water drops vibrate at a rate which may be found as follows
+c04.0051.03 OK two inches in diameter makes one complete vibration in one second | two inches in diameter makes one complete vibration in one second
+c04.0051.04 OK reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth | reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth
+c04.0051.05 OK the diameter and the time of breaking up applies also to cylinders | the diameter and the time of breaking up applies also to cylinders
+c04.0051.06 OK would vibrate if pulled out of shape, and let go suddenly | would vibrate if pulled out of shape, and let go suddenly
+c04.0051.07 OK one eight-hundredth of an inch, and it is really even finer, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead | one eight-hundredth of an inch, and it is really even finer, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead
+c04.0051.07 CUT which makes one vibration in one second | repeats sentence 03, which is kept: "A drop two inches in diameter makes one complete vibration in one second"
+c04.0051.08 OK sixty-four thousand times a second | It will therefore vibrate sixty-four thousand times a second
+c04.0051.08 CUT sixty-four thousand times as fast | same figure as the rate per second, because the two-inch drop makes one vibration in one second, as sentence 03 says
+c04.0051.09 OK rather less than one three-thousandth of an inch, would vibrate half a million times a second, under the sole influence | rather less than one three-thousandth of an inch, would vibrate half a million times a second, under the sole influence
+c04.0051.10 OK the influence of the feebly elastic water-skin on drops of water that are sufficiently small | its influence on drops that are sufficiently small

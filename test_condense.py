@@ -15,12 +15,12 @@ import condense as c
 
 sys.stdout.reconfigure(encoding="utf-8")
 SAMPLES = os.environ.get("EPUB_SAMPLES")
-samples = unittest.skipUnless(SAMPLES, "EPUB_SAMPLES is not set")
+EXAMPLES = Path(__file__).with_name("examples")
 
 
 def sample_books():
-    """All sample books, or only number EPUB_ONLY, so that books can be tested side by side."""
-    books = sorted(Path(SAMPLES).glob("*.epub"))
+    """The books in examples/, or all in EPUB_SAMPLES, or only number EPUB_ONLY, so that books can be tested side by side."""
+    books = sorted(Path(SAMPLES).glob("*.epub") if SAMPLES else (x for x in EXAMPLES.glob("*/*.epub") if "(condensed)" not in x.name))
     return books[int(os.environ["EPUB_ONLY"]):][:1] if "EPUB_ONLY" in os.environ else books
 
 
@@ -211,7 +211,6 @@ class ReadBook(Case):
         with self.assertRaises(c.BookError):
             c.load_book(self.dir / "x.epub")
 
-    @samples
     def test_real_books_lose_nothing(self):
         for f in sample_books():
             with self.subTest(f.name[:30]):
@@ -335,7 +334,6 @@ class Extract(Case):
             with self.assertRaisesRegex(c.BookError, "missing or damaged"):
                 c.open_work(work)
 
-    @samples
     def test_real_books_chunk(self):
         for f in sample_books():
             for ch in c.load_book(f).chapters:
@@ -508,7 +506,6 @@ class Build(Case):
         with self.assertRaisesRegex(c.BookError, "c01-01"):
             c.build(work, self.dir / "out")
 
-    @samples
     def test_real_books_round_trip(self):
         for f in sample_books():
             with self.subTest(f.name[:30]):
@@ -518,6 +515,22 @@ class Build(Case):
                 count = lambda book: [(ch.title, sum(c.words(b.text) for b in ch.blocks)) for ch in book.chapters if ch.role in ("main", "keep")]  # the index changes on purpose
                 self.assertEqual(count(after), count(before))
                 self.assertEqual(broken_links(after), [] if not broken_links(before) else broken_links(before))
+
+
+class Example(Case):
+    def test_examples_rebuild_the_same_book(self):
+        self.assertTrue(list(EXAMPLES.glob("*/work")))
+        for example in (x.parent for x in EXAMPLES.glob("*/work")):
+            with self.subTest(example.name):
+                copy = self.dir / example.name  # build and report write in the folder
+                shutil.copytree(example, copy)
+                self.assertEqual([i.message for check in (c.check_marks, c.check_drafts, c.check_verdicts, c.check_accuracy) for i in check(copy / "work")], [])
+                new = c.build(copy / "work", self.dir / "new")
+                self.assertEqual(contents(new), contents(example / new.name))
+                self.assertEqual(broken_links(c.load_book(new)), [])
+                self.assertEqual(c.report(copy / "work", self.dir / "new"), (example / f"{new.stem} - report.txt").read_text("utf-8"))
+                for epub in example.glob("*.epub"):
+                    self.assertNotIn(b"gutenberg", b"".join(contents(epub).values()).lower())
 
 
 class Index(Case):
@@ -576,7 +589,6 @@ class Index(Case):
         self.assertEqual(self.entries(book), ["C", "Cole, Martin — The Third Room", "Candle wax: invention of; sales of — The Third Room"])
         self.assertEqual(self.lands_on(book), ["Martin Cole built *planes*.", "We sold candle wax."])
 
-    @samples
     def test_real_indexes_resolve(self):
         for f in sample_books():
             book = c.load_book(f)
@@ -825,7 +837,7 @@ class Accuracy(Case):
     MARKS = "c01.0001 H\nc01.0002 P restore\nc01.0003 F build-up\nc01.0004 P anna\nc01.0005 P half\n"
     GOOD = ["[c01.0002] Restore one file every month, but only when the job is idle.",
             "[c01.0004+0005] Anna warned Mark that the disk would fail. Half of the forty teams ignored her."]
-    OK = {"0002": "OK only when the job is idle | but only when the job is idle", "0003": "OK Let me start with a question | build-up",
+    OK = {"0002": "OK only when the job is idle | but only when the job is idle", "0003": "CUT Let me start with a question | build-up",
           "0004": "OK Anna warned Mark | Anna warned Mark", "0005": "OK Half of the forty teams | Half of the forty teams"}
     ISSUE = "ISSUE only when the job is idle | Restore one file every month | the condition is gone"
 
@@ -840,7 +852,7 @@ class Accuracy(Case):
 
     def verdicts(self, n=1, only=None, **changed):
         rows = self.OK | {k[1:]: v for k, v in changed.items()}
-        c.write(self.folder / f"verdicts/c01-01.{n}.txt", "".join(f"c01.{i} {v}\n" for i, v in rows.items() if v and i in (only or rows)))
+        c.write(self.folder / f"verdicts/c01-01.{n}.txt", "".join(f"c01.{i}.01 {v}\n" for i, v in rows.items() if v and i in (only or rows)))
 
     def answer(self, n, line):
         c.write(self.folder / f"answers/c01-01.{n}.txt", line)
@@ -859,10 +871,10 @@ class Accuracy(Case):
         self.assertEqual(c.make_sheets(self.folder), ["c01-01.1"])
         self.assertEqual(self.sheet(1), (
             "# Top\n\n[c01.0002] Restore one file every month, but only when the job is idle.\n"
-            "  c01.0002 Restore one file every month, but only when the job is idle.\n\n"
-            "[left out]\n  c01.0003 Let me start with a question for you.\n\n"
+            "  c01.0002.01 Restore one file every month, but only when the job is idle.\n\n"
+            "[left out]\n  c01.0003.01 Let me start with a question for you.\n\n"
             "[c01.0004+c01.0005] Anna warned Mark that the disk would fail. Half of the forty teams ignored her.\n"
-            "  c01.0004 Anna warned Mark that the disk would fail.\n  c01.0005 Half of the forty teams ignored her.\n"))
+            "  c01.0004.01 Anna warned Mark that the disk would fail.\n  c01.0005.01 Half of the forty teams ignored her.\n"))
 
     def test_clean_run(self):
         self.assertIn("4 paragraphs need a check", self.messages()[0])
@@ -925,10 +937,12 @@ class Accuracy(Case):
     # verdicts
     def test_verdicts_that_do_not_count(self):
         c.make_sheets(self.folder)
-        for bad, part in ((None, "no verdict"), ("MAYBE x | y", "OK or ISSUE"), ("OK only when the job is busy | but only when the job", "original"),
+        for bad, part in ((None, "no verdict"), ("MAYBE x | y", "OK, CUT or ISSUE"), ("OK only when the job is busy | but only when the job", "original"),
                           ("OK only when the job is idle | but never when the job", "short version"), ("OK only when the job is idle", "two parts"),
                           ("OK the | but only when the job", "longer"), ("ISSUE - | - | odd", "quote"),
-                          ("ISSUE only when the job is idle | -", "three parts"), ("OK", "two parts")):
+                          ("ISSUE only when the job is idle | -", "three parts"), ("OK", "two parts"),
+                          ("CUT only when the job is busy | aside", "original"), ("CUT only when the job is idle", "why nothing is lost"),
+                          (self.OK["0002"] + "\nc01.0002.01 CUT Restore one file every month", "why nothing is lost")):
             with self.subTest(bad):
                 self.verdicts(_0002=bad)
                 found = self.messages(c.check_verdicts)
@@ -937,12 +951,45 @@ class Accuracy(Case):
                 self.assertIn(part, found[0])
                 self.assertIn("1 paragraph needs a check", self.messages()[0])
 
-    def test_verdict_on_unknown_paragraph_or_both_ways(self):
+    def test_verdict_on_unknown_or_left_out_sentence(self):
         c.make_sheets(self.folder)
         self.verdicts(_0099="OK a b c | d")
-        self.assertIn("c01.0099 is not on this sheet", self.messages(c.check_verdicts)[0])
-        self.verdicts(_0002=self.OK["0002"] + "\nc01.0002 " + self.ISSUE)
-        self.assertIn("both OK and ISSUE", self.messages(c.check_verdicts)[0])
+        self.assertIn("c01.0099.01 is not on this sheet", self.messages(c.check_verdicts)[0])
+        self.verdicts(_0003="OK Let me start with a question | build-up")
+        self.assertIn("CUT or ISSUE", self.messages(c.check_verdicts)[0])
+        c.write(self.folder / "verdicts/c01-01.1.txt", "c01.0002 OK only when the job is idle | only when the job is idle")
+        self.assertIn("c01.0001.01 OK", self.messages(c.check_verdicts)[0])  # a verdict on a whole paragraph
+
+    def test_every_sentence_needs_a_verdict(self):
+        work = self.work({"a.xhtml": "<p>Dr. Lee tests on Mondays. She keeps the log: it is short. Nobody else may.</p>"}, name="sentences.epub")
+        c.write(work / "marks/c01-01.txt", "c01.0001 P lee tests")
+        c.write(work / "drafts/c01-01.txt", "[c01.0001] Dr. Lee tests on Mondays.")
+        c.make_sheets(work)
+        self.assertIn("  c01.0001.01 Dr. Lee tests on Mondays.\n  c01.0001.02 She keeps the log: it is short.\n  c01.0001.03 Nobody else may.\n",
+                      (work / "sheets/c01-01.1.txt").read_text("utf-8"))
+        first = "c01.0001.01 OK Lee tests on Mondays | Lee tests on Mondays\nc01.0001.02 CUT keeps the log | aside\n"
+        c.write(work / "verdicts/c01-01.1.txt", first)
+        self.assertEqual([i.message for i in c.check_verdicts(work)], ["c01.0001.03 has no verdict"])
+        self.assertIn("1 paragraph needs a check", c.check_accuracy(work)[0].message)
+        c.write(work / "verdicts/c01-01.1.txt", first + "c01.0001.03 CUT Nobody else may | aside\n")
+        self.assertEqual(c.check_accuracy(work), [])
+        c.write(work / "verdicts/c01-01.1.txt", first + "c01.0001.03 ISSUE Nobody else may | - | the limit is gone\n")
+        self.assertEqual(c.check_verdicts(work), [])
+        self.assertIn("the limit is gone", c.check_accuracy(work)[0].message)
+
+    def test_half_a_sentence_can_be_gone(self):
+        self.raise_issue()
+        self.verdicts(_0002="OK Restore one file every month | Restore one file every month\nc01.0002.01 " + self.ISSUE)
+        self.assertEqual(self.messages(c.check_verdicts), [])
+        self.assertIn("the condition is gone", self.messages()[0])
+
+    def test_split_sentences(self):
+        for text, parts in (("It broke (see Fig. 3). Why? *Heat.* “So it did,” said Mr. A. B. Lee.", ["It broke (see Fig. 3). Why? *Heat.*", "“So it did,” said Mr. A. B. Lee."]),
+                            ("One thing: The end. It rose by 3.5 mm, i.e. a lot.", ["One thing:", "The end.", "It rose by 3.5 mm, i.e. a lot."]),
+                            ("C’était long. École fermée.", ["C’était long.", "École fermée."]), ("no end", ["no end"]), ("", [""])):
+            with self.subTest(text):
+                self.assertEqual(" ".join(c.split_sentences(text)), text)
+                self.assertEqual(c.split_sentences(text), parts)
 
     def test_quotes_ignore_case_punctuation_and_marks(self):
         self.draft("[c01.0002] Restore *one* file every month{br}but “only” when the job is idle.", self.GOOD[1])
@@ -955,6 +1002,7 @@ class Accuracy(Case):
         self.assertEqual(c.quoted("Only then.", "Only then."), "")
         self.assertEqual(c.quoted("Дела́ идут хорошо", "Все дела́ идут хорошо."), "")
         self.assertIn("longer", c.quoted("…", "Only then."))
+        self.assertEqual(c.quoted("* * * * *", "* * * * *"), "")  # a row of stars between two sections
         self.assertIn("not contain", c.quoted("idle is the job … only when", "but only when the job is idle"))
 
     def test_ten_rounds_stay_in_order(self):
@@ -1074,6 +1122,14 @@ class Accuracy(Case):
                 text = c.report(self.folder, self.dir / "out")
                 self.assertIn(f"Planted errors caught: {caught}", text)
                 self.assertIn("Paragraphs with a problem: 0", text)
+
+    def test_issue_about_something_else_does_not_catch_the_error(self):
+        for was, now, issue, caught in (("Tapes may stretch in heat.", "Tapes stretch in heat.", "Tapes may stretch | Tapes stretch | stronger", True),
+                                        ("Tapes may stretch in heat.", "Tapes stretch in heat.", "a warm room | in heat | broader", False),
+                                        ("Half of them left.", "Most of them left.", "- | Most of them | changed", True),
+                                        ("It is on the shelf.", "It is on a shelf.", "the shelf | a shelf | which one", True)):
+            with self.subTest(issue):
+                self.assertEqual(c.names_error(issue, was, now), caught)
 
     def test_unchanged_or_outdated_plants_do_not_count(self):
         c.plant(self.folder)
@@ -1283,6 +1339,14 @@ class Report(Case):
         self.assertFalse((work / "points.txt").exists())
         c.write(work / "marks/c01-01.txt", "c01.0001 P one\nc01.00")
         self.assertIn("to do: c01-01", c.status(work, self.dir / "out"))
+
+    def test_status_says_how_much_is_kept(self):
+        work = self.finished()  # 30 of 100 and 50 of 200 words
+        self.assertIn("Length: 27% kept in 2 of 2 chunks", c.status(work, self.dir / "out"))
+        (work / "marks/c02-01.txt").unlink()  # one trial chunk, and nothing else is marked yet
+        self.assertIn("Length: 30% kept in 1 of 2 chunks", c.status(work, self.dir / "out"))
+        (work / "drafts/c01-01.txt").unlink()
+        self.assertIn("Length: nothing written yet", c.status(work, self.dir / "out"))
 
     def test_status_of_each_stage(self):
         work = self.finished(drafts=("c01.0001", 60), more=("c02.0001", 120))

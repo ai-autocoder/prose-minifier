@@ -1,0 +1,54 @@
+c06.0061.01 OK like the bisulphide of carbon, it is dangerously inflammable | like the bisulphide of carbon, it is dangerously inflammable
+c06.0061.02 OK must never be brought near a light | must never be brought near a light
+c06.0061.03 OK ignite at a fire, even on the other side of a room | ignite at a fire, even on the other side of a room
+c06.0061.03 ISSUE the heavy vapour is apt to run along the floor | the heavy vapour will run along the floor | a tendency became a certainty: the author says the vapour is apt to do this, not that it always runs to a fire and ignites
+c06.0061.04 OK by merely pouring the liquid upon a piece of blotting-paper reaching up to the level of the edge | by merely pouring the liquid upon a piece of blotting-paper reaching up to the level of the edge
+c06.0061.05 OK say half a wine-glassful, for a basin that would hold a gallon or more | say half a wine-glassful, for a basin that would hold a gallon or more
+c06.0061.06 OK the vapour will be lost in a short time | the vapour will be lost in a short time
+c06.0061.07 OK float upon the vapour without any difficulty | float upon the vapour without any difficulty
+c06.0061.08 OK provided that the ring is wetted with the soap solution and has *no* film stretched across it | provided that the ring is wetted with the soap solution and has *no* film stretched across it
+c06.0061.09 OK at a safe distance the bubble will immediately burst into a blaze | at a safe distance the bubble will immediately burst into a blaze
+c06.0061.10 OK not close down to the table, but well up above the jar on a stand, it may be near with but little risk | not close down to the table, but well up above the jar on a stand, it may be near with but little risk
+c06.0061.11 OK the same wide tube that was used to blow out the candle will answer well | the same wide tube that was used to blow out the candle will answer well
+c06.0061.12 OK can only be shown if its shadow is cast upon a screen by means of a bright light | can only be shown if its shadow is cast upon a screen by means of a bright light
+c06.0063.01 OK next to a good solution, the pipe is of the greatest importance | next to a good solution, the pipe is of the greatest importance
+c06.0063.02 OK A "churchwarden" is no use | A "churchwarden" is no use
+c06.0063.03 OK 5/16 inch in diameter at the mouth is best | 5/16 inch in diameter at the mouth is best
+c06.0063.04 OK will in time run down and destroy the bubble occasionally | will in time run down and destroy the bubble occasionally
+c06.0063.04 CUT which is very annoying in a difficult experiment | a remark on how it feels; the harm itself, "destroy the bubble occasionally", is kept
+c06.0063.05 OK I do not think that it is possible to improve upon this | I do not think that it is possible to improve upon this
+c06.0063.06 OK which is as good, except in appearance and handiness | which is as good, except in appearance and handiness
+c06.0064.01 OK care must be taken to avoid letting either bubble meet any projection in the other | avoid letting either bubble meet any projection in the other
+c06.0064.02 OK Either will instantly destroy the two bubbles | Either will instantly destroy the two bubbles
+c06.0064.03 OK a limit to the violence which may be used, which experience will soon indicate | a limit to the violence which may be used, which experience will soon indicate
+c06.0065.01 OK it is important that the bubble should not be too large; but a larger bubble can be pushed through than would be expected | the bubble should not be too large; but a larger bubble can be pushed through than would be expected
+c06.0065.02 OK not so easy to push it up as down because of the heavy drop of liquid | not so easy to push it up as down because of the heavy drop of liquid
+c06.0066.01 OK {img:68} Fig. 67. | {img:68} Fig. 67.
+c06.0067.01 OK {img:69} Fig. 68. | {img:69} Fig. 68.
+c06.0068.01 OK as large as an average orange, should be blown on the lower side of a horizontal ring | as large as an average orange, should be blown on the lower side of a horizontal ring
+c06.0068.02 OK hung on to this bubble to slightly pull it out of shape | hung on to this bubble to slightly pull it out of shape
+c06.0068.03 OK hardly heavy enough, and so either a heavier metal should be used, or a small weight should be fastened to the handle | hardly heavy enough, and so either a heavier metal should be used, or a small weight should be fastened to the handle
+c06.0068.03 CUT For this purpose thin aluminium rings | the purpose, to pull the bubble slightly out of shape, is in the sentence just before
+c06.0068.04 OK so heavy that the sides of the bubble make an angle of thirty or forty degrees with the vertical | so heavy that the sides of the bubble make an angle of thirty or forty degrees with the vertical
+c06.0068.05 OK through the top of the bubble, until it has penetrated a clear half inch or so | through the top of the bubble, until it has penetrated a clear half inch or so
+c06.0068.06 OK blown any size almost that may be desired | blown any size almost that may be desired
+c06.0068.07 OK a slow motion will be fatal, because it will raise the inner bubble until it and the outer one both meet the pipe at the same place | a slow motion will be fatal, because it will raise the inner bubble until it and the outer one both meet the pipe at the same place
+c06.0068.08 OK will bring them into true contact | will bring them into true contact
+c06.0068.09 OK a violent jerk will almost certainly produce too great a disturbance | a violent jerk will almost certainly produce too great a disturbance
+c06.0068.10 OK A rather rapid motion, or a slight jerk, is all that is required | A rather rapid motion, or a slight jerk, is all that is required
+c06.0068.11 OK advisable before passing the pipe up through the lower ring | Before passing the pipe up through the lower ring, so as to touch the inner bubble, and so drain away the heavy drop, it is advisable to steady this with the other hand
+c06.0068.12 OK drained from both bubbles simultaneously | drained from both bubbles simultaneously
+c06.0068.13 OK the inner bubble is not allowed to come against either wire ring, nor must the pipe be passed through the side where the two bubbles are very close together | the inner bubble must not be allowed to come against either wire ring, nor must the pipe be passed through the side where the two bubbles are very close together
+c06.0068.14 OK pulled down a very little way and then inclined to one side | pulled down a very little way and then inclined to one side
+c06.0068.15 OK as soon as it has begun the ring should be raised so as not to make the peeling too rapid | as soon as it has begun the ring should be raised so as not to make the peeling too rapid
+c06.0069.01 OK unless sunlight or electric light is concentrated upon them with a lens or mirror | unless sunlight or electric light is concentrated upon them with a lens or mirror
+c06.0069.02 OK so small that it may be difficult to take little enough | so small that it may be difficult to take little enough
+c06.0069.03 OK the last eighth of an inch of a pointed pen-knife will be, roughly speaking, enough for a wine-glassful | the last eighth of an inch of a pointed pen-knife will be, roughly speaking, enough for a wine-glassful
+c06.0069.04 OK increased beyond something like the proportion stated, the fluorescence becomes less and very soon disappears | increased beyond something like this proportion, the fluorescence becomes less and very soon disappears
+c06.0069.05 OK can be found in a few minutes by trial | can be found in a few minutes by trial
+c06.0070.01 OK connected by its vertical limb with a sufficient length of india-rubber pipe, one-eighth of an inch in diameter inside, to reach to the floor | connected by its vertical limb with a sufficient length of india-rubber pipe, one-eighth of an inch in diameter inside, to reach to the floor
+c06.0070.02 OK with the left hand, if that is at liberty, or by treading on it if both hands are occupied | with the left hand, if that is at liberty, or by treading on it if both hands are occupied
+c06.0070.03 OK the end closed by the tongue when gas alone is required | the end closed by the tongue when gas alone is required
+c06.0070.04 OK slightly spread out when hot by rapidly pushing into it the *cold* tang of a file | slightly spread out when hot by rapidly pushing into it the *cold* tang of a file
+c06.0071.01 OK the mouth must be removed from the pipe and the india-rubber tube slipped in when air is to be changed for gas | the mouth must be removed from the pipe and the india-rubber tube slipped in when air is to be changed for gas
+c06.0071.02 OK all the experiments, except the one with three bubbles, can be so carried out | all the experiments, except the one with three bubbles, can be so carried out

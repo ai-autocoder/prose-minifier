@@ -1,0 +1,31 @@
+c04.0001 H
+c04.0002 F announces what 0003 shows
+c04.0003 P A soap-film is elastic: broken one side, it pulls threads into perfect circles
+c04.0004 E Figure: thread pulled tight into an arc by the film
+c04.0005 E Figure: double thread pulled into a perfect circle
+c04.0006 E Figure: air from a bubble blowing out a candle flame
+c04.0007 E Figure: small bubble blowing out the large one through three taps
+c04.0008 P Smaller bubbles hold greater pressure, because pressure and curvature rise and fall together
+c04.0009 E Figure: U-tube water gauge measuring the pressure in a bubble
+c04.0010 E Figure: cylinder, straight from the side, round from above
+c04.0011 P A cylinder has half the curvature and pressure of a sphere of its diameter
+c04.0012 E Figure: spherical bubble balancing a cylinder of half its diameter
+c04.0013 P With no pressure the film still curves into a waist, an apparent absurdity
+c04.0014 E Figure: large film with a waist between two glass rings
+c04.0015 P Equal opposite curvatures cancel, so the catenoid, a hanging chain's shape, has no curvature
+c04.0016 E Figure: card disc held against the waist of the cast
+c04.0017 E Figure: chain hanging in a loop from a level stick
+c04.0019 P The caps show the pressure; lowering it takes the bubble through seven curves
+c04.0020 P First curve: outside the sphere
+c04.0021 P Second curve: the sphere
+c04.0022 P Third curve: between the sphere and the cylinder
+c04.0023 P Fourth curve: the cylinder
+c04.0024 P Fifth curve: between the cylinder and the catenoid
+c04.0025 P Sixth curve: the catenoid
+c04.0026 P Seventh curve: inside the catenoid
+c04.0027 E Figure: the curves between two rings as pressure changes
+c04.0028 P All share their cap's curvature, enclose air with least surface, and are related
+c04.0029 E Figure: candlestick shadow on the wall forming a parabola
+c04.0030 P Tilting a candlestick turns its shadow from hyperbola to parabola, ellipse, almost circle
+c04.0031 P Cone cuts are conic sections; rolled like wheels, their foci trace curved lines
+c04.0032 E Figure: cone sections, their foci and the lines these trace

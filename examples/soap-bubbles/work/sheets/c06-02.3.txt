@@ -1,0 +1,10 @@
+# *Mr. Chichester Bell's Singing Water-jet.*
+
+[c06.0059] For the rest of the apparatus, stretch and tie over the end of a tube about half an inch in diameter a piece of thin india-rubber sheet, cut from an air-ball that has not been blown out. The tube, which may be of metal or of glass, may either be fastened to a heavy foot, in which case a side tube must be joined to it, as in Fig. 47, or it may be open at both ends and be held in a clamp. It is well to put a cone of card-board on the open end (Fig. 48), if the sound is to be heard by many at a time. If the experimenter alone wishes to hear as well as possible when faint sounds are produced, he should carry a piece of smooth india-rubber tube about half an inch in diameter from the open end to his ear. This, however, would nearly deafen him with such loud noises as the tick of a watch.
+  c06.0059.01 The rest of the apparatus is very simple.
+  c06.0059.02 It is merely necessary to stretch and tie over the end of a tube about half an inch in diameter a piece of thin india-rubber sheet, cut from an air-ball that has not been blown out.
+  c06.0059.03 The tube, which may be of metal or of glass, may either be fastened to a heavy foot, in which case a side tube must be joined to it, as in Fig. 47, or it may be open at both ends and be held in a clamp.
+  c06.0059.04 It is well to put a cone of card-board on the open end (Fig. 48), if the sound is to be heard by many at a time.
+  c06.0059.05 If the experimenter alone wishes to hear as well as possible when faint sounds are produced, he should carry a piece of smooth india-rubber tube about half an inch in diameter from the open end to his ear.
+  c06.0059.06 This, however, would nearly deafen him with such loud noises as the tick of a watch.
+  LOOK gone: merely — It is merely necessary to stretch and tie over the end of a tube about half an inch in diameter a piece of thin india-rubber sheet, cut from an air-ball that has not been blown out.

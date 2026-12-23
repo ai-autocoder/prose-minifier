@@ -554,12 +554,12 @@ def read_drafts(path: Path) -> list[Draft]:
     return drafts
 
 
-def mark_lines(path: Path, example="P statement") -> list[tuple[str, str, str]]:
+def mark_lines(path: Path, example="c01.0001 P statement", number=r"c\d+\.\d+") -> list[tuple[str, str, str]]:
     rows = []
     for n, line in lines_of(path):
-        m = re.match(r"(c\d+\.\d+)\s+(\S+)\s*(.*)", line)
+        m = re.match(rf"({number})\s+(\S+)\s*(.*)", line)
         if not m:
-            raise BookError(f"{path.name} line {n}: expected “c01.0001 {example}”, found “{line[:60]}”")
+            raise BookError(f"{path.name} line {n}: expected “{example}”, found “{line[:60]}”")
         rows.append((m[1], m[2], m[3]))
     return rows
 
@@ -701,6 +701,19 @@ def forecast(work: Path) -> tuple[int, int, int]:
         carried = [b for b in blocks if marks[b.id][0] == "H" or (b.kind != "text" and marks[b.id][0] != "F")]
         expected += expected_words(blocks, marks, repeats) + sum(words(b.text) for b in carried)
     return total, filler, round(expected)
+
+
+def kept_so_far(work: Path) -> str:
+    """How much stays in the chunks that have a draft. Not shown to a writer: the content decides, not a number."""
+    work, by_id, done, was, now = Path(work), {b.id: b for b in open_work(work).blocks}, [], 0, 0
+    for chunk, ids in main_chunks(work).items():
+        if (work / f"marks/{chunk}.txt").exists() and (work / f"drafts/{chunk}.txt").exists():
+            marks = read_marks(work / f"marks/{chunk}.txt")
+            carried = [by_id[i] for i in ids if marks.get(i, ("P",))[0] == "H" or (by_id[i].kind != "text" and marks.get(i, ("P",))[0] != "F")]
+            done.append(chunk)
+            was += sum(words(by_id[i].text) for i in ids)
+            now += sum(words(b.text) for b in carried) + sum(words(d.text) for d in read_drafts(work / f"drafts/{chunk}.txt"))
+    return f"Length: {f'{now / max(1, was):.0%} kept in {len(done)} of {len(main_chunks(work))} chunks' if done else 'nothing written yet'}"
 
 
 def check_drafts(work: Path, chunks: list[str] | None = None, record=True) -> list[Issue]:
@@ -873,9 +886,9 @@ FULL_CHECKS = 3       # then stop, and let the user decide
 
 @dataclass
 class Row:
-    ids: list[str]  # the bracket it is in; empty when it was left out
-    short: str      # the condensed text, empty when it was left out
-    original: str
+    ids: list[str]             # the bracket it is in; empty when it was left out
+    short: str                 # the condensed text, empty when it was left out
+    sentences: dict[str, str]  # the original, by number: c03.0012.01, c03.0012.02, ...
 
 
 @dataclass
@@ -908,6 +921,22 @@ class Accuracy:
                 (i not in self.last or (self.last[i].issues and self.last[i].answer[0] == "DISAGREE" and self.last[i].answer[1]))]
 
 
+# shortcut: English abbreviations. A sentence cut in two only gets two verdicts, so add others when they get in the way
+NO_END = "".join(rf"(?<!\b{x}\.)" for x in ("Mr", "Mrs", "Ms", "Dr", "St", "Prof", "[Ff]ig", "No", "p", "pp", "vs", "i\\.e", "e\\.g", "[A-Z]"))
+SENTENCE_END = re.compile(rf"""(?:(?<=[.!?])|(?<=[.!?][”"')\]*])|(?<=:)){NO_END}\s+(?=["“'(\[*]*[^\W\d_a-zß-öø-ÿ])""")
+
+
+def split_sentences(text: str) -> list[str]:
+    """One verdict per paragraph let a single quote pass 600 words, so the checker gets the original sentence by sentence."""
+    out = []
+    for part in SENTENCE_END.split(text):
+        if out and words(part) < 2:
+            out[-1] += f" {part}"
+        else:
+            out.append(part)
+    return out
+
+
 def sheet_names(work: Path, chunk: str) -> list[str]:
     """The sheets of a chunk in order: c03-02.1, c03-02.2, ..."""
     return sorted((f.stem for f in (Path(work) / "sheets").glob(f"{chunk}.*.txt")), key=sheet_number)
@@ -936,15 +965,16 @@ def read_sheet(work: Path, name: str) -> dict[str, Row]:
         if line.startswith("["):
             head, _, short = line[1:].partition("] ")
             ids = head.split("+") if short else []
-        elif m := re.match(r"  (c\d+\.\d+) (.*)", line):
-            rows[m[1]] = Row(ids, short, m[2])
+        elif m := re.match(r"  ((c\d+\.\d+)\.\d+) (.*)", line):
+            rows.setdefault(m[2], Row(ids, short, {})).sentences[m[1]] = m[3]
     return rows
 
 
 def read_verdicts(work: Path, name: str) -> dict[str, list[tuple[str, list[str]]]]:
+    """By sentence. One sentence can have several: half of it is there, and the other half was cut."""
     path, verdicts = Path(work) / f"verdicts/{name}.txt", {}
     if path.exists():
-        for i, word, rest in mark_lines(path, "OK original words | short words"):
+        for i, word, rest in mark_lines(path, "c01.0001.01 OK original words | short words", r"c\d+\.\d+\.\d+"):
             verdicts.setdefault(i, []).append((word, [x.strip() for x in rest.split("|")]))
     return verdicts
 
@@ -958,38 +988,44 @@ def quoted(quote: str, text: str) -> str:
         if found < 0:
             return "does not contain"
         at, size = found + len(part), size + len(part)
-    return "needs a longer quote than" if size < min(10, len(text)) or not size else ""
+    return "needs a longer quote than" if size < min(10, len(text)) else ""
 
 
 def wrong_verdicts(rows: dict[str, Row], verdicts) -> dict[str, str]:
-    """Verdicts that do not count, by paragraph."""
-    wrong = {i: "has no verdict" for i in rows if i not in verdicts}
+    """Verdicts that do not count, by sentence."""
+    sentences = {i: (text, row) for row in rows.values() for i, text in row.sentences.items()}
+    wrong = {i: "has no verdict" for i in sentences if i not in verdicts}
+    needs = {"OK": "two parts: original words | words of the short version", "CUT": "two parts: original words | why nothing is lost",
+             "ISSUE": "three parts: original words or - | words of the short version or - | what is wrong"}
     for i, found in verdicts.items():
-        if i not in rows:
+        if i not in sentences:
             wrong[i] = "is not on this sheet"
             continue
-        row, kinds = rows[i], {word for word, _ in found}
-        if kinds - {"OK", "ISSUE"}:
-            wrong[i] = "needs the verdict OK or ISSUE"
-        elif len(kinds) == 2:
-            wrong[i] = "is both OK and ISSUE"
+        original, row = sentences[i]
         for word, parts in found:
             if i in wrong:
                 break
-            if word == "OK" and (len(parts) != 2 or not all(parts)):
-                wrong[i] = "OK needs two parts: original words | " + ("words of the short version" if row.ids else "why nothing is lost")
-            elif word == "ISSUE" and (len(parts) != 3 or not all(parts)):
-                wrong[i] = "ISSUE needs three parts: original words or - | words of the short version or - | what is wrong"
+            if word not in needs:
+                wrong[i] = "needs the verdict OK, CUT or ISSUE"
+            elif len(parts) != (3 if word == "ISSUE" else 2) or not all(parts):
+                wrong[i] = f"{word} needs {needs[word]}"
+            elif word == "OK" and not row.ids:
+                wrong[i] = "was left out, so it is CUT or ISSUE"
             elif word == "ISSUE" and parts[:2] == ["-", "-"]:
                 wrong[i] = "ISSUE has to quote the original or the short version"
             else:
-                quotes = [("the original", parts[0], row.original)]
-                if row.ids or word == "ISSUE":
-                    quotes.append(("the short version", parts[1], row.short))
-                for where, quote, text in quotes:
+                for where, quote, text in [("the original sentence", parts[0], original), ("the short version", parts[1], row.short)][:1 + (word != "CUT")]:
                     if not (word == "ISSUE" and quote == "-") and (problem := quoted(quote, text)):
                         wrong[i] = f"{where} {problem} “{quote[:60]}”"
     return wrong
+
+
+def names_error(issue: str, was: str, now: str) -> bool:
+    """Is the issue about the planted error, and not about something else in the same paragraph?"""
+    bare = lambda text: re.findall(r"[^\W_]+", visible(text).lower().replace("’", "").replace("'", ""))
+    a, b = bare(was), bare(now)
+    changed = {w for op, i, j, k, m in SequenceMatcher(None, a, b, autojunk=False).get_opcodes() if op != "equal" for w in a[i:j] + b[k:m]}
+    return bool((changed - LITTLE or changed) & set(bare(issue)))
 
 
 def planted_errors(work: Path, only: int = 0) -> dict[tuple[str, ...], tuple[str, str]]:
@@ -1020,13 +1056,14 @@ def judge(work: Path, book: Book) -> Accuracy:
         for name in sheet_names(work, chunk):
             rows, verdicts = read_sheet(work, name), read_verdicts(work, name)
             wrong, path = wrong_verdicts(rows, verdicts), work / f"answers/{name}.txt"
-            answers = {i: (x, why) for i, x, why in mark_lines(path, "AGREE what changed")} if path.exists() else {}
-            for i in (i for i in verdicts if i not in wrong):
-                row = rows[i]
-                issues = [" | ".join(parts) for word, parts in verdicts[i] if word == "ISSUE"]
+            answers = {i: (x, why) for i, x, why in mark_lines(path, "c01.0001 AGREE what changed")} if path.exists() else {}
+            for i, row in rows.items():
+                if any(x in wrong for x in row.sentences):
+                    continue  # a paragraph counts when all its sentences do
+                issues = [" | ".join(parts) for x in row.sentences for word, parts in verdicts[x] if word == "ISSUE"]
                 group = tuple(row.ids)
                 if group in planted and planted[group][1] == row.short:
-                    a.planted[group] = a.planted.get(group, False) or bool(issues)
+                    a.planted[group] = a.planted.get(group, False) or any(names_error(x, *planted[group]) for x in issues)
                     continue
                 if issues:
                     a.raised[i] += 1
@@ -1086,7 +1123,7 @@ def make_sheets(work: Path, chunks: list[str] | None = None) -> list[str]:
             hints = lost_limits(short, [by_id[x].text for x in group.get(i, [i])])
             part = f"[{'+'.join(group[i])}] {short}\n" if short else "[left out]\n"
             for x in here:
-                part += f"  {x} {by_id[x].text}\n"
+                part += "".join(f"  {x}.{n:02} {sentence}\n" for n, sentence in enumerate(split_sentences(by_id[x].text), 1))
                 part += "".join(f"  LOOK {what} — {sentence}\n" for what, sentence in hints if sentence in visible(by_id[x].text))
                 if x in a.last:  # a dispute: both sides, for the checker who decides
                     part += "".join(f"  RAISED: {issue}\n" for issue in a.last[x].issues) + f"  WRITER DISAGREES: {a.last[x].answer[1]}\n"
@@ -1150,7 +1187,7 @@ def advice(work: Path) -> str:
 
 
 def check_verdicts(work: Path, sheets: list[str] | None = None) -> list[Issue]:
-    """Did the checker judge every paragraph on the sheet, with quotes that are really there?"""
+    """Did the checker judge every sentence on the sheet, with quotes that are really there?"""
     work, issues = Path(work), []
     for name in sheets or [n for k in pick_chunks(work, None) for n in sheet_names(work, k)]:
         if not (work / f"sheets/{name}.txt").exists():
@@ -1742,6 +1779,10 @@ def status(work: Path, out_dir=Path("output")) -> str:
     marks = check_marks(work, record=False)
     drafts = [] if marks else check_drafts(work, record=False)
     try:
+        length = kept_so_far(work)
+    except BookError as e:
+        length = f"Length: {e}"
+    try:
         accuracy = ("Accuracy: finish the drafts first" if marks or any(i.level == "FAIL" for i in drafts)
                     else line("Accuracy", check_accuracy(work)) + f". {advice(work)}".rstrip(". "))
     except BookError as e:
@@ -1753,6 +1794,7 @@ def status(work: Path, out_dir=Path("output")) -> str:
         line("Marks", marks),
         "Plan: " + ("done" if (work / "plan.txt").exists() else "to do"),
         "Drafts: finish the marks first" if marks else line("Drafts", drafts),
+        length,
         accuracy,
         "Book: " + ("not built" if not out.exists() else
                     "out of date, build it again" if max(f.stat().st_mtime for f in inputs) > out.stat().st_mtime else f"built, {out}")])

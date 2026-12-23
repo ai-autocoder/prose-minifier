@@ -1,0 +1,12 @@
+c04.0030.01 OK a common bedroom candlestick with a flat round base | a common bedroom candlestick with a flat round base
+c04.0030.02 OK exactly upright near to a white wall, then you will see the shadow of the base on the wall below, and the outline of the shadow is a symmetrical curve, called a hyperbola | exactly upright near to a white wall, and the outline of the shadow of the base on the wall below is a symmetrical curve, called a hyperbola
+c04.0030.03 OK the sides of the shadow gradually branch away less and less | the sides of the shadow branch away less and less
+c04.0030.03 OK that the flame is exactly above the edge of the base | When the flame is exactly above the edge of the base
+c04.0030.03 OK the sides of the shadow near the floor will be almost parallel (Fig. 30), and the shape of the shadow will have become a curve, known as a parabola | the sides of the shadow near the floor will be almost parallel (Fig. 30), and the shape will have become a curve, known as a parabola
+c04.0030.03 OK so that the grease misses the base altogether | so that the grease misses the base altogether
+c04.0030.03 OK a curve like an oval, except that the two ends are alike, and this is called an ellipse | a curve like an oval, except that the two ends are alike, and this is called an ellipse
+c04.0030.03 CUT when you have so far tilted the candle away from the wall | the tilting is already said by "Gradually tilt the candle away from the wall"
+c04.0030.03 CUT I have it so now | a remark to the audience in the room
+c04.0030.04 OK when the candle is just level, and the grease pouring away, the shadow will be almost a circle; it would be an exact circle if the flame did not flare up | When the candle is just level, and the grease pouring away, the shadow will be almost a circle; it would be an exact circle if the flame did not flare up
+c04.0030.05 OK the curves already obtained will be reproduced in the reverse order, but above instead of below you | the curves already obtained will be reproduced in the reverse order, but above instead of below you
+c04.0030.05 OK until at last the candlestick is upside down | until the candlestick is upside down

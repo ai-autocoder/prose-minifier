@@ -1,0 +1,59 @@
+c06.0050.01 OK easily taken by the method described by Mr. Chichester Bell | easily taken by the method described by Mr. Chichester Bell
+c06.0050.02 OK a short spark from a few Leyden-jars | a short spark from a few Leyden-jars
+c06.0050.03 OK as close to the stream of water as is possible without touching | as close to the stream of water as is possible without touching
+c06.0050.04 OK may be examined with a powerful lens, and will still appear sharp | may be examined with a powerful lens, and will still appear sharp
+c06.0050.04 CUT the photograph, when taken, may be examined | a photograph can only be examined once it is taken, so the words add nothing
+c06.0050.05 OK Any rapid dry plate will do | Any rapid dry plate will do
+c06.0050.06 OK must be quite dark when the plate is placed in position, and the spark then made | must be quite dark when the plate is placed in position, and the spark then made
+c06.0050.06 CUT The room, of course, must be quite dark | filler phrase, the requirement itself is kept as "must"
+c06.0050.07 OK may be effected by sound produced in almost any way | may be effected by sound produced in almost any way
+c06.0050.08 OK magnified about three and a quarter times, was regularly broken up by simply whistling to it with a key | magnified about three and a quarter times, was regularly broken up by simply whistling to it with a key
+c06.0050.09 OK clamped at the end to the stand of a tuning-fork, which was kept sounding by electrical means | clamped at the end to the stand of a tuning-fork, which was kept sounding by electrical means
+c06.0050.09 CUT broken up regularly | "The regular breaking up of the jet may be effected by sound" two sentences earlier already says that the result is regular
+c06.0050.10 OK will answer quite as well, but is not quite so convenient | will answer quite as well, but is not quite so convenient
+c06.0050.11 OK it may be tuned to a great extent by altering the size of the orifice or the pressure of the water, or both | it may be tuned to a great extent by altering the size of the orifice or the pressure of the water, or both
+c06.0052.01 OK almost impossible to fail over this | almost impossible to fail over this experiment
+c06.0052.01 CUT very striking yet simple | praise; that it is easy is still said by "almost impossible to fail"
+c06.0052.02 OK between one-fiftieth and a quarter of an inch in the smooth part, and up to eight feet high | between one-fiftieth and a quarter of an inch in the smooth part, and up to eight feet high
+c06.0052.03 OK about four feet high, coming from an orifice anywhere near one-sixteenth of an inch in diameter | about four feet high, coming from an orifice anywhere near one-sixteenth of an inch in diameter
+c06.0052.04 OK inclined so that the water falls slightly on one side | inclined so that the water falls slightly on one side
+c06.0052.05 OK on a piece of fur or flannel which is *dry* | on a piece of fur or flannel which is *dry*
+c06.0052.06 OK it will still act on the fountain when it has ceased to produce any visible effect on pieces of paper | it will still act on the fountain when it has ceased to produce any visible effect on pieces of paper
+c06.0054.01 OK requires a little management | requires a little management
+c06.0054.01 CUT to make it work in a satisfactory manner | the purpose is already in "requires a little management"; "beautiful" is praise
+c06.0054.02 OK a neck about one-eighth of an inch in diameter at the narrowest part | a neck about one-eighth of an inch in diameter at the narrowest part
+c06.0054.03 OK after first nicking it there with a file | Nick it there with a file, and break it
+c06.0054.04 OK pinch the tubes with a screw-clip until two equal jets of water are formed | pinch the tubes with a screw-clip until two equal jets of water are formed
+c06.0054.05 OK meet in their smooth portions at every small angle | meet in their smooth portions at every small angle
+c06.0054.06 OK for a short time bounce away from one another without mixing | for a short time bounce away from one another without mixing
+c06.0054.07 OK if the water is not clean, or if air-bubbles are carried along in the pipes, the two jets will at once join together | if the water is not clean, or if air-bubbles are carried along in the pipes, the two jets will at once join together
+c06.0054.08 OK one was about half an inch above the other, and they were very slightly converging | one was about half an inch above the other, and they were very slightly converging
+c06.0054.09 OK by melting upon them a little sealing-wax | with a little melted sealing-wax
+c06.0054.10 OK two bottles about six inches above them, and screw-clips were used to regulate the supply | two bottles about six inches above them, and screw-clips were used to regulate the supply
+c06.0054.11 OK to electrically insulate it, and the corresponding nozzle was only held by its sealing-wax fastening | to electrically insulate it, and the corresponding nozzle was only held by its sealing-wax fastening
+c06.0054.12 OK had been filtered, and one was coloured blue | had been filtered, and one was coloured blue
+c06.0054.13 OK instantly caused to recombine by a piece of electrified sealing-wax six or eight feet away | instantly caused to recombine by a piece of electrified sealing-wax six or eight feet away
+c06.0054.14 OK on quietly removing the finger the jet takes up its old position and bounces off the other as before | on quietly removing the finger the jet takes up its old position and bounces off the other as before
+c06.0054.15 OK separated and made to combine ten or a dozen times in a minute | This can be done ten or a dozen times in a minute
+c06.0056.01 OK to a large number of people at once only by using an electric arc | to a large number of people at once only by using an electric arc
+c06.0056.02 OK spaces about two or three inches wide, with a hole about one-eighth of an inch in diameter between each pair of spaces | spaces about two or three inches wide, with a hole about one-eighth of an inch in diameter between each pair of spaces
+c06.0056.03 OK five inches in diameter, with six equidistant holes half an inch from the edge | five inches in diameter, with six equidistant holes half an inch from the edge
+c06.0056.03 CUT A disc of card five inches in diameter | the sentence before already calls it "a card disc"
+c06.0056.04 OK when looked at through the holes, appears quiet, or nearly quiet, when made to vibrate | when looked at through the holes, appears quiet, or nearly quiet, when made to vibrate
+c06.0056.05 OK everything described in the preceding pages, and a great deal more, will be evident | everything described in the preceding pages, and a great deal more, will be evident
+c06.0056.06 OK one of the most fascinating experiments, and it is well worth while to make an effort to succeed | one of the most fascinating experiments, and it is well worth while to make an effort to succeed
+c06.0056.07 OK one of Cuttriss and Co.'s P. 1. motors, which are very convenient for experiments of this kind | one of Cuttriss and Co.'s P. 1. motors, which are very convenient for experiments of this kind
+c06.0056.08 OK driven by four Grove's cells | driven by four Grove's cells
+c06.0056.09 OK moving the brushes slightly towards the position used for reversing the motor, until the speed is almost exactly right | moving the brushes slightly towards the position used for reversing the motor, until the speed is almost exactly right
+c06.0056.10 OK goes only just too fast, then the speed can be perfectly regulated by a very light pressure of the finger | goes only just too fast, then it can be perfectly regulated by a very light pressure of the finger
+c06.0058.01 OK about one seventy-fifth of an inch in diameter is most suitable | about one seventy-fifth of an inch in diameter is most suitable
+c06.0058.02 OK constantly turns it round and round until the end is almost entirely closed up | constantly turns it round and round until the end is almost entirely closed up
+c06.0058.03 OK suddenly and forcibly blows into the pipe | suddenly and forcibly blows into the pipe
+c06.0058.04 OK some are sure to do well | some are sure to do well
+c06.0058.05 OK a piece of thin sheet metal in which a hole of the required size has been made | a piece of thin sheet metal in which a hole of the required size has been made
+c06.0058.06 OK a head of about fifteen feet | a head of about fifteen feet
+c06.0058.07 OK must be quite free from dust and from air-bubbles | must be quite free from dust and from air-bubbles
+c06.0058.08 OK may be effected by making it pass through a piece of tube stuffed full of flannel, or cotton-wool | may be effected by making it pass through a piece of tube stuffed full of flannel, or cotton-wool
+c06.0058.09 OK about one-eighth of an inch in diameter inside, between the filter and the nozzle | about one-eighth of an inch in diameter inside, between the filter and the nozzle
+c06.0058.10 OK best not to take the water direct from the water-main, but from a cistern about fifteen feet above the nozzle | best not to take the water direct from the water-main, but from a cistern about fifteen feet above the nozzle
+c06.0058.11 OK the head of water can be easily changed so as to arrive at the best result | the head of water can then be easily changed so as to arrive at the best result

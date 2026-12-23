@@ -1,0 +1,14 @@
+c05.0001 H
+c05.0002 P Uneven drops bounce apart and scatter; electrified ones break the air-film, join, and stop scattering
+c05.0003 E Fig. 44: two clean fountains bounce apart
+c05.0004 E Fig. 45: the same jets coalesce when the sealing-wax appears
+c05.0005 P Smoke joins drops too, probably by dirt piercing the air-film, possibly by oil
+c05.0006 P Sealing-wax held closer electrifies drops so strongly that they repel and scatter
+c05.0007 P A note impresses regular waists, so drops come out alike and follow one path
+c05.0008 E Fig. 46: photograph of musical fountains
+c05.0009 P Rebounds send unequal drops along separate paths; sealing-wax shows where the little drops form
+c05.0010 P Flashes timed to the drops make them seem fixed; mistimed, they seem to drift
+c05.0011 E The fork, lit by the same flashes, stands still when the speed is right
+c05.0012 E Drops hang like pearls, march onwards or run backwards as the card's speed changes
+c05.0013 P Musical jets have a practical use, shown in Mr. Chichester Bell's experiments
+c05.0014 P Growing waists make a jet magnify vibration, and so sound; it can sing unaided

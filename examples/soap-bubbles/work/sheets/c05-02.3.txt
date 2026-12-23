@@ -1,0 +1,66 @@
+[c05.0041] I shall next place a bubble blown with air upon a ring, and blow inside it a bubble blown with a mixture of air and gas. It of course floats up and rests against the top of the outer bubble (Fig. 60). Now I shall let a little gas into the outer one, until the surrounding gas is about as heavy as the inner bubble. It now no longer rests against the top, but floats about in the centre of the large bubble (Fig. 61), just as the drop of oil did in the mixture of alcohol and water. You can see that the inner bubble is really lighter than air, because if I break the outer one, it rises rapidly to the ceiling.
+  c05.0041.01 I shall next place a bubble blown with air upon a ring, and blow inside it a bubble blown with a mixture of air and gas.
+  c05.0041.02 It of course floats up and rests against the top of the outer bubble (Fig. 60).
+  c05.0041.03 Now I shall let a little gas into the outer one, until the surrounding gas is about as heavy as the inner bubble.
+  c05.0041.04 It now no longer rests against the top, but floats about in the centre of the large bubble (Fig. 61), just as the drop of oil did in the mixture of alcohol and water.
+  c05.0041.05 You can see that the inner bubble is really lighter than air, because if I break the outer one, the inner one rises rapidly to the ceiling.
+
+[c05.0042] {img:61} Fig. 60.
+  c05.0042.01 {img:61} Fig. 60.
+
+[c05.0043] Instead of a heavy fixed ring, I shall now blow the first bubble on a light ring, made of very thin wire. This bubble contains only air. If I blow inside this a bubble with coal-gas, then the gas-bubble will press against the top of the outer one with such force as to make it carry up the wire ring and a yard of cotton, and some paper to which the cotton is tied (Fig. 62); and all this time the two bubbles are not really touching one another at all.
+  c05.0043.01 Instead of blowing the first bubble on a heavy fixed ring, I shall now blow one on a light ring, made of very thin wire.
+  c05.0043.02 This bubble contains only air.
+  c05.0043.03 If I blow inside this a bubble with coal-gas, then the gas-bubble will try and rise, and will press against the top of the outer one with such force as to make it carry up the wire ring and a yard of cotton, and some paper to which the cotton is tied (Fig. 62); and all this time, though it is the inner one only which tends to rise, the two bubbles are not really touching one another at all.
+  LOOK gone: only, tend — 62); and all this time, though it is the inner one only which tends to rise, the two bubbles are not really touching one another at all.
+
+[c05.0044] {img:62} Fig. 61.
+  c05.0044.01 {img:62} Fig. 61.
+
+[c05.0045] {img:63} Fig. 62.
+  c05.0045.01 {img:63} Fig. 62.
+
+[c05.0046] I have now blown an air-bubble on the fixed ring, pushed up inside it a wire with a ring on the end, and blown another air-bubble on this inner ring. The next bubble, inside the other two, contains gas, and when let go it rests against the top of the second bubble. I next make the second bubble a little lighter by blowing a little gas into it, and then make the outer one larger with air. I can now peel off the inner ring and take it away, leaving the two inner bubbles free, inside the outer one (Fig. 63). The multiple reflections of the brilliant colours from one bubble to the other, set off by their beautiful forms, give to the whole a degree of symmetry and splendour which you may go far to see equalled in any other way. I have only to blow a fourth bubble in *real* contact with the outer bubble and the ring, to enable it to peel off and float away with the other two inside.
+  c05.0046.01 I have now blown an air-bubble on the fixed ring, and pushed up inside it a wire with a ring on the end.
+  c05.0046.02 I shall now blow another air-bubble on this inner ring.
+  c05.0046.03 The next bubble that I shall blow is one containing gas, and this is inside the other two, and when let go it rests against the top of the second bubble.
+  c05.0046.04 I next make the second bubble a little lighter by blowing a little gas into it, and then make the outer one larger with air.
+  c05.0046.05 I can now peel off the inner ring and take it away, leaving the two inner bubbles free, inside the outer one (Fig. 63).
+  c05.0046.06 And now the multiple reflections of the brilliant colours of the different bubbles from one to the other, set off by the beautiful forms which the bubbles themselves assume, give to the whole a degree of symmetry and splendour which you may go far to see equalled in any other way.
+  c05.0046.07 I have only to blow a fourth bubble in *real* contact with the outer bubble and the ring, to enable it to peel off and float away with the other two inside.
+
+[c05.0047] {img:64} Fig. 63.
+  c05.0047.01 {img:64} Fig. 63.
+
+[c05.0048] Bubbles and drops behave in very much the same way. Let us see if this is so with electricity. You remember that a piece of electrified sealing-wax prevented a fountain of water from scattering, because where two drops met, instead of bouncing, they joined together. On these two rings are bubbles which are just resting against one another, but not really touching (Fig. 64). The instant that I take out the sealing-wax you see they join together and become one (Fig. 65). Two soap-bubbles, therefore, enable us to detect electricity, even when present in minute quantity, just as two water fountains did.
+  c05.0048.01 We have seen that bubbles and drops behave in very much the same way.
+  c05.0048.02 Let us see if electricity will produce the same effect that it did on drops.
+  c05.0048.03 You remember that a piece of electrified sealing-wax prevented a fountain of water from scattering, because where two drops met, instead of bouncing, they joined together.
+  c05.0048.04 Now there are on these two rings bubbles which are just resting against one another, but not really touching (Fig. 64).
+  c05.0048.05 The instant that I take out the sealing-wax you see they join together and become one (Fig. 65).
+  c05.0048.06 Two soap-bubbles, therefore, enable us to detect electricity, even when present in minute quantity, just as two water fountains did.
+
+[c05.0049] {img:65} Fig. 64.
+  c05.0049.01 {img:65} Fig. 64.
+
+[c05.0050] {img:66} Fig. 65.
+  c05.0050.01 {img:66} Fig. 65.
+
+[c05.0051] We can also use a pair of bubbles to prove one of the well-known actions of electricity. Inside an electrical conductor it is impossible to feel any influence of electricity outside, however much there may be, or however near you go to the surface. Let us take the two bubbles shown in Fig. 56, and bring an electrified stick of sealing-wax near. The outer bubble is a conductor; there is, therefore, no electrical action inside, and this you can see because, though the sealing-wax is so near that it pulls the bubble all to one side, and though the inner one is so close to the outer one that you cannot see between them, yet the two remain separate. Had there been the slightest electrical influence inside, even to a depth of a hundred-thousandth of an inch, the two bubbles would have instantly come together.
+  c05.0051.01 We can use a pair of bubbles to prove the truth of one of the well-known actions of electricity.
+  c05.0051.02 Inside an electrical conductor it is impossible to feel any influence of electricity outside, however much there may be, or however near you go to the surface.
+  c05.0051.03 Let us, therefore, take the two bubbles shown in Fig. 56, and bring an electrified stick of sealing-wax near.
+  c05.0051.04 The outer bubble is a conductor; there is, therefore, no electrical action inside, and this you can see because, though the sealing-wax is so near the bubble that it pulls it all to one side, and though the inner one is so close to the outer one that you cannot see between them, yet the two bubbles remain separate.
+  c05.0051.05 Had there been the slightest electrical influence inside, even to a depth of a hundred-thousandth of an inch, the two bubbles would have instantly come together.
+
+[c05.0052] {img:67} Fig. 66.
+  c05.0052.01 {img:67} Fig. 66.
+
+[c05.0053] One more experiment combines the last two, and beautifully shows the difference between an inside and an outside bubble. A plain bubble rests against the side of the pair that I have just been using. The instant that I take out the sealing-wax the two outer bubbles join, while the inner one unharmed and the heavy ring slide down to the bottom of the now single outer bubble (Fig. 66).
+  c05.0053.01 There is one more experiment which I must show, and this will be the last; it is a combination of the last two, and it beautifully shows the difference between an inside and an outside bubble.
+  c05.0053.02 I have now a plain bubble resting against the side of the pair that I have just been using.
+  c05.0053.03 The instant that I take out the sealing-wax the two outer bubbles join, while the inner one unharmed and the heavy ring slide down to the bottom of the now single outer bubble (Fig. 66).
+
+[c05.0054] I must now ask you whether that admiration and wonder which we all feel when we play with soap-bubbles has been destroyed by these lectures; or whether now that you know more about them it is not increased. I hope you will all agree with me that the actions upon which such common and every-day phenomena as drops and bubbles depend, actions which have occupied the attention of the greatest philosophers from the time of Newton to the present day, are not so trivial as to be unworthy of the attention of ordinary people like ourselves.
+  c05.0054.01 And now that our time has drawn to a close I must ask you whether that admiration and wonder which we all feel when we play with soap-bubbles has been destroyed by these lectures; or whether now that you know more about them it is not increased.
+  c05.0054.02 I hope you will all agree with me that the actions upon which such common and every-day phenomena as drops and bubbles depend, actions which have occupied the attention of the greatest philosophers from the time of Newton to the present day, are not so trivial as to be unworthy of the attention of ordinary people like ourselves.

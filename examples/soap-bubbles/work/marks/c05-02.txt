@@ -1,0 +1,40 @@
+c05.0015 E A watch against the nozzle ticks loudly, louder as the jet lengthens
+c05.0016 E Fig. 47
+c05.0017 E Fig. 48, the watch against the nozzle
+c05.0018 E A repeater watch shows the jet reproduces musical notes, not only strokes
+c05.0019 P The jet can play a tune, but responds to certain notes more than others
+c05.0020 E Fig. 49, the screw-surface
+c05.0021 P Wire frames dipped in soap give no-curvature, pressureless surfaces that are not figures of revolution
+c05.0022 E Fig. 50, films on the triangular prism
+c05.0023 P Only three films meet in an edge, six in a point, always at equal angles
+c05.0024 P Gases slowly pass through a bubble without holes; certain vapours pass very fast
+c05.0025 E Fig. 51, bubbles between glass plates
+c05.0026 E Fig. 52, bubble floating on ether vapour
+c05.0027 E Heavy ether vapour enters a bubble almost at once; the flame proves it
+c05.0028 E Fig. 53, the burning vapour
+c05.0029 E Oil and water drops seen earlier pressed together or bounced without uniting
+c05.0030 P A thin film keeps drops apart; two bubbles knocked together also stay separate
+c05.0031 E Fig. 54, two bubbles kept apart
+c05.0032 E A flat film pushes a bubble through a ring without touching it
+c05.0033 E Fig. 55, bubble pushed through the ring
+c05.0034 E A bubble inside another can be squeezed, spun and freed without the two touching
+c05.0035 E Fig. 56, bubble resting inside another
+c05.0036 E Fig. 57, inner bubble squeezed like an egg
+c05.0037 E Fig. 58, both bubbles round
+c05.0038 E Fluorescent dye stays in the inner bubble, proving an air cushion between them
+c05.0039 P A gas bubble pulling upwards takes a hanging water-drop's curves, upside down
+c05.0040 E Fig. 59, shapes of the gas bubble
+c05.0041 E Gas let into the outer bubble makes the inner one float in its centre
+c05.0042 E Fig. 60, inner bubble against the top
+c05.0043 E An inner gas bubble lifts the outer one, ring, cotton and paper without touching
+c05.0044 E Fig. 61, inner bubble floating in the centre
+c05.0045 E Fig. 62, bubbles lifting the ring
+c05.0046 E Three nested bubbles; a fourth in real contact peels the outer one off its ring
+c05.0047 E Fig. 63, the nested bubbles
+c05.0048 P Electricity joins two resting bubbles at once, so they detect even minute amounts
+c05.0049 E Fig. 64, two bubbles resting together
+c05.0050 E Fig. 65, the bubbles joined
+c05.0051 P No electrical influence inside a conductor: nested bubbles stay separate near electrified sealing-wax
+c05.0052 E Fig. 66, outer bubbles joined
+c05.0053 E Sealing-wax joins the two outer bubbles and leaves the inner one unharmed
+c05.0054 P Knowing more increases the wonder; these everyday phenomena deserve ordinary people's attention

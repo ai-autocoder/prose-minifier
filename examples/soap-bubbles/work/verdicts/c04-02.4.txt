@@ -1,0 +1,14 @@
+c04.0051.01 OK necks impressed upon the stream, even though imperceptible, develop a thousandfold in depth every fortieth of a second | necks impressed upon the stream, even though imperceptible, develop a thousandfold in depth every fortieth of a second
+c04.0051.01 OK already broken through before it has fallen many inches | already broken through before it has fallen many inches
+c04.0051.02 OK free water drops vibrate at a rate which may be found as follows | free water drops vibrate at a rate which may be found as follows
+c04.0051.03 OK two inches in diameter makes one complete vibration in one second | two inches in diameter makes one complete vibration in one second
+c04.0051.04 OK reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth | reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth
+c04.0051.05 OK between the diameter and the time of breaking up applies also to cylinders | between the diameter and the time of breaking up applies also to cylinders
+c04.0051.06 OK if pulled out of shape, and let go suddenly | if pulled out of shape and let go suddenly
+c04.0051.06 ISSUE a bead of water the size of one of those in the spider's web | the diameter of a bead in the spider's web | the author calculates for a bead of water of the same size as a web bead; the short version says that the web bead itself vibrates at this rate, though the rule was given for free water drops
+c04.0051.07 OK one eight-hundredth of an inch, and it is really even finer, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead | one eight-hundredth of an inch, and it is really even finer, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead
+c04.0051.07 CUT which makes one vibration in one second | said by "A drop two inches in diameter makes one complete vibration in one second"
+c04.0051.08 OK sixty-four thousand times a second | sixty-four thousand times a second
+c04.0051.08 CUT sixty-four thousand times as fast | the same number, since the two-inch drop makes "one complete vibration in one second"; the new "if" comes from sentence 06, "if pulled out of shape"
+c04.0051.09 OK with a diameter of rather less than one three-thousandth of an inch, would vibrate half a million times a second | with a diameter of rather less than one three-thousandth of an inch, would vibrate half a million times a second
+c04.0051.10 OK how powerful is the influence of the feebly elastic water-skin on drops of water that are sufficiently small | how powerful is its influence on drops that are sufficiently small

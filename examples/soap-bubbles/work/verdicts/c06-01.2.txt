@@ -1,0 +1,68 @@
+c06.0025.01 OK far better than most of the fancy soaps, which generally contain a little soap | far better than most of the fancy soaps, which generally contain a little soap
+c06.0025.02 OK this may be obtained from any chemist | may be obtained from any chemist
+c06.0026.01 OK do not last long enough for many of the experiments described, though they may sometimes be made to succeed | do not last long enough for many of the experiments described, though they may sometimes be made to succeed
+c06.0026.02 OK Plateau added glycerine, which greatly improves the lasting quality | Plateau added glycerine, which greatly improves the lasting quality
+c06.0026.03 OK common glycerine is not good, but Price's answers perfectly | common glycerine is not good, but Price's answers perfectly
+c06.0026.04 OK pure distilled water, but if this is not available, clean rain-water will do | pure distilled water, but if this is not available, clean rain-water will do
+c06.0026.05 OK Do not choose the first that runs from a roof after a spell of dry weather, but wait till it has rained for some time | Do not choose the first that runs from a roof after a spell of dry weather, but wait till it has rained for some time
+c06.0026.06 OK the softest water should be employed that can be obtained | use the softest water that can be obtained
+c06.0026.07 OK Plateau found that a pure soap prepared from olive-oil is still better | Plateau found that a pure soap prepared from olive-oil, called oleate of soda, is still better
+c06.0026.08 OK called oleate of soda | called oleate of soda
+c06.0026.09 OK freshly prepared from a manufacturing chemist | freshly prepared from a manufacturing chemist
+c06.0026.10 OK Old, dry stuff that has been kept a long time is not so good | Old, dry stuff is not so good
+c06.0026.10 CUT that has been kept a long time | "Old" says the same
+c06.0026.11 OK a modification of Plateau's formula, which Professors Reinold and Rücker found to answer so well | a modification of Plateau's formula, with less glycerine, which Professors Reinold and Rücker found to answer so well
+c06.0026.12 OK They used less glycerine than Plateau | a modification of Plateau's formula, with less glycerine
+c06.0026.13 CUT It is best made as follows | announces the steps that follow; that the author found nothing better is still said in "I have never found any other solution so good"
+c06.0026.14 OK three-quarters full of water | three-quarters full of water
+c06.0026.15 OK one-fortieth part of its weight of oleate of soda | one-fortieth part of its weight of oleate of soda
+c06.0026.16 OK Leave it for a day, when the oleate of soda will be dissolved | Leave it for a day, when the oleate of soda will be dissolved
+c06.0026.17 OK Nearly fill up the bottle with Price's glycerine and shake well, or pour it into another clean bottle | Nearly fill up the bottle with Price's glycerine and shake well, or pour it into another clean bottle
+c06.0026.18 OK for about a week in a dark place | for about a week in a dark place
+c06.0026.19 OK a bent glass tube which will reach to the bottom inside and still further outside | a bent glass tube reaching to the bottom inside and still further outside
+c06.0026.20 OK one or two drops of strong liquid ammonia to every pint of the liquid | one or two drops of strong liquid ammonia to every pint of the liquid
+c06.0026.21 OK keep it in a stoppered bottle in a dark place | keep it in a stoppered bottle in a dark place
+c06.0026.21 CUT Then carefully keep it | emphasis; the stopper and the dark place are what the care consists of
+c06.0026.22 OK Do not get out this stock bottle every time a bubble is to be blown | Do not get out this stock every time a bubble is to be blown
+c06.0026.22 OK but have a small working bottle | but have a small working bottle
+c06.0026.23 OK Never put any back into the stock | never put any back
+c06.0026.24 OK do not warm or filter it | do not warm or filter it
+c06.0026.25 OK Either will spoil it | as either will spoil it
+c06.0026.26 OK exposed to the air more than is necessary | exposed to the air more than is necessary
+c06.0026.27 OK still perfectly good after two years' keeping | still perfectly good after two years' keeping
+c06.0026.28 OK not because I feel sure that all the details are essential | not because I feel sure that all the details are essential
+c06.0026.28 OK because it exactly describes the way I happen to make it | because this is exactly the way I happen to make it
+c06.0026.29 OK will almost certainly answer every purpose, and the same proportions will probably be found to work well | will almost certainly answer every purpose, and the same proportions will probably be found to work well
+c06.0028.01 OK any kind of wire | any kind of wire
+c06.0028.02 OK about one-twentieth of an inch in diameter | about one-twentieth of an inch in diameter
+c06.0028.03 OK smoothly soldered without lumps | smoothly soldered without lumps
+c06.0028.04 OK the thinnest wire that is stiff enough to support the bubbles steadily | the thinnest wire that is stiff enough to support the bubbles steadily
+c06.0028.05 OK Rings two inches in diameter are convenient | Rings two inches in diameter are convenient
+c06.0028.06 OK dipping the rings in melted paraffin is recommended | dipping the rings in melted paraffin is recommended
+c06.0028.06 ISSUE I have not found any advantage from this | there is no advantage in this | the author only reports that he found no advantage himself; the short version states as a fact that there is none
+c06.0028.07 OK as this cannot be soldered, the ends must be twisted | as this cannot be soldered, the ends must be twisted
+c06.0028.08 OK nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal | nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal
+c06.0028.09 OK wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried | wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried
+c06.0030.01 ISSUE There is no difficulty in showing these experiments | - | the author's statement that these experiments are easy to show is gone, and nothing else in the section says it
+c06.0030.02 OK so as to form a film on both sides of the thread | so as to form a film on both sides of the thread
+c06.0030.03 OK wetted with the soap may be used to show that the threads are loose | wetted with the soap may be used to show that the threads are loose
+c06.0030.04 OK held for a moment in a candle-flame supplies a convenient means of breaking the film | held for a moment in a candle-flame supplies a convenient means of breaking the film
+c06.0032.01 OK spread out at one end to give a better hold for the bubble | spread out at one end to give it a better hold
+c06.0032.02 OK The tin funnel supplied with an ordinary gazogene answers perfectly | The tin funnel supplied with an ordinary gazogene answers perfectly
+c06.0032.03 OK washed before it is used again for filling the gazogene | Wash it before using it again for the gazogene
+c06.0034.01 OK most conveniently made on a small scale | most conveniently made on a small scale
+c06.0034.02 OK three-eighths or half an inch in diameter | three-eighths or half an inch in diameter
+c06.0034.03 OK for easily and quickly stopping the air from leaving either bubble, and for putting the two bubbles into communication when required | for easily and quickly stopping the air from leaving either bubble, and for putting the two bubbles into communication when required
+c06.0034.04 OK It should not be difficult to contrive to perform the experiments, using india-rubber connecting tubes | It should not be difficult, however, to use india-rubber connecting tubes
+c06.0034.04 OK pinched with spring clips to take the place of taps | pinched with spring clips, in place of taps
+c06.0034.05 OK just makes the difference between success and failure | just makes the difference between success and failure
+c06.0034.06 OK drawn out so fine that these little bubbles cannot be blown out suddenly by accident | drawn out so fine that these little bubbles cannot be blown out suddenly by accident
+c06.0034.07 OK It is very difficult, otherwise, to adjust the quantity of air | It is very difficult, otherwise, to adjust the quantity of air
+c06.0034.08 OK easily moved to or from a fixed piece of the same size closed at the other end | easily moved to or from a fixed piece of the same size closed at the other end
+c06.0034.09 OK there must be *no* film stretched across the end of the fixed tube | there must be *no* film stretched across the end of the fixed tube
+c06.0034.10 OK at first be near together, until the spherical bubble has been formed | at first be near together, until the spherical bubble has been formed
+c06.0034.11 OK until the cylinder is sufficiently long to be nearly unstable | until the cylinder is sufficiently long to be nearly unstable
+c06.0034.11 CUT more and more | "separated gradually" says the same
+c06.0034.12 OK far more evidently show, by its change of form, than it would if it were short | show far more evidently, by its change of form, than if it were short
+c06.0034.12 OK exactly balances that due to a cylindrical one | exactly balances that due to a cylindrical one
+c06.0034.13 OK a diameter which is very accurately double that of the cylinder | a diameter which is very accurately double that of the cylinder

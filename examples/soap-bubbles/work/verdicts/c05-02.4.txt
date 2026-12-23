@@ -1,0 +1,28 @@
+c05.0023.01 OK in the shape of the edges of any of the regular geometrical solids | in the shape of the edges of any of the regular geometrical solids
+c05.0023.02 OK these surfaces are all flat | these surfaces are all flat
+c05.0023.02 OK there are always three meeting each other at equal angles (Fig. 50) | there are always three meeting each other at equal angles (Fig. 50)
+c05.0023.03 OK owing to the fact that the frame is three-sided, is not surprising | As the frame is three-sided, this is not surprising
+c05.0023.04 OK you might expect that with a four-sided or square frame there would be four films meeting each other in a line down the middle | you might expect that with a square frame there would be four films meeting in a line down the middle
+c05.0023.04 CUT After looking at this three-sided frame with three films meeting down the central line | the two sentences before it say it: three-sided frame, "always three meeting each other"
+c05.0023.05 OK there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point | there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point
+c05.0023.05 CUT it is a curious thing | a remark of wonder, the fact itself is kept
+c05.0023.06 OK can only meet one another at equal angles | they can only meet one another at equal angles
+c05.0023.07 OK If for a moment by any accident four films do meet in the same edge, or if the angles are not exactly equal | If for a moment by any accident four films do meet in the same edge, or if the angles are not exactly equal
+c05.0023.07 OK never rest until they have settled down into a position in which the conditions of stability are fulfilled | never rest until the conditions of stability are fulfilled
+c05.0023.08 OK This may be illustrated by a very simple experiment which you can easily try at home | This may be illustrated by a very simple experiment which you can easily try at home
+c05.0023.08 CUT which you can now see projected upon the screen | stage direction of the lecture hall; the experiment is described in full
+c05.0023.09 OK two pieces of window-glass about half an inch apart | Two pieces of window-glass about half an inch apart
+c05.0023.10 OK a great number of bubbles are formed between the plates | a great number of bubbles are formed between the plates
+c05.0023.11 OK If the bubbles are all large enough to reach across from one plate to the other | If they are all large enough to reach across from one plate to the other
+c05.0023.11 OK nowhere more than three films meeting one another, and where they meet the angles are all equal | nowhere more than three films meeting one another, and where they meet the angles are all equal
+c05.0023.12 OK if you only look at a very short piece close to where they meet | if you only look at a very short piece close to where they meet
+c05.0023.12 OK you will see that what I have said is true | the angles really are all alike, but you will see it
+c05.0023.12 CUT and so avoid being bewildered by the curvature | "The curvature of the bubbles makes it difficult to see" gives the same reason
+c05.0023.13 OK sometimes four for a moment do meet | sometimes four films for a moment do meet
+c05.0023.13 OK settle down into their only possible position of rest (Fig. 51) | settle down into their only possible position of rest (Fig. 51)
+c05.0023.13 CUT the films at once slide over one another | said earlier in the paragraph: "the films slide over one another"; "at once" is kept
+c05.0043.01 OK on a light ring, made of very thin wire | on a light ring, made of very thin wire
+c05.0043.02 OK This bubble contains only air | This bubble contains only air
+c05.0043.03 OK press against the top of the outer one with such force as to make it carry up the wire ring and a yard of cotton | press against the top of the outer one with such force as to make it carry up the wire ring and a yard of cotton
+c05.0043.03 OK though it is the inner one only which tends to rise, the two bubbles are not really touching one another at all | though it is the inner one only which tends to rise, the two bubbles are not really touching one another at all
+c05.0043.03 CUT will try and rise | "it is the inner one only which tends to rise" says it in the same sentence

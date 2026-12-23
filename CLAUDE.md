@@ -25,11 +25,14 @@ To continue a book that was started earlier, run `python condense.py status WORK
 | `condense.py` | The script: `extract`, `check`, `plant`, `sheets`, `recheck`, `build`, `report`, `status` |
 | `test_condense.py` | Its tests |
 | `.github/workflows/tests.yml` | Runs the tests on every push, on Linux and Windows |
+| `examples/` | A finished public-domain book: original, short version, report and work folder |
 | `docs/superpowers/specs/` | The design: what was decided and why (only on this computer) |
 | `work/` | One folder per book: chunks, marks, plan, drafts, sheets, verdicts, answers |
 | `output/` | Finished books and their length reports |
 
 `work/`, `output/`, `trial/`, `docs/` and `*.epub` hold book text or book titles and stay out of git. This repository is public: never commit the title, author or text of a real book, not even as an example or test data. Invent examples.
+
+**One exception: public-domain books used as an example or a test,** in `examples/`, and only when the user has chosen the book. If it comes from Project Gutenberg, first take out the header, the licence and every mention of the name, from the original as well as the short version. Never change a finished example by hand: a test rebuilds it and compares.
 
 ## Rules
 
@@ -46,7 +49,7 @@ Run the tests after every change to `condense.py`:
 python -m unittest
 ```
 
-Tests on real books are skipped unless `EPUB_SAMPLES` names a folder with EPUB files. Run them too after a change to reading or rebuilding books. Public-domain books from [Project Gutenberg](https://www.gutenberg.org) work well: put a few in `samples/`, which stays out of git.
+The tests on real books use the one in `examples/`. Set `EPUB_SAMPLES` to a folder with EPUB files to use those instead. Run them too after a change to reading or rebuilding books. Public-domain books from [Project Gutenberg](https://www.gutenberg.org) work well: put a few in `samples/`, which stays out of git.
 
 After a change to an instruction file, try it on one chapter and compare the result with the original. No test can tell whether the meaning survived.
 

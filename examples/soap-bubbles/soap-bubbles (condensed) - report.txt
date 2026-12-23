@@ -1,0 +1,27 @@
+Chapter            Original  Condensed   Kept
+PREFACE.                285        233    82%
+LECTURE I.            7,286      5,058    69%
+LECTURE II.           6,662      5,288    79%
+LECTURE III.          6,735      5,484    81%
+PRACTICAL HINTS.      8,436      7,851    93%
+Main text            29,404     23,914    81%
+Whole file           29,598     24,108    81%
+
+Chunks a check sent back:
+  c04-01: 1 time, last for: c04.0004 is not covered: Figure: thread pulled tight into an arc by the film; c04.0005 is not covered: Figure: double thread pulled into a perfect circle; c04.0006 is not covered: Figure: air from a bubble blowing out a candle flame; c04.0007 is not covered: Figure: small bubble blowing out the large one through three taps; c04.0009 is not covered: Figure: U-tube water gauge measuring the pressure in a bubble; c04.0010 is not covered: Figure: cylinder, straight from the side, round from above; c04.0012 is not covered: Figure: spherical bubble balancing a cylinder of half its diameter; c04.0014 is not covered: Figure: large film with a waist between two glass rings; c04.0016 is not covered: Figure: card disc held against the waist of the cast; c04.0017 is not covered: Figure: chain hanging in a loop from a level stick; c04.0027 is not covered: Figure: the curves between two rings as pressure changes; c04.0029 is not covered: Figure: candlestick shadow on the wall forming a parabola; c04.0032 is not covered: Figure: cone sections, their foci and the lines these trace
+  c04-02: 4 times, last for: 2788 words, but the marks suggest about 2261
+    Reason given: dense: nearly every sentence is a measurement, an experiment step, a result or a reference to a figure; a second pass found little more to cut
+  c05-02: 3 times, last for: 2808 words, but the marks suggest about 1991
+    Reason given: step-by-step experiments: what is done, seen and proved; two passes found little more to cut
+  c06-01: 3 times, last for: 2395 words, but the marks suggest about 1822
+    Reason given: almost all recipe steps: sizes, quantities, materials and warnings; a second pass found little more to cut
+  c06-02: 2 times, last for: 2645 words, but the marks suggest about 1999
+    Reason given: instructions for building apparatus: dimensions, steps and conditions; a second pass found little more to cut
+  c06-03: 3 times, last for: 2559 words, but the marks suggest about 1895
+    Reason given: how-to instructions: steps, measurements and conditions; a second pass found little more to cut
+Accuracy check: 230 of 230 paragraphs compared with the original
+  Paragraphs with a problem: 5 (3 fixed, 2 withdrawn, 0 put back in full)
+  Full check 1: real problems in 3 of 230 paragraphs (1%), 13 of 14 planted errors caught
+  Planted errors caught: 13 of 14 (missed: c05.0043)
+  Rough estimate of paragraphs that still have a problem nobody saw: 1
+Repeats merged: 0

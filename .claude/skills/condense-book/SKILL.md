@@ -34,15 +34,25 @@ This numbers every paragraph and writes `WORK/chunks/` and `WORK/chapters.tsv` (
 
 Then read the first chunk of one chapter. **If the book is a novel, stop and tell the user** that condensing suits books you learn from, and ask whether to go on.
 
+**Write one chunk as a trial, before anything else.** Take the first chunk of a chapter in the middle of the book. One helper marks it, then another one writes it, with the texts from passes 2 and 4. For the writer, add that there is no plan yet. Then run:
+
+```
+python condense.py status WORK
+```
+
+The line "Length" says how much of the chunk was kept. **If that is more than 80%, stop.** Tell the user that the book is dense and would get only a little shorter, and ask whether to go on. Otherwise go on: the trial chunk is already marked and written, and stays.
+
+Do not tell a writer about the 80%: the content decides, not a number. The labels are no way to decide this either. Two chapters without any filler kept 50 to 59% and 90% of their words.
+
 ### 2. Mark
 
-One helper per chunk, up to 5 at the same time. Give each one only this:
+One helper per chunk that is not marked yet, up to 5 at the same time. Give each one only this:
 
 > Read `.claude/skills/condense-book/mark.md` and follow it. Work folder: `WORK`. Chunk: `c03-02`.
 
 Done when `python condense.py check WORK marks` prints "All good". This also writes `WORK/points.txt`, the list of points of the whole book.
 
-The check prints how much is filler and the length to expect. **If filler is under 5%, stop.** Tell the user the likely length and ask whether they would rather read the original.
+The check also prints how much is filler and a rough length to expect. Neither is a reason to stop: the trial has shown what the book allows.
 
 ### 3. Compare the chapters, before writing
 
@@ -57,6 +67,8 @@ Done when `WORK/plan.txt` exists.
 One helper per chunk, up to 5 at the same time. Different chapters can run side by side. **The chunks of one chapter go in order**, because each writer reads the end of the draft before it.
 
 > Read `.claude/skills/condense-book/write.md` and follow it. Work folder: `WORK`. Chunk: `c03-02`.
+
+The trial chunk was written before there was a plan. If a line of `plan.txt` names one of its paragraphs, let a new helper apply that line to the draft, and nothing else.
 
 ### 5. Check
 
@@ -109,7 +121,7 @@ Do not show the errors to anyone, and do not tell a checker that there are any. 
 python condense.py sheets WORK
 ```
 
-It prints their names, such as `c03-02.1`, and their length, for everything that still needs a check. A sheet has about 3,000 words at most, because a checker who reads more at a time misses more. If it prints "Nothing to check", go to d.
+It prints their names, such as `c03-02.1`, and their length, for everything that still needs a check. The original is cut into numbered sentences, and the checker owes a verdict for every one: with one per paragraph, a single quote passed 600 words. A sheet has about 3,000 words at most, because a checker who reads more at a time misses more. If it prints "Nothing to check", go to d.
 
 Under some paragraphs the script adds a `LOOK` line: a word that limits a claim, such as "often", is gone or new. The checker settles each one.
 

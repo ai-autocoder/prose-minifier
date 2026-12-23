@@ -1,0 +1,53 @@
+c05.0015.01 OK remove the piece of wood | instead of the piece of wood
+c05.0015.02 OK though it is so small that you cannot detect it, jolts the nozzle also, and thus causes a neck to form in the jet of water which will grow as it travels | though so small that you cannot detect it, jolts the nozzle also, and causes a neck to form in the jet which will grow as it travels
+c05.0015.03 CUT notice how the vibration is magnified by the action I have described | a pointer back; the magnifying is told by "will grow as it travels, and so produce a loud tick" and "gradually gets louder and louder"
+c05.0015.04 OK I now hold the nozzle close to the rubber sheet, and you can hear nothing | With the nozzle close to the rubber sheet, you can hear nothing
+c05.0015.05 OK a faint echo is produced, which gradually gets louder and louder, until at last it is more like a hammer striking an anvil | a faint echo gradually gets louder and louder, until it is more like a hammer striking an anvil
+c05.0016.01 OK {img:48} Fig. 47. | {img:48} Fig. 47.
+c05.0017.01 OK {img:49} Fig. 48. | {img:49} Fig. 48.
+c05.0018.01 OK I shall now change this watch for another | I shall now change this watch for a repeater
+c05.0018.01 CUT thanks to a friend, I am able to use | thanks to the lender of the watch, a courtesy of the lecture room
+c05.0018.02 OK it will strike, first the hour, then the quarters, and then the minutes | it will strike, first the hour, then the quarters, and then the minutes
+c05.0018.03 CUT the water-jet will enable you all to hear what time it is | announcement; the result follows at once in "Six minutes after half-past four" and "Not only did you hear the number of strokes"
+c05.0018.04 OK one, two, three, four;... ting-tang, ting-tang;... one, two, three, four, five, six | one, two, three, four;... ting-tang, ting-tang;... one, two, three, four, five, six
+c05.0018.05 OK Six minutes after half-past four | Six minutes after half-past four
+c05.0018.06 OK the jet faithfully reproduced the musical notes, so that you could distinguish one note from the others | the jet faithfully reproduced the musical notes, so that you could distinguish one from the others
+c05.0019.01 OK simply making the nozzle rest against a long stick, which is pressed upon a musical-box | making the nozzle rest against a long stick, which is pressed upon a musical-box
+c05.0019.02 OK you can hardly hear anything; but the moment that the nozzle is made to rest against the stick and the water is directed upon the india-rubber sheet | You can hardly hear anything; but the moment that the nozzle rests against the stick and the water is directed upon the india-rubber sheet
+c05.0019.03 OK it is now evident that a fountain can even play a tune | it is now evident that a fountain can even play a tune
+c05.0019.04 CUT one peculiarity which is perfectly evident | only announces the peculiarity, which "The jet, however, breaks up at certain rates more easily than at others" then states
+c05.0019.05 OK it will respond to certain sounds in preference to others | will respond to certain sounds in preference to others
+c05.0019.06 OK producing much the same effect that follows if you lay a penny upon the upper strings | much as if you lay a penny upon the upper strings
+c05.0020.01 OK {img:50} Fig. 49. | {img:50} Fig. 49.
+c05.0021.01 OK the catenoid and the plane were the only figures of revolution which had no curvature, and which therefore produced no pressure | the catenoid and the plane were the only figures of revolution which had no curvature, and which therefore produced no pressure
+c05.0021.02 OK apparently curved in all directions and yet have no curvature, and which therefore produce no pressure; but these are not figures of revolution | apparently curved in all directions and yet have no curvature, and produce no pressure; but these are not figures of revolution
+c05.0021.03 OK produced in any quantity by making wire frames of various shapes and dipping them in soap and water | produced in any quantity by making wire frames of various shapes and dipping them in soap and water
+c05.0021.04 CUT a wonderful variety of surfaces of no curvature will be seen | repeats the sentence before it: "plenty of other surfaces" produced "in any quantity" with "frames of various shapes"
+c05.0021.05 OK One such surface is that known as the screw-surface | One such is the screw-surface
+c05.0021.06 OK it is only necessary to take a piece of wire wound a few times in an open helix (commonly called spiral), and to bend the two ends so as to meet a second wire passing down the centre | Take a piece of wire wound a few times in an open helix (commonly called spiral), and bend the two ends so as to meet a second wire passing down the centre
+c05.0021.07 OK developed by dipping this frame in soap-water is well worth seeing (Fig. 49) | developed by dipping this frame is well worth seeing (Fig. 49)
+c05.0021.08 OK impossible to give any idea of the perfection of the form in a figure, but fortunately this is an experiment which any one can easily perform | No figure can give any idea of its perfection, but any one can easily perform the experiment
+c05.0022.01 OK {img:51} Fig. 50. | {img:51} Fig. 50.
+c05.0023.01 OK the edges of any of the regular geometrical solids, very beautiful figures will be found upon them after they have been dipped | the edges of any of the regular geometrical solids, very beautiful figures will be found upon it after it has been dipped
+c05.0023.02 OK there are always three meeting each other at equal angles (Fig. 50) | there are always three meeting each other at equal angles (Fig. 50)
+c05.0023.03 OK owing to the fact that the frame is three-sided, is not surprising | As the frame is three-sided, this is not surprising
+c05.0023.04 OK you might expect that with a four-sided or square frame there would be four films meeting each other in a line down the middle | you might expect that with a square frame there would be four films meeting in a line down the middle
+c05.0023.05 OK there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point | there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point
+c05.0023.06 OK the films and edges can only meet one another at equal angles | they can only meet one another at equal angles
+c05.0023.07 OK four films do meet in the same edge | four films do meet in the same edge, then the form is unstable
+c05.0023.07 ISSUE or if the angles are not exactly equal | - | the second cause of instability is gone: the author says the form is also unstable, and the films slide, when the angles are not exactly equal; the short version names only the case of four films
+c05.0023.07 CUT it cannot last | said by "the form is unstable; the films slide over one another and never rest"
+c05.0023.08 OK a very simple experiment which you can easily try at home | a very simple experiment which you can easily try at home
+c05.0023.08 CUT which you can now see projected upon the screen | staging of the lecture room, nothing for a reader
+c05.0023.09 OK two pieces of window-glass about half an inch apart | Two pieces of window-glass about half an inch apart
+c05.0023.10 OK a great number of bubbles are formed between the plates | a great number of bubbles are formed between the plates
+c05.0023.11 OK If the bubbles are all large enough to reach across from one plate to the other | If they are all large enough to reach across from one plate to the other
+c05.0023.12 OK if you only look at a very short piece close to where they meet | if you only look at a very short piece close to where they meet
+c05.0023.12 CUT and so avoid being bewildered by the curvature | the reason is in the same sentence: "The curvature of the bubbles makes it difficult to see at first"
+c05.0023.13 OK sometimes four for a moment do meet, but that then the films at once slide over one another and settle down into their only possible position of rest | sometimes four films for a moment do meet, but at once settle down into their only possible position of rest
+c05.0024.01 OK generally under pressure, which is produced by its elasticity and curvature | generally under pressure, which is produced by its elasticity and curvature
+c05.0024.02 OK it would soon shut up, as it did when a ring was hung upon one, and the film within the ring was broken | it would soon shut up, as it did when a ring was hung upon one, and the film within the ring was broken
+c05.0024.03 OK you would expect that a gas like air could not pass through | you would expect that a gas like air could not pass through
+c05.0024.04 OK gases can slowly get through to the other side, and in the case of certain vapours the process is far more rapid | gases can slowly get through, and in the case of certain vapours the process is far more rapid
+c05.0025.01 OK {img:52} Fig. 51. | {img:52} Fig. 51.
+c05.0026.01 OK {img:53} Fig. 52. | {img:53} Fig. 52.

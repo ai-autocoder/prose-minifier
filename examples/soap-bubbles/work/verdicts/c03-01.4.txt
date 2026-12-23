@@ -1,0 +1,53 @@
+c03.0004.01 OK will, I hope, in no way fall away in consequence of these lectures; I think you will find that it will grow | will, I hope, in no way fall away in consequence of these lectures; I think you will find that it will grow
+c03.0004.01 CUT so beautifully portrayed by Millais in a picture, copies of which, thanks to modern advertising enterprise, some of you may possibly have seen | a passing joke about an advertising picture; "some", "may" and "possibly" belong only to who has seen that picture
+c03.0004.02 OK we are not the only juveniles who have played with bubbles | We are not the only juveniles who have played with bubbles
+c03.0004.02 CUT You may be interested to hear that | an announcement; "may" limits only the interest of the audience, not the claim
+c03.0004.03 OK though no mention of this is made by any of the classical authors, we know that they did, because there is an Etruscan vase in the Louvre | though no mention of this is made by any of the classical authors, we know that they did, because there is an Etruscan vase in the Louvre
+c03.0004.04 OK no means of telling now whose soap they used | no means of telling now whose soap they used
+c03.0006.01 CUT why I am going to show experiments at all | announces the topic; the reason itself follows in "their chief object is to enable you to see for yourselves"
+c03.0006.02 CUT because it would be so dreadfully dull if I didn't | banter; the point returns in "make these lectures a little less dull, so much the better"
+c03.0006.03 CUT Perhaps it would. | banter that goes with sentence 02
+c03.0006.04 CUT that is not the only reason | said by "so much the better; but their chief object is"
+c03.0006.05 OK when we want to find out anything that we do not know | When we want to find out anything that we do not know
+c03.0006.05 CUT there are two ways of proceeding | the two ways themselves are given with "we may either ask" and "or else we may"
+c03.0006.06 OK which is a very good plan if anybody happens to be able to answer our question; or else we may adopt the other plan, and by arranging an experiment, try for ourselves | which is a very good plan if anybody happens to be able to answer our question; or else we may, by arranging an experiment, try for ourselves
+c03.0006.07 OK always ready to give a correct answer, provided we ask properly, that is, provided we arrange a proper experiment | always ready to give a correct answer, provided we arrange a proper experiment
+c03.0006.08 OK their chief object is to enable you to see for yourselves what the true answers are | their chief object is to enable you to see for yourselves what the true answers are
+c03.0006.08 OK not a conjuring trick, something simply to make you wonder | not a conjuring trick, something simply to make you wonder
+c03.0006.08 CUT nor is it simply shown because it is beautiful, or because it serves to relieve the monotony of a lecture | the same is said by "if any of the experiments I show are beautiful, or make these lectures a little less dull, so much the better; but their chief object"
+c03.0008.01 CUT an experiment which you have all probably tried dozens of times | introduction to the experiment, no claim about water
+c03.0008.02 OK I have in my hand a common camel's-hair brush | I have in my hand a common camel's-hair brush
+c03.0008.03 OK you say the hairs cling together because the brush is wet | the hairs cling together (right hand), because they are wet, as we are in the habit of saying
+c03.0008.03 CUT If you want to make the hairs cling together and come to a point, you wet it | everyday lead-in; the wetting and clinging are shown right after with "I dip it in the water, and on taking it out, the hairs cling together"
+c03.0008.04 OK I hold it in front of the lantern, and you can see it enlarged upon the screen | held in front of the lantern so that you can see it enlarged upon the screen
+c03.0008.04 CUT as you cannot see this brush across the room | the purpose is still there in "so that you can see it enlarged"; "not" is only about the size of the room
+c03.0008.05 OK it is dry, and the hairs are separately visible | it is dry, and the hairs are separately visible
+c03.0008.06 OK on taking it out, the hairs, as we expected, cling together (Fig. 1, right hand), because they are wet, as we are in the habit of saying | on taking it out, the hairs cling together (right hand), because they are wet, as we are in the habit of saying
+c03.0008.07 OK the hairs do not cling at all (Fig. 1, middle), and yet they surely are wet now | the hairs do not cling at all (middle), and yet they surely are wet now
+c03.0008.07 CUT being actually in the water | said by "when I hold the brush in the water"
+c03.0008.08 CUT the reason which we always give is not exactly correct | said by "cling together not only because they are wet, but for some other reason as well"
+c03.0008.09 OK cling together not only because they are wet, but for some other reason as well which we do not yet know | cling together not only because they are wet, but for some other reason as well which we do not yet know
+c03.0008.09 CUT requires nothing more than a brush and a glass of water | both objects are seen in the experiment itself
+c03.0008.10 OK a very common belief as to opening our eyes under water is not founded on fact | It is also very commonly said that … This is not the case at all
+c03.0008.11 OK if you dive into the water with your eyes shut you cannot see properly when you open them under water, because the water gums the eyelashes down over the eyes; and therefore you must dive in with your eyes open | if you dive with your eyes shut you cannot see properly when you open them under water, because the water gums the eyelashes down over the eyes, and that you must therefore dive in with your eyes open
+c03.0008.12 OK this is not the case at all; it makes no difference whether your eyes are open or not when you dive in, you can open them and see just as well either way | This is not the case at all; you can open them and see just as well either way
+c03.0008.13 OK does not cause the hairs to cling together or to anything else when under the water, it is only when taken out | does not cause the hairs to cling together or to anything else when under the water, but only when taken out
+c03.0008.14 CUT though it has not explained why the hairs cling together, has at any rate told us that the reason always given is not sufficient | repeats 09: "not only because they are wet, but for some other reason as well which we do not yet know"
+c03.0018.01 OK there is this elastic layer or skin on pure clean water | this elastic skin on pure clean water
+c03.0018.02 OK sufficiently coarse to allow a common pin to be put through any of the holes | any of which will let a common pin through
+c03.0018.03 OK about eleven thousand of these holes in the bottom of the sieve | about eleven thousand holes in the bottom
+c03.0018.04 OK some materials, such as paraffin wax, of which paraffin candles are made, are not wetted or really touched by water | some materials, such as paraffin wax, are not wetted or really touched by water
+c03.0018.04 CUT if it is dipped in water it comes out wet | explains the everyday word "wetted", which the reader knows
+c03.0018.05 OK so as to coat the wire all over with it, but I have shaken it well while hot to knock the paraffin out of the holes | so as to coat the wire all over, and shaken it well while hot to knock the paraffin out of the holes
+c03.0018.06 CUT the holes, all except one or two, are open, and that a common pin can be passed through readily enough | the open holes are clear from "any of which will let a common pin through", "to knock the paraffin out of the holes" and the outcome "in a moment it has all escaped"; nobody will think the wax holds the water, and one or two blocked holes out of eleven thousand change nothing
+c03.0018.07 CUT This then is the apparatus. | transition
+c03.0018.08 OK it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched | it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched
+c03.0018.08 CUT it ought not to run through these holes very readily | the weaker form of the claim that follows at once, "ought not to be able to get through at all unless forced"
+c03.0018.09 OK only true if the water does not wet or really touch the wire | only true if the water does not wet or really touch the wire
+c03.0018.10 OK from striking the bottom with so much force as to drive it through, I have laid a small piece of paper in the sieve, and am pouring the water on to the paper | from striking the bottom with so much force as to drive it through, I pour it on to a small piece of paper in the sieve
+c03.0018.11 OK about half a tumbler of water, and I might put in more | about half a tumbler of water, and I might put in more
+c03.0018.12 OK I take away the paper but not a drop runs through | I take away the paper but not a drop runs through
+c03.0018.13 OK If I give the sieve a jolt then the water is driven to the other side, and in a moment it has all escaped | If I give the sieve a jolt, in a moment it has all escaped
+c03.0018.14 CUT remind you of one of the exploits of our old friend Simple Simon | a nursery-rhyme aside that leads into two quoted lines, no claim about water
+c03.0027.01 CUT And so on. | closes the quotation from the poem, says nothing
+c03.0027.02 OK if the sieve is large enough and the water is not too rough | if the sieve is large enough and the water is not too rough

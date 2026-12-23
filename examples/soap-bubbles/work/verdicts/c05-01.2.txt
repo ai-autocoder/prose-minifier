@@ -1,0 +1,47 @@
+c05.0007.01 OK why the tuning-fork made the drops follow in one line, but I shall explain | I shall now explain why the tuning-fork made the drops follow in one line
+c05.0007.01 CUT You possibly already see | address to the audience, a guess that some have worked it out; the explanation itself follows in full
+c05.0007.02 OK caused by a rapid vibration; the more rapid the vibration the higher is the pitch of the note | caused by a rapid vibration; the more rapid the vibration the higher is the pitch
+c05.0007.02 CUT as is well known | aside, the fact is stated plainly without it
+c05.0007.03 OK I have a tooth-wheel which I can turn round | when I turn this tooth-wheel slowly
+c05.0007.03 CUT very rapidly if I wish | build-up; "As I make it turn faster and faster" shows the same
+c05.0007.04 OK turning slowly you can hear the separate teeth knocking against a card | slowly you can hear the separate teeth knocking against a card
+c05.0007.04 CUT that I am holding in the other hand | stage business, does not bear on how the note arises
+c05.0007.05 OK I am now turning faster, and the card is giving out a note of a low pitch | As I make it turn faster and faster, the card gives out a note of a low pitch
+c05.0007.06 OK the pitch of the note gradually rises, and it would, if I could only turn fast enough, give so high a note that we should not be able to hear it | which gradually rises, and it would, if I could only turn fast enough, be so high that we should not be able to hear it
+c05.0007.07 OK vibrates at a certain definite rate, and therefore gives a definite note | vibrates at a certain definite rate, and therefore gives a definite note
+c05.0007.08 OK vibrates 128 times in every second | vibrates 128 times in every second
+c05.0007.09 OK but almost imperceptibly, 128 times a second, and to impress upon the issuing cylinder of water 128 imperceptible waists every second | but almost imperceptibly, and to impress upon the issuing cylinder of water 128 imperceptible waists every second
+c05.0007.10 OK what size the jet is, and how fast the water is issuing, whether these waists are about four and a half diameters apart | It depends on the size of the jet, and how fast the water is issuing, whether these waists are about four and a half diameters apart
+c05.0007.11 OK If the jet is larger, the water must pass more quickly, or under a greater pressure, for this to be the case; if the jet is finer, a smaller speed will be sufficient | If the jet is larger, the water must pass more quickly, or under a greater pressure; if it is finer, a smaller speed will be sufficient
+c05.0007.12 OK anywhere about four diameters apart, then even though they are so slightly developed that if you had an exact drawing of them, you would not be able to detect the slightest change of diameter, they will grow at a great speed | anywhere about four diameters apart, then even though they are so slight that in an exact drawing you would not be able to detect them, they will grow at a great speed
+c05.0007.12 OK therefore the water column will break up regularly, every drop will be like the one behind it | the water column will break up regularly. The drops then are all alike in every respect
+c05.0007.12 CUT not all different, as is the case when the breaking of the water merely depends upon accidental tremors | repeat of c05.0002, where the short version keeps that accidental tremors break the cylinder up irregularly into drops of different sizes
+c05.0007.13 OK If the drops then are all alike in every respect, of course they all follow the same path, and so appear to fall in a continuous stream | The drops then are all alike in every respect, so they all follow the same path, and appear to fall in a continuous stream
+c05.0007.14 OK about four and a half diameters apart, then the jet will break up most easily | At about four and a half diameters the jet will break up most easily
+c05.0007.14 OK under the influence of a considerable range of notes, which cause the waists to be formed at other distances, provided they are more than three diameters apart | under the influence of a considerable range of notes, provided the waists are more than three diameters apart
+c05.0007.14 CUT as I have said | back-reference only
+c05.0007.15 OK then very often each will produce its own effect, and the result is the alternate formation of drops of different sizes | then very often each will produce its own effect, and the result is the alternate formation of drops of different sizes
+c05.0007.15 OK make the jet divide into two separate streams | make the jet divide into two separate streams
+c05.0007.16 OK three, four, or even many more distinct streams may be produced | three, four, or even many more distinct streams may be produced
+c05.0008.01 OK {img:47} Fig. 46. | {img:47} Fig. 46.
+c05.0009.01 OK photographs of some of these musical fountains, taken by the instantaneous flash of an electric spark | photographs of musical fountains, taken by the instantaneous flash of an electric spark
+c05.0009.01 OK the separate paths described by the drops of different sizes | the separate paths described by the drops of different sizes
+c05.0009.02 OK eight distinct fountains all breaking from the same jet | eight distinct fountains all breaking from the same jet
+c05.0009.02 OK each of which is clearly marked out by a perfectly regular series of drops | each clearly marked out by a perfectly regular series of drops
+c05.0009.02 CUT but following quite distinct paths | said by "eight distinct fountains" and by "the separate paths" one sentence before
+c05.0009.03 OK in the act of bouncing against one another, and flattened when they meet, as if they were india-rubber balls | in the act of bouncing against one another, and flattened when they meet, as if they were india-rubber balls
+c05.0009.04 ISSUE is to hurry on the upper and more forward drop, and to retard the other one | is to retard the upper and more forward drop, and to hurry on the other one | reversed: the rebound speeds up the forward drop and slows the other, the short version says the opposite
+c05.0009.04 OK so to make them travel with slightly different velocities and directions | so to make them travel with slightly different velocities and directions
+c05.0009.05 OK for this reason that they afterwards follow distinct paths | for this reason that they afterwards follow distinct paths
+c05.0009.06 OK had no doubt been acted on in a similar way | had no doubt been acted on in a similar way
+c05.0009.06 OK was just outside the photographic plate, and so there is no record of what occurred | this happened just outside the photographic plate, and so there is no record of it
+c05.0009.07 OK are generally thrown out from the side of a fountain of water under the influence of a musical sound | are generally thrown out from the side of a fountain under the influence of a musical sound
+c05.0009.07 OK after which they describe regular little curves of their own | after which they describe regular little curves of their own
+c05.0009.07 CUT quite distinct from the main stream | said by "thrown out from the side" and "curves of their own"
+c05.0009.08 OK can only get out sideways after one or two bouncings from the regular drops in front and behind | can only get out sideways after one or two bouncings from the regular drops in front and behind
+c05.0009.09 OK really formed below the place where they first appear | really formed below the place where they first appear
+c05.0009.09 OK electrified sealing-wax and holding it near the stream close to the nozzle and gradually raising it | electrified sealing-wax near the stream close to the nozzle and gradually raising it
+c05.0009.10 OK act on them more powerfully than on the large drops, and immediately pull them out from a place where the moment before none seemed to exist | act on them more powerfully than on the large drops, and immediately pull them out from a place where the moment before none seemed to exist
+c05.0009.11 OK being met by the resistance of the air, the orbits are spirals, and the little drops after many revolutions ultimately fall upon the wax | being met by the resistance of the air, the orbits are spirals, and the little drops after many revolutions ultimately fall upon the wax
+c05.0009.11 OK if their motion through space were interfered with by friction of any kind | if their motion were interfered with by friction of any kind
+c05.0009.11 CUT into the sun after many revolutions | "after many revolutions" is said of the drops in the same sentence, and the planets are compared to them

@@ -1,0 +1,77 @@
+[c05.0015] On placing against the nozzle, instead of the piece of wood, an ordinary lever watch, the jolt imparted to the case at every tick, though so small that you cannot detect it, jolts the nozzle also, and causes a neck to form in the jet which will grow as it travels, and so produce a loud tick, audible in every part of this large room (Fig. 48). With the nozzle close to the rubber sheet, you can hear nothing. As I raise it a faint echo gradually gets louder and louder, until it is more like a hammer striking an anvil than the tick of a watch.
+  c05.0015.01 I will now remove the piece of wood.
+  c05.0015.02 On placing against the nozzle an ordinary lever watch, the jolt which is imparted to the case at every tick, though it is so small that you cannot detect it, jolts the nozzle also, and thus causes a neck to form in the jet of water which will grow as it travels, and so produce a loud tick, audible in every part of this large room (Fig. 48).
+  c05.0015.03 Now I want you to notice how the vibration is magnified by the action I have described.
+  c05.0015.04 I now hold the nozzle close to the rubber sheet, and you can hear nothing.
+  c05.0015.05 As I gradually raise it a faint echo is produced, which gradually gets louder and louder, until at last it is more like a hammer striking an anvil than the tick of a watch.
+
+[c05.0016] {img:48} Fig. 47.
+  c05.0016.01 {img:48} Fig. 47.
+
+[c05.0017] {img:49} Fig. 48.
+  c05.0017.01 {img:49} Fig. 48.
+
+[c05.0018] I shall now change this watch for a repeater, that is, if you press upon a nob it will strike, first the hour, then the quarters, and then the minutes. Listen! one, two, three, four;... ting-tang, ting-tang;... one, two, three, four, five, six. Six minutes after half-past four. Not only did you hear the number of strokes, but the jet faithfully reproduced the musical notes, so that you could distinguish one from the others.
+  c05.0018.01 I shall now change this watch for another which, thanks to a friend, I am able to use.
+  c05.0018.02 This watch is a repeater, that is, if you press upon a nob it will strike, first the hour, then the quarters, and then the minutes.
+  c05.0018.03 I think the water-jet will enable you all to hear what time it is.
+  c05.0018.04 Listen! one, two, three, four;... ting-tang, ting-tang;... one, two, three, four, five, six.
+  c05.0018.05 Six minutes after half-past four.
+  c05.0018.06 You notice that not only did you hear the number of strokes, but the jet faithfully reproduced the musical notes, so that you could distinguish one note from the others.
+
+[c05.0019] I can in the same way make the jet play a tune by making the nozzle rest against a long stick, which is pressed upon a musical-box, shut up in a double box of thick felt. You can hardly hear anything; but the moment that the nozzle rests against the stick and the water is directed upon the india-rubber sheet, the sound is loudly heard, I hope, in every part of the room. It is usual to describe a fountain as playing, but it is now evident that a fountain can even play a tune. The jet, however, breaks up at certain rates more easily than at others, and will respond to certain sounds in preference to others. You can hear that as the musical-box plays, certain notes are emphasized in a curious way, much as if you lay a penny upon the upper strings of a horizontal piano.
+  c05.0019.01 I can in the same way make the jet play a tune by simply making the nozzle rest against a long stick, which is pressed upon a musical-box.
+  c05.0019.02 The musical-box is carefully shut up in a double box of thick felt, and you can hardly hear anything; but the moment that the nozzle is made to rest against the stick and the water is directed upon the india-rubber sheet, the sound of the box is loudly heard, I hope, in every part of the room.
+  c05.0019.03 It is usual to describe a fountain as playing, but it is now evident that a fountain can even play a tune.
+  c05.0019.04 There is, however, one peculiarity which is perfectly evident.
+  c05.0019.05 The jet breaks up at certain rates more easily than at others, or, in other words, it will respond to certain sounds in preference to others.
+  c05.0019.06 You can hear that as the musical-box plays, certain notes are emphasized in a curious way, producing much the same effect that follows if you lay a penny upon the upper strings of a horizontal piano.
+
+[c05.0020] {img:50} Fig. 49.
+  c05.0020.01 {img:50} Fig. 49.
+
+[c05.0021] Now, on returning to our soap-bubbles, you may remember that the catenoid and the plane were the only figures of revolution which had no curvature, and which therefore produced no pressure. There are plenty of other surfaces which are apparently curved in all directions and yet have no curvature, and produce no pressure; but these are not figures of revolution, that is, they cannot be obtained by simply spinning a curved line about an axis. They may be produced in any quantity by making wire frames of various shapes and dipping them in soap and water. One such is the screw-surface. Take a piece of wire wound a few times in an open helix (commonly called spiral), and bend the two ends so as to meet a second wire passing down the centre. The surface developed by dipping this frame is well worth seeing (Fig. 49). No figure can give any idea of its perfection, but any one can easily perform the experiment.
+  c05.0021.01 Now, on returning to our soap-bubbles, you may remember that I stated that the catenoid and the plane were the only figures of revolution which had no curvature, and which therefore produced no pressure.
+  c05.0021.02 There are plenty of other surfaces which are apparently curved in all directions and yet have no curvature, and which therefore produce no pressure; but these are not figures of revolution, that is, they cannot be obtained by simply spinning a curved line about an axis.
+  c05.0021.03 These may be produced in any quantity by making wire frames of various shapes and dipping them in soap and water.
+  c05.0021.04 On taking them out a wonderful variety of surfaces of no curvature will be seen.
+  c05.0021.05 One such surface is that known as the screw-surface.
+  c05.0021.06 To produce this it is only necessary to take a piece of wire wound a few times in an open helix (commonly called spiral), and to bend the two ends so as to meet a second wire passing down the centre.
+  c05.0021.07 The screw-surface developed by dipping this frame in soap-water is well worth seeing (Fig. 49).
+  c05.0021.08 It is impossible to give any idea of the perfection of the form in a figure, but fortunately this is an experiment which any one can easily perform.
+  LOOK gone: only — To produce this it is only necessary to take a piece of wire wound a few times in an open helix (commonly called spiral), and to bend the two ends so as to meet a second wire passing down the centre.
+  LOOK new: not — It is impossible to give any idea of the perfection of the form in a figure, but fortunately this is an experiment which any one can easily perform.
+
+[c05.0022] {img:51} Fig. 50.
+  c05.0022.01 {img:51} Fig. 50.
+
+[c05.0023] If a wire frame is made in the shape of the edges of any of the regular geometrical solids, very beautiful figures will be found upon it after it has been dipped in soap-water. In the case of the triangular prism these surfaces are all flat, and at the edges where they meet there are always three meeting each other at equal angles (Fig. 50). As the frame is three-sided, this is not surprising, and you might expect that with a square frame there would be four films meeting in a line down the middle. But it does not matter how irregular the frame may be, or how complicated a mass of froth may be, there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point, and they can only meet one another at equal angles. If for a moment by any accident four films do meet in the same edge, then the form is unstable; the films slide over one another and never rest until the conditions of stability are fulfilled. This may be illustrated by a very simple experiment which you can easily try at home. Two pieces of window-glass about half an inch apart form the sides of a sort of box into which some soap and water have been poured. On blowing through a pipe immersed in the water, a great number of bubbles are formed between the plates. If they are all large enough to reach across from one plate to the other, you will see that there are nowhere more than three films meeting one another, and where they meet the angles are all equal. The curvature of the bubbles makes it difficult to see at first that the angles really are all alike, but you will see it if you only look at a very short piece close to where they meet. If you are quick, you will also see that sometimes four films for a moment do meet, but at once settle down into their only possible position of rest (Fig. 51).
+  c05.0023.01 Then again, if a wire frame is made in the shape of the edges of any of the regular geometrical solids, very beautiful figures will be found upon them after they have been dipped in soap-water.
+  c05.0023.02 In the case of the triangular prism these surfaces are all flat, and at the edges where these planes meet one another there are always three meeting each other at equal angles (Fig. 50).
+  c05.0023.03 This, owing to the fact that the frame is three-sided, is not surprising.
+  c05.0023.04 After looking at this three-sided frame with three films meeting down the central line, you might expect that with a four-sided or square frame there would be four films meeting each other in a line down the middle.
+  c05.0023.05 But it is a curious thing that it does not matter how irregular the frame may be, or how complicated a mass of froth may be, there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point.
+  c05.0023.06 Moreover the films and edges can only meet one another at equal angles.
+  c05.0023.07 If for a moment by any accident four films do meet in the same edge, or if the angles are not exactly equal, then the form, whatever it may be, is unstable; it cannot last, but the films slide over one another and never rest until they have settled down into a position in which the conditions of stability are fulfilled.
+  c05.0023.08 This may be illustrated by a very simple experiment which you can easily try at home, and which you can now see projected upon the screen.
+  c05.0023.09 There are two pieces of window-glass about half an inch apart, which form the sides of a sort of box into which some soap and water have been poured.
+  c05.0023.10 On blowing through a pipe which is immersed in the water, a great number of bubbles are formed between the plates.
+  c05.0023.11 If the bubbles are all large enough to reach across from one plate to the other, you will at once see that there are nowhere more than three films meeting one another, and where they meet the angles are all equal.
+  c05.0023.12 The curvature of the bubbles makes it difficult to see at first that the angles really are all alike, but if you only look at a very short piece close to where they meet, and so avoid being bewildered by the curvature, you will see that what I have said is true.
+  c05.0023.13 You will also see, if you are quick, that when the bubbles are blown, sometimes four for a moment do meet, but that then the films at once slide over one another and settle down into their only possible position of rest (Fig. 51).
+  LOOK new: not — After looking at this three-sided frame with three films meeting down the central line, you might expect that with a four-sided or square frame there would be four films meeting each other in a line down the middle.
+  LOOK new: only — But it is a curious thing that it does not matter how irregular the frame may be, or how complicated a mass of froth may be, there can never be more than three films meeting in an edge, or more than four edges, or six films, meeting in a point.
+  LOOK gone: not, may — If for a moment by any accident four films do meet in the same edge, or if the angles are not exactly equal, then the form, whatever it may be, is unstable; it cannot last, but the films slide over one another and never rest until they have settled down into a position in which the conditions of stability are fulfilled.
+  LOOK gone: said — The curvature of the bubbles makes it difficult to see at first that the angles really are all alike, but if you only look at a very short piece close to where they meet, and so avoid being bewildered by the curvature, you will see that what I have said is true.
+
+[c05.0024] The air inside a bubble is generally under pressure, which is produced by its elasticity and curvature. If the bubble would let the air pass through it, of course it would soon shut up, as it did when a ring was hung upon one, and the film within the ring was broken. But there are no holes in a bubble, and so you would expect that a gas like air could not pass through to the other side. Nevertheless gases can slowly get through, and in the case of certain vapours the process is far more rapid than any one would think possible.
+  c05.0024.01 The air inside a bubble is generally under pressure, which is produced by its elasticity and curvature.
+  c05.0024.02 If the bubble would let the air pass through it from one side to the other of course it would soon shut up, as it did when a ring was hung upon one, and the film within the ring was broken.
+  c05.0024.03 But there are no holes in a bubble, and so you would expect that a gas like air could not pass through to the other side.
+  c05.0024.04 Nevertheless it is a fact that gases can slowly get through to the other side, and in the case of certain vapours the process is far more rapid than any one would think possible.
+
+[c05.0025] {img:52} Fig. 51.
+  c05.0025.01 {img:52} Fig. 51.
+
+[c05.0026] {img:53} Fig. 52.
+  c05.0026.01 {img:53} Fig. 52.

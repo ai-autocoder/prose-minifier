@@ -1,0 +1,2 @@
+# the tests compare these files, so git must not change their line endings
+examples/** -text

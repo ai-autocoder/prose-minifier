@@ -1,0 +1,77 @@
+[c03.0037] {img:11} Fig. 10.
+  c03.0037.01 {img:11} Fig. 10.
+
+[c03.0038] I want you now to consider what is happening when two flat plates partly immersed in water are held close together. Those parts which have air between them and also air outside them (*a* in Fig. 11) are pressed equally in opposite directions by the pressure of the air, and those which have water on each side (*c*) are equally pressed by the water, and so these parts do not tend to approach or to recede from one another. But those parts (*b*) which have water between them and air outside would, you might think, be pushed apart by the water. Such an idea though very natural is wrong. As you go down in water the pressure increases, and so as you go up the pressure must get less. The water that is raised between the plates above the general level is then under a less pressure than the air outside, and so on the whole the plates are pushed together. I have two very light hollow glass beads such as are used to decorate a Christmas tree, which will float in water if one end is stopped with sealing-wax. These are both wetted by water, and so the water between them is slightly raised, for they act in the same way as the two plates, but not so powerfully. However, the moment I leave them alone they rush together with considerable force. The second figure in the diagram represents two plates which are neither of them wetted, and these should be pressed together too. Two other beads which have been dipped in paraffin wax, so that they are not wetted by water, float up to one another just as the clean glass beads did.
+  c03.0038.01 I want you now to consider what is happening when two flat plates partly immersed in water are held close together.
+  c03.0038.02 We have seen that the water rises between them.
+  c03.0038.03 Those parts of these two plates, which have air between them and also air outside them (indicated by the letter *a* in Fig. 11), are each of them pressed equally in opposite directions by the pressure of the air, and so these parts do not tend to approach or to recede from one another.
+  c03.0038.04 These parts again which have water on each side of each of them (as indicated by the letter *c*) are equally pressed in opposite directions by the pressure of the water, and so these parts do not tend to approach or to recede from one another.
+  c03.0038.05 But those parts of the plates (*b*) which have water between them and air outside would, you might think, be pushed apart by the water between them with a greater force than that which could be exerted by the air outside, and so you might be led to expect that on this account a pair of plates if free to move would separate at once.
+  c03.0038.06 But such an idea though very natural is wrong, and for this reason.
+  c03.0038.07 The water that is raised between the plates being above the general level must be under a less pressure, because, as every one knows, as you go down in water the pressure increases, and so as you go up the pressure must get less.
+  c03.0038.08 The water then that is raised between the plates is under a less pressure than the air outside, and so on the whole the plates are pushed together.
+  c03.0038.09 You can easily see that this is the case.
+  c03.0038.10 I have two very light hollow glass beads such as are used to decorate a Christmas tree.
+  c03.0038.11 These will float in water if one end is stopped with sealing-wax.
+  c03.0038.12 These are both wetted by water, and so the water between them is slightly raised, for they act in the same way as the two plates, but not so powerfully.
+  c03.0038.13 However, you will have no difficulty in seeing that the moment I leave them alone they rush together with considerable force.
+  c03.0038.14 Now if you refer to the second figure in the diagram, which represents two plates which are neither of them wetted, I think you will see, without any explanation from me, that they should be pressed together, and this is made evident by experiment.
+  c03.0038.15 Two other beads which have been dipped in paraffin wax so that they are neither of them wetted by water float up to one another again when separated as though they attracted each other just as the clean glass beads did.
+  LOOK gone: could, if — But those parts of the plates (b) which have water between them and air outside would, you might think, be pushed apart by the water between them with a greater force than that which could be exerted by the air outside, and so you might be led to expect that on this account a pair of plates if free to move would separate at once.
+  LOOK gone: general, every — The water that is raised between the plates being above the general level must be under a less pressure, because, as every one knows, as you go down in water the pressure increases, and so as you go up the pressure must get less.
+  LOOK new: general — The water then that is raised between the plates is under a less pressure than the air outside, and so on the whole the plates are pushed together.
+  LOOK new: if, will — I have two very light hollow glass beads such as are used to decorate a Christmas tree.
+  LOOK gone: not — However, you will have no difficulty in seeing that the moment I leave them alone they rush together with considerable force.
+  LOOK gone: if, without — Now if you refer to the second figure in the diagram, which represents two plates which are neither of them wetted, I think you will see, without any explanation from me, that they should be pressed together, and this is made evident by experiment.
+  LOOK new: not — Two other beads which have been dipped in paraffin wax so that they are neither of them wetted by water float up to one another again when separated as though they attracted each other just as the clean glass beads did.
+
+[c03.0039] {img:12} Fig. 11.
+  c03.0039.01 {img:12} Fig. 11.
+
+[c03.0040] You will see that a plate that is wetted tends to move towards the higher level of the liquid, whereas one that is not wetted tends to move towards the lower level, that is if the level on the two sides is made different by capillary action. Now suppose one plate wetted and the other not wetted, then, as the diagram imperfectly shows, the level of the liquid between the plates *where it meets* the non-wetted plate is higher than that outside, while where it meets the wetted plate it is lower than that outside; so each plate tends to go away from the other, as you can see now that I have one paraffined and one clean ball floating in the same water.
+  c03.0040.01 If you again consider these two cases, you will see that a plate that is wetted tends to move towards the higher level of the liquid, whereas one that is not wetted tends to move towards the lower level, that is if the level of the liquid on the two sides is made different by capillary action.
+  c03.0040.02 Now suppose one plate wetted and the other not wetted, then, as the diagram imperfectly shows, the level of the liquid between the plates *where it meets* the non-wetted plate is higher than that outside, while where it meets the wetted plate it is lower than that outside; so each plate tends to go away from the other, as you can see now that I have one paraffined and one clean ball floating in the same water.
+  c03.0040.03 They appear to repel one another.
+
+[c03.0041] The surface of the liquid near a wetted plate is curved, with the hollow of the curve upwards, while near a non-wetted plate the reverse is the case. That this curvature is of the first importance I can show you by a very simple experiment, which you can repeat at home. I have a clean glass bead floating in water in a clean glass vessel, which is not quite full. The bead always goes to the side of the vessel. I shall now gradually add water until its level is rather higher than the edge of the vessel. The surface is then rounded near the vessel, while it is hollow near the bead, and now the bead sails away towards the centre, and can by no possibility be made to stop near either side. With a paraffined bead the reverse is the case. Instead of a paraffined bead you may use a common needle, which will float on water in a tumbler, if placed upon it very gently. If the tumbler is not quite full the needle will always go away from the edge, but if rather over-filled it will work up to one side, and then possibly roll over the edge; any bubbles, on the other hand, which were adhering to the glass before will, the instant that the water is above the edge, shoot away from it in the most sudden and surprising manner. This can be most easily seen by nearly filling the glass, and then gradually dipping in and taking out a cork, which will cause the level to slowly change.
+  c03.0041.01 You may also notice that the surface of the liquid near a wetted plate is curved, with the hollow of the curve upwards, while near a non-wetted plate the reverse is the case.
+  c03.0041.02 That this curvature of the surface is of the first importance I can show you by a very simple experiment, which you can repeat at home as easily as the last that I have shown.
+  c03.0041.03 I have a clean glass bead floating in water in a clean glass vessel, which is not quite full.
+  c03.0041.04 The bead always goes to the side of the vessel.
+  c03.0041.05 It is impossible to make it remain in the middle, it always gets to one side or the other directly.
+  c03.0041.06 I shall now gradually add water until the level of the water is rather higher than that of the edge of the vessel.
+  c03.0041.07 The surface is then rounded near the vessel, while it is hollow near the bead, and now the bead sails away towards the centre, and can by no possibility be made to stop near either side.
+  c03.0041.08 With a paraffined bead the reverse is the case, as you would expect.
+  c03.0041.09 Instead of a paraffined bead you may use a common needle, which you will find will float on water in a tumbler, if placed upon it very gently.
+  c03.0041.10 If the tumbler is not quite full the needle will always go away from the edge, but if rather over-filled it will work up to one side, and then possibly roll over the edge; any bubbles, on the other hand, which were adhering to the glass before will, the instant that the water is above the edge of the glass, shoot away from the edge in the most sudden and surprising manner.
+  c03.0041.11 This sudden change can be most easily seen by nearly filling the glass with water, and then gradually dipping in and taking out a cork, which will cause the level to slowly change.
+  LOOK gone: may — You may also notice that the surface of the liquid near a wetted plate is curved, with the hollow of the curve upwards, while near a non-wetted plate the reverse is the case.
+
+[c03.0042] So far I have given you no idea what force is exerted by this elastic skin of water. Measurements made with narrow tubes, with drops, and in other ways, all show that it is exactly equal to the weight of three and a quarter grains to the inch. We have, moreover, not yet seen whether other liquids act in the same way, and if so whether the strength of the elastic skin is the same.
+  c03.0042.01 So far I have given you no idea what force is exerted by this elastic skin of water.
+  c03.0042.02 Measurements made with narrow tubes, with drops, and in other ways, all show that it is almost exactly equal to the weight of three and a quarter grains to the inch.
+  c03.0042.03 We have, moreover, not yet seen whether other liquids act in the same way, and if so whether in other cases the strength of the elastic skin is the same.
+  LOOK gone: almost — Measurements made with narrow tubes, with drops, and in other ways, all show that it is almost exactly equal to the weight of three and a quarter grains to the inch.
+
+[c03.0043] You now see a second tube identical with that from which drops of water were formed, but in this case the liquid is alcohol. The alcohol drops have a definite size and shape when they fall away, but are not by any means so large as the drops of water falling by their side. Either alcohol is a heavier liquid than water, which would account for the smaller drop if the skin in each liquid had the same strength, or else its skin must be weaker than the skin of water. As a matter of fact alcohol is a lighter liquid than water, and so still more must its skin be weaker.
+  c03.0043.01 You now see a second tube identical with that from which drops of water were formed, but in this case the liquid is alcohol.
+  c03.0043.02 Now that drops are forming, you see at once that while alcohol makes drops which have a definite size and shape when they fall away, the alcohol drops are not by any means so large as the drops of water which are falling by their side.
+  c03.0043.03 Two possible reasons might be given to explain this.
+  c03.0043.04 Either alcohol is a heavier liquid than water, which would account for the smaller drop if the skin in each liquid had the same strength, or else if alcohol is not heavier than water its skin must be weaker than the skin of water.
+  c03.0043.05 As a matter of fact alcohol is a lighter liquid than water, and so still more must the skin of alcohol be weaker than that of water.
+  LOOK gone: not — Either alcohol is a heavier liquid than water, which would account for the smaller drop if the skin in each liquid had the same strength, or else if alcohol is not heavier than water its skin must be weaker than the skin of water.
+
+[c03.0044] {img:13} Fig. 12.
+  c03.0044.01 {img:13} Fig. 12.
+
+[c03.0045] We can easily put this to the test of experiment. In the tug-of-war the strongest side is the one which pulls the other over the line. Let us then make alcohol and water play the same game. The water, coloured blue, is lying as a shallow layer on the bottom of this white dish. At the present time its skin is pulling equally in all directions, and so nothing happens; but if I pour a few drops of alcohol into the middle, then at the line which separates the two we have alcohol on one side pulling in, while we have water on the other side pulling out. The water is victorious; it rushes away in all directions, carrying a quantity of the alcohol away with it, and leaves the bottom of the dish dry (Fig. 13).
+  c03.0045.01 We can easily put this to the test of experiment.
+  c03.0045.02 In the game that is called the tug-of-war you know well enough which side is the strongest; it is the side which pulls the other over the line.
+  c03.0045.03 Let us then make alcohol and water play the same game.
+  c03.0045.04 In order that you may see the water, it is coloured blue.
+  c03.0045.05 It is lying as a shallow layer on the bottom of this white dish.
+  c03.0045.06 At the present time the skin of the water is pulling equally in all directions, and so nothing happens; but if I pour a few drops of alcohol into the middle, then at the line which separates the alcohol from the water we have alcohol on one side pulling in, while we have water on the other side pulling out, and you see the result.
+  c03.0045.07 The water is victorious; it rushes away in all directions, carrying a quantity of the alcohol away with it, and leaves the bottom of the dish dry (Fig. 13).
+
+[c03.0046] {img:14} Fig. 13.
+  c03.0046.01 {img:14} Fig. 13.

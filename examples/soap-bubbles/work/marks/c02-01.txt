@@ -1,0 +1,3 @@
+c02.0001 H
+c02.0002 P For juveniles: repeat the experiments, persevere through failures; hints are at the end
+c02.0003 P Most experiments come from Savart, Plateau, Rücker and others; I devised a few

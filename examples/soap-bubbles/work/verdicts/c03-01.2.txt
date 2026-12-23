@@ -1,0 +1,75 @@
+c03.0012.01 CUT Let us see how this fits the first experiment with the brush | announcement; the next sentence speaks of the brush itself
+c03.0012.02 OK it is necessary that the surface or the skin of the water should be present to bind the hairs together | the surface or the skin of the water should be present to bind them together
+c03.0012.03 OK If then we suppose that the surface of water is like an elastic skin | If then we suppose that the surface of water is like an elastic skin
+c03.0013.01 CUT Let us therefore try another experiment to see whether in other ways water behaves as if it had an elastic skin | announcement; the test is stated in 0015: "If water behaves as if the surface were an elastic skin, then it should resist"
+c03.0014.01 OK a plain wire frame fixed to a stem with a weight at the bottom, and a hollow glass globe fastened to it | a plain wire frame fixed to a stem with a weight at the bottom, and a hollow glass globe fastened to it
+c03.0014.01 CUT with sealing-wax | how the globe is glued on plays no part in the experiment
+c03.0014.02 OK large enough to make the whole thing float in water with the frame up in the air | large enough to make the whole thing float in water with the frame up in the air
+c03.0014.03 CUT I can of course press it down so that the frame touches the water | he does it in the next step, which is kept: "which I am now holding below the surface"
+c03.0014.04 OK there is fixed to it a paper flag | there is fixed to it a paper flag
+c03.0015.01 OK it should resist the upward passage of the frame which I am now holding below the surface | it should resist the upward passage of the frame, which I am now holding below the surface
+c03.0015.02 OK instead of bobbing up … it remains tethered down by this skin of the water | instead of bobbing up it remains tethered down by this skin of the water
+c03.0015.02 CUT as it would do if there were no such action | "instead of bobbing up" already says what would happen without the skin
+c03.0015.03 OK If I disturb the water so as to let the frame out at one corner | If I disturb the water so as to let the frame out at one corner, it dances up immediately
+c03.0015.04 OK must have been fairly strong, because a weight of about one quarter of an ounce placed upon the frame is only just sufficient | must have been fairly strong, because a weight of about one quarter of an ounce placed upon the frame is only just sufficient
+c03.0016.01 OK originally described by Van der Mensbrugghe I shall make use of again in a few minutes | originally described by Van der Mensbrugghe, I shall make use of again in a few minutes
+c03.0017.01 OK Fig. 4. | Fig. 4.
+c03.0018.01 OK in a more striking way that there is this elastic layer or skin on pure clean water | this elastic skin on pure clean water in a more striking way
+c03.0018.02 OK sufficiently coarse to allow a common pin to be put through any of the holes | any of which will let a common pin through
+c03.0018.03 OK about eleven thousand of these holes in the bottom of the sieve | about eleven thousand holes in the bottom
+c03.0018.04 OK some materials, such as paraffin wax, of which paraffin candles are made, are not wetted or really touched by water | some materials, such as paraffin wax, are not wetted or really touched by water
+c03.0018.04 CUT that is, if it is dipped in water it comes out wet | restates "wetted by water" in plainer words; the contrast with the candle dipped in water shows the meaning
+c03.0018.05 OK I have shaken it well while hot to knock the paraffin out of the holes | shaken it well while hot to knock the paraffin out of the holes
+c03.0018.06 ISSUE the holes, all except one or two, are open, and that a common pin can be passed through readily enough | - | the outcome of the shaking is gone: that after coating the holes really are open (all but one or two) and still pass a pin. The short version gives the pin only for the bare gauze and only the purpose of the shaking, so a reader may think wax closes the holes
+c03.0018.07 CUT This then is the apparatus | connecting phrase
+c03.0018.08 OK it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched | it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched
+c03.0018.08 CUT it ought not to run through these holes very readily | weaker first version of the claim that follows at once
+c03.0018.09 OK only true if the water does not wet or really touch the wire | only true if the water does not wet or really touch the wire
+c03.0018.10 OK from striking the bottom with so much force as to drive it through | To prevent the water from striking the bottom with so much force as to drive it through, I pour it on to a small piece of paper in the sieve
+c03.0018.11 OK about half a tumbler of water, and I might put in more | about half a tumbler of water, and I might put in more
+c03.0018.12 OK I take away the paper but not a drop runs through | I take away the paper but not a drop runs through
+c03.0018.13 OK If I give the sieve a jolt … in a moment it has all escaped | If I give the sieve a jolt, in a moment it has all escaped
+c03.0018.13 CUT the water is driven to the other side | said by "has all escaped", with "unless forced" before it
+c03.0018.14 CUT Perhaps this will remind you of one of the exploits of our old friend Simple Simon | joke, an aside to the experiment
+c03.0019.01 CUT Who went for water in a sieve | nursery rhyme quoted for the joke
+c03.0020.01 CUT if you only manage the sieve properly, this is not quite so absurd as people generally suppose | comment on the rhyme; the experiment shows it, and "how difficult it is to write real and perfect nonsense" makes the same point
+c03.0021.01 OK Fig. 5. | Fig. 5.
+c03.0022.01 OK its weight is not sufficient to stretch the skin of the water through all the holes | its weight is not sufficient to stretch the skin of the water through all the holes
+c03.0022.02 CUT it floats even though, as I have already said, there are eleven thousand holes in the bottom | repeat: "set it to float on water" and "about eleven thousand holes in the bottom, any of which will let a common pin through" are kept
+c03.0022.03 OK how difficult it is to write real and perfect nonsense | how difficult it is to write real and perfect nonsense
+c03.0023.01 OK one of the stories in Lear's book of Nonsense Songs | one of the stories in Lear's book of Nonsense Songs
+c03.0024.01 CUT They went to sea in a sieve, they did | first stanza of a quoted poem; the stanza that is kept says the same: "They sailed away in a sieve"
+c03.0025.01 CUT \*      \*      \*      \*      \*{br} | row of asterisks for omitted lines of the poem
+c03.0026.01 OK With only a beautiful pea-green veil | With only a beautiful pea-green veil
+c03.0027.01 CUT And so on | connecting phrase after the quotation
+c03.0027.02 OK the water is not too rough—and that the above lines are now realized in every particular | the water is not too rough—and that the above lines are now realized in every particular
+c03.0027.02 ISSUE if the sieve is large enough and the water is not too rough | if the water is not too rough | one of the two conditions is gone: the sieve must also be large enough
+c03.0028.01 OK Fig. 6. | Fig. 6.
+c03.0029.01 CUT I may give one more example of the power of this elastic skin of water | announcement; the paragraph itself says "because this elastic skin forms a kind of tube"
+c03.0029.02 OK if you pour slowly it nearly all runs down the side of the glass | if you pour slowly it nearly all runs down the side of the glass
+c03.0029.02 OK if you pour quickly there is no room for the great quantity of water to pass into the bottle all at once | if you pour quickly there is no room for the water to pass into the bottle all at once
+c03.0029.03 OK hold it against the edge of the tumbler, then the water runs down the rod and into the bottle, and none is lost | against the edge of the tumbler, then the water runs down the rod and into the bottle, and none is lost
+c03.0029.03 OK you may even hold the rod inclined to one side | even if the rod is inclined to one side, because this elastic skin forms a kind of tube
+c03.0029.04 OK often made use of in the country to carry the water from the gutters | often made use of in the country to carry the water from the gutters
+c03.0029.05 OK does nearly as well as an iron pipe | does nearly as well as an iron pipe
+c03.0030.01 OK Fig. 7. | Fig. 7.
+c03.0031.01 OK on the surface of water there is a kind of elastic skin | On the surface of water, then, there is a kind of elastic skin
+c03.0031.01 CUT I think then I have now done enough to show | summing-up phrase, kept in "then"
+c03.0031.02 OK I do not mean that there is anything that is not water on the surface | I do not mean that there is anything that is not water on the surface
+c03.0031.02 OK only that it is perfectly and absolutely elastic, which india-rubber is not | only that it is perfectly and absolutely elastic, which india-rubber is not
+c03.0032.01 OK in narrow tubes water does not find its own level | in narrow tubes water does not find its own level
+c03.0032.01 CUT but behaves in an unexpected manner | build-up; what it does is told in the next sentences
+c03.0032.02 CUT in front of the lantern a dish of water coloured blue so that you may the more easily see it | stage arrangement for the audience; "this dish of blue water" is kept
+c03.0032.03 OK the water rushes up and stands about half an inch above the general level | the water immediately rushes up and stands about half an inch above the general level
+c03.0032.04 OK The tube inside is wet | The tube inside is wet
+c03.0032.05 OK until the weight of the water raised above the general level is equal to the force exerted by the skin | until the weight of the water raised above the general level is equal to the force exerted by the skin
+c03.0032.06 OK will cause it to lift twice the weight of water | In a tube about twice as big, this pulling action, which is going on all round the tube, will lift twice the weight of water
+c03.0032.06 OK because the larger tube holds so much more water for a given length | because the larger tube holds so much more water for a given length
+c03.0032.06 CUT this will not make the water rise twice as high | included in the stronger result that is kept: "rise to only half the height"
+c03.0032.07 OK if it were pulled up as high the weight of the water raised would in that case be four times as great | if the water were pulled up as high its weight would be four times as great
+c03.0032.07 CUT and not only twice as great, as you might at first think | aside on a wrong guess; "four times" stands
+c03.0032.08 OK only raise the water in the larger tube to half the height | It will therefore rise to only half the height
+c03.0032.08 CUT you see the water in the smaller tube standing twice as high as it does in the larger tube | the same ratio seen from the other side: "only half the height"
+c03.0032.09 OK a tube as fine as a hair the water would go up ever so much higher | In a tube as fine as a hair the water would go up ever so much higher
+c03.0032.10 OK called Capillarity, from the Latin word *capillus*, a hair | called Capillarity, from the Latin word *capillus*, a hair
+c03.0032.10 CUT because the action is so marked in a tube the size of a hair | the sentence before says it, and "It is for this reason" points to it

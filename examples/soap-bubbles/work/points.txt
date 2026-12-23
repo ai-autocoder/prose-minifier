@@ -1,0 +1,218 @@
+## c02 PREFACE.
+c02.0002 P For juveniles: repeat the experiments, persevere through failures; hints are at the end
+c02.0003 P Most experiments come from Savart, Plateau, Rücker and others; I devised a few
+## c03 LECTURE I.
+c03.0004 E An Etruscan vase in the Louvre shows children blowing bubbles in antiquity
+c03.0005 P These forces act whenever you handle a liquid, and you can repeat the experiments yourself
+c03.0006 P An experiment is a question to Nature, answered correctly if properly asked, not a trick
+c03.0007 E Fig. 1: the brush dry, under water, and wet
+c03.0008 P Brush hairs cling only out of the water, so wetness alone is not the reason
+c03.0009 P Drops always fall at one size and shape, as if held in an elastic bag
+c03.0010 E Fig. 2: water-drops of different sizes
+c03.0011 E Fig. 3: the great drop in the rubber sheet
+c03.0012 P An elastic skin on the water's surface would explain both the brush and the drop
+c03.0014 E A glass globe floats a wire frame, which can be pressed under the surface
+c03.0015 P The water's skin holds the frame down; about a quarter ounce on top sinks it
+c03.0016 P Van der Mensbrugghe first described this apparatus, which will be used again
+c03.0017 E Fig. 4: the frame and the water's skin
+c03.0018 P A paraffined sieve holds water, unless jolted, because water does not wet the wire
+c03.0021 E Fig. 5: water poured on paper in the sieve
+c03.0022 P The sieve also floats: its weight cannot stretch the skin through eleven thousand holes
+c03.0023 E Lear's Nonsense Songs tell of going to sea in a sieve
+c03.0026 E Lear's sailors use a pea-green veil for a sail and a tobacco-pipe mast
+c03.0027 P A sieve can go to sea if large enough and the water not too rough
+c03.0028 E Fig. 6: the sieve at sea
+c03.0029 P Water runs down a wet rod without spilling, because its skin forms a tube
+c03.0030 E Fig. 7: pouring down a rod
+c03.0031 P The skin is only water, acting like thin india-rubber but perfectly elastic
+c03.0032 P Water climbs narrow tubes until weight balances the skin's pull; double width, half height
+c03.0033 E Fig. 8: tubes in order of size
+c03.0034 P Between plates meeting at one edge, water rises in a hyperbola, highest where narrowest
+c03.0035 E Fig. 9: the curve between the plates
+c03.0036 P Liquid that does not wet the tube, like quicksilver, stands lower in narrow spaces
+c03.0037 E Fig. 10
+c03.0038 P Raised water has less pressure, so two wetted or two unwetted plates get pushed together
+c03.0039 E Fig. 11
+c03.0040 P Wetted plates move to higher liquid, unwetted to lower, so unlike pair repels
+c03.0041 P Surface curvature decides whether floating beads, needles and bubbles seek the edge or centre
+c03.0042 P Water's skin pulls with three and a quarter grains to the inch
+c03.0043 P Alcohol, though lighter, makes smaller drops than water, so its skin is weaker
+c03.0044 E Fig. 12
+c03.0045 E Alcohol poured into blue water loses the tug-of-war; the dish runs dry
+c03.0046 E Fig. 13
+c03.0047 P Strong wine climbs the glass because evaporating alcohol leaves a stronger skin; Proverbs mentions it
+c03.0048 P Only strong wine moves so; other obscure passages may also refer to forgotten customs
+c03.0049 E Fig. 14
+c03.0050 P Ether's skin is weaker too; its vapour alone weakens water enough to free the frame
+c03.0051 P Ring a grease-spot with clean benzine first, since greasy benzine runs from pure
+c03.0052 P Hot grease has a weaker skin than cold, which keeps a candle's grease circulating
+c03.0056 P Ox-gall weakens water's skin, so water-colour wets greasy paper; the frame jumps again
+c03.0058 P Skin moulds small drops into balls, but weight flattens large ones, like paper cat-boxes
+c03.0059 E Fig. 15
+c03.0060 E Fig. 16
+c03.0061 P Without weight, large drops are round too: Plateau's oil in equally heavy alcohol and water
+c03.0062 E Fig. 17
+c03.0063 E Fig. 18
+c03.0064 P Bubbles weigh almost nothing, so they are spheres, the smallest surface; large ones oscillate slower
+## c04 LECTURE II.
+c04.0003 P A soap-film is elastic: broken one side, it pulls threads into perfect circles
+c04.0004 E Figure: thread pulled tight into an arc by the film
+c04.0005 E Figure: double thread pulled into a perfect circle
+c04.0006 E Figure: air from a bubble blowing out a candle flame
+c04.0007 E Figure: small bubble blowing out the large one through three taps
+c04.0008 P Smaller bubbles hold greater pressure, because pressure and curvature rise and fall together
+c04.0009 E Figure: U-tube water gauge measuring the pressure in a bubble
+c04.0010 E Figure: cylinder, straight from the side, round from above
+c04.0011 P A cylinder has half the curvature and pressure of a sphere of its diameter
+c04.0012 E Figure: spherical bubble balancing a cylinder of half its diameter
+c04.0013 P With no pressure the film still curves into a waist, an apparent absurdity
+c04.0014 E Figure: large film with a waist between two glass rings
+c04.0015 P Equal opposite curvatures cancel, so the catenoid, a hanging chain's shape, has no curvature
+c04.0016 E Figure: card disc held against the waist of the cast
+c04.0017 E Figure: chain hanging in a loop from a level stick
+c04.0019 P The caps show the pressure; lowering it takes the bubble through seven curves
+c04.0020 P First curve: outside the sphere
+c04.0021 P Second curve: the sphere
+c04.0022 P Third curve: between the sphere and the cylinder
+c04.0023 P Fourth curve: the cylinder
+c04.0024 P Fifth curve: between the cylinder and the catenoid
+c04.0025 P Sixth curve: the catenoid
+c04.0026 P Seventh curve: inside the catenoid
+c04.0027 E Figure: the curves between two rings as pressure changes
+c04.0028 P All share their cap's curvature, enclose air with least surface, and are related
+c04.0029 E Figure: candlestick shadow on the wall forming a parabola
+c04.0030 P Tilting a candlestick turns its shadow from hyperbola to parabola, ellipse, almost circle
+c04.0031 P Cone cuts are conic sections; rolled like wheels, their foci trace curved lines
+c04.0032 E Figure: cone sections, their foci and the lines these trace
+c04.0033 P Conic sections rolled on a line draw the bubble forms; the parabola draws the catenary
+c04.0034 P Pressure changes continuously, so bubble curves and conic sections pass continuously into one another
+c04.0035 P A tilted wet glass plate over a match makes a bubble loop of the nodoid
+c04.0036 E Figure 32: air movement between short cylinders
+c04.0037 E Figure 33: air movement between longer cylinders
+c04.0038 P Cylinders become unstable when length equals circumference, 3-1/7 diameters; paired tubes reverse at half that
+c04.0039 E Figure 34: narrow end blows air into the wider end
+c04.0040 E Tube stretched to nearly three widths suddenly waists and breaks into two unequal bubbles
+c04.0041 P A long liquid cylinder must break into drops; large drops in liquid show it slowly
+c04.0042 E Caption of Figure 35: see the diagram at the end of the book
+c04.0043 E Slow drops form a neck that becomes a little drop; cylinders break into balls
+c04.0044 E Figure 36: water cylinder breaking into balls
+c04.0045 E Figure 37: compound bubble drop
+c04.0046 E Figure 38: spider on her geometrical web
+c04.0047 P Spider's wet thread and a water jet both break from cylinders into beads
+c04.0048 E Figure 39: beads on a real web, with scale
+c04.0049 E Picture placed between Figures 39 and 40
+c04.0050 E Figure 40: water jet photographed by electric spark
+c04.0051 P Necks deepen a thousandfold every fortieth second; small drops vibrate enormously faster than large ones
+c04.0052 P A jet leaves as a smooth cylinder, yet its separate drops scatter: why?
+c04.0053 E Figure 41: the fountain scattering
+c04.0054 E Figure 42: the fountain in one continuous line
+c04.0055 P Sealing-wax at a distance stops the scattering; nearer, the water scatters in larger drops
+c04.0056 P A smoky flame touching the water, or a trace of oil, also stops scattering
+c04.0057 E Figure 43: the fountain split into several distinct lines
+c04.0058 P A tuning-fork's note gathers the jet; flow rate and different notes change its form
+## c05 LECTURE III.
+c05.0002 P Uneven drops bounce apart and scatter; electrified ones break the air-film, join, and stop scattering
+c05.0003 E Fig. 44: two clean fountains bounce apart
+c05.0004 E Fig. 45: the same jets coalesce when the sealing-wax appears
+c05.0005 P Smoke joins drops too, probably by dirt piercing the air-film, possibly by oil
+c05.0006 P Sealing-wax held closer electrifies drops so strongly that they repel and scatter
+c05.0007 P A note impresses regular waists, so drops come out alike and follow one path
+c05.0008 E Fig. 46: photograph of musical fountains
+c05.0009 P Rebounds send unequal drops along separate paths; sealing-wax shows where the little drops form
+c05.0010 P Flashes timed to the drops make them seem fixed; mistimed, they seem to drift
+c05.0011 E The fork, lit by the same flashes, stands still when the speed is right
+c05.0012 E Drops hang like pearls, march onwards or run backwards as the card's speed changes
+c05.0013 P Musical jets have a practical use, shown in Mr. Chichester Bell's experiments
+c05.0014 P Growing waists make a jet magnify vibration, and so sound; it can sing unaided
+c05.0015 E A watch against the nozzle ticks loudly, louder as the jet lengthens
+c05.0016 E Fig. 47
+c05.0017 E Fig. 48, the watch against the nozzle
+c05.0018 E A repeater watch shows the jet reproduces musical notes, not only strokes
+c05.0019 P The jet can play a tune, but responds to certain notes more than others
+c05.0020 E Fig. 49, the screw-surface
+c05.0021 P Wire frames dipped in soap give no-curvature, pressureless surfaces that are not figures of revolution
+c05.0022 E Fig. 50, films on the triangular prism
+c05.0023 P Only three films meet in an edge, six in a point, always at equal angles
+c05.0024 P Gases slowly pass through a bubble without holes; certain vapours pass very fast
+c05.0025 E Fig. 51, bubbles between glass plates
+c05.0026 E Fig. 52, bubble floating on ether vapour
+c05.0027 E Heavy ether vapour enters a bubble almost at once; the flame proves it
+c05.0028 E Fig. 53, the burning vapour
+c05.0029 E Oil and water drops seen earlier pressed together or bounced without uniting
+c05.0030 P A thin film keeps drops apart; two bubbles knocked together also stay separate
+c05.0031 E Fig. 54, two bubbles kept apart
+c05.0032 E A flat film pushes a bubble through a ring without touching it
+c05.0033 E Fig. 55, bubble pushed through the ring
+c05.0034 E A bubble inside another can be squeezed, spun and freed without the two touching
+c05.0035 E Fig. 56, bubble resting inside another
+c05.0036 E Fig. 57, inner bubble squeezed like an egg
+c05.0037 E Fig. 58, both bubbles round
+c05.0038 E Fluorescent dye stays in the inner bubble, proving an air cushion between them
+c05.0039 P A gas bubble pulling upwards takes a hanging water-drop's curves, upside down
+c05.0040 E Fig. 59, shapes of the gas bubble
+c05.0041 E Gas let into the outer bubble makes the inner one float in its centre
+c05.0042 E Fig. 60, inner bubble against the top
+c05.0043 E An inner gas bubble lifts the outer one, ring, cotton and paper without touching
+c05.0044 E Fig. 61, inner bubble floating in the centre
+c05.0045 E Fig. 62, bubbles lifting the ring
+c05.0046 E Three nested bubbles; a fourth in real contact peels the outer one off its ring
+c05.0047 E Fig. 63, the nested bubbles
+c05.0048 P Electricity joins two resting bubbles at once, so they detect even minute amounts
+c05.0049 E Fig. 64, two bubbles resting together
+c05.0050 E Fig. 65, the bubbles joined
+c05.0051 P No electrical influence inside a conductor: nested bubbles stay separate near electrified sealing-wax
+c05.0052 E Fig. 66, outer bubbles joined
+c05.0053 E Sealing-wax joins the two outer bubbles and leaves the inner one unharmed
+c05.0054 P Knowing more increases the wonder; these everyday phenomena deserve ordinary people's attention
+## c06 PRACTICAL HINTS.
+c06.0004 P Stretch thin india-rubber over an eighteen-inch grooved ring, wired; smaller scale fails
+c06.0006 P Weight a wired two-inch globe until its frame just cannot break the surface
+c06.0008 P Turn down the edge of an eight-inch gauze disc and stiffen with wire
+c06.0009 P Dip in paraffin melted off the fire, knock holes clear, cool, never scratch
+c06.0012 P Soften quill tube in flat flame, pull out; colour water with dissolving dye
+c06.0014 P Two flat glass plates, three to five inches, must be clean and well wetted
+c06.0016 P Use port, or dyed spirit and water, and wet the glass's sides
+c06.0018 P Cat-boxes are folded from paper and blown out, not cut with slits
+c06.0020 P Water on lycopodium dust or quicksilver shows bead shapes; quicksilver damages gold and silver
+c06.0022 P Float oil mid-tumbler by adjusting spirit and water; view through flat glass
+c06.0023 P An oil-wetted disc spun without shaking throws off a ring, which returns or breaks
+c06.0025 P Common yellow soap beats most fancy soaps; Castille soap is very good
+c06.0026 P Oleate of soda, water and pure glycerine, settled and syphoned; never warm or filter
+c06.0028 P Two-inch wire rings, smoothly jointed; wet before use, wash and dry after
+c06.0030 P Dip or stroke the ring with soap; break the film with a hot needle
+c06.0032 P Blow the bubble on a short wide pipe with a spread end
+c06.0034 P Use small brass tubes, taps and a very fine glass mouth-piece; sphere doubles cylinder's diameter
+c06.0036 P Fig. 35 as a thaumatrope shows real drop motion, from 43 photographs in two seconds
+c06.0038 P Paste figure on card, dry flat overnight, cut 43 narrow slits, centre a cotton-reel
+c06.0039 P Spin it before a mirror: drop necks, falls, bounces; droplet is struck down
+c06.0040 P Hold the axle on a stand; at most one turn in two seconds
+c06.0041 P A screen showing only one drop makes the effect more real
+c06.0043 P Water released slowly from a tube in paraffin, slightly weighted with bisulphide, forms large drops
+c06.0044 P Withdraw an open filled tube quickly: a water cylinder remains, slowly breaking into spheres
+c06.0045 P Dip the tube open, close, raise, admit air: water bubbles filled with paraffin form
+c06.0046 P Dip and withdraw quickly, never closing the top: cylindrical bubbles form, then break up
+c06.0048 P Mount fresh spiral web on a gummed ring and magnify; visible morning beads are dew
+c06.0050 P Photograph jets by spark shadow, plate close, room dark; steady sound breaks jets regularly
+c06.0052 P Rubbed sealing-wax a few feet away stops a fountain scattering, even when barely electrified
+c06.0054 P Two clean, equal jets meeting at small angles bounce; electrified sealing-wax makes them join
+c06.0056 P View a tuning-fork-broken fountain through a spinning holed disc to see separate drops
+c06.0058 P Singing jet needs a 1/75-inch hole, fifteen-foot head, and filtered, bubble-free water
+c06.0059 P Stretch thin rubber over a half-inch tube; add a cone or ear-tube to hear
+c06.0061 P Ether vapour floats bubbles but is dangerously inflammable, so keep it far from lights
+c06.0063 P Use a 5/16 inch glass pipe with a trap, because condensed moisture destroys bubbles
+c06.0064 P Knocked bubbles must not meet a ring, a heavy drop or too much violence
+c06.0065 P Push a not-too-large bubble through a ring downwards; the heavy drop hinders pushing up
+c06.0066 E Fig. 67, the author's own glass pipe, full size
+c06.0067 E Fig. 68, a pipe with a trap made with cork
+c06.0068 P Blow the inner bubble through the top, withdraw briskly, drain drops, peel ring gently
+c06.0069 P Fluorescine needs concentrated light and very little dye; too much kills the fluorescence
+c06.0070 P A T-shaped tube lets you blow gas, air or both, pinching or treading the tube
+c06.0071 P Without a T-piece, swap mouth and gas tube; only the three-bubble experiment is impossible
+c06.0072 P Enter at the highest point, and suck back the pipe's film before blowing again
+c06.0073 P A two-inch light ring needs foot-controlled gas; pull, incline or third bubble frees both
+c06.0074 P Three nested bubbles: start No. 2 on a small inner ring, then gas-filled No. 3
+c06.0076 P Rest two equal bubbles together on rings in ebonite, neither warm-dry nor wet
+c06.0077 P Feeble electrification joins bubbles; strong or close wax destroys them; inner one is screened
+c06.0078 P Project small bubbles with a lens, large ones as shadows from a bare arc
+c06.0080 P Full directions suit this book because many experiments need no elaborate apparatus
+c06.0083 E Fig. 35, thaumatrope showing the formation and oscillation of drops

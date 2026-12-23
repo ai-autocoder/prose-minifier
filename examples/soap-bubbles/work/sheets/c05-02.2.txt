@@ -1,0 +1,86 @@
+[c05.0027] Ether produces a vapour which is very heavy, which burns very easily, and which can get to the other side of a bubble almost at once. I shall pour a little ether upon blotting-paper in this bell jar, and fill the jar with its vapour. The jar appears empty, but by its shadow on the screen you can see that it is filled with something, and when I tilt it, you see the vapour pouring out. To show that this is heavy, it is only necessary to drop a bubble into the jar: so soon as it meets the vapour it stops falling and remains floating upon the surface as a cork does upon water (Fig. 52). Now let me see whether any of the vapour has passed to the inside. I pick the bubble up with a wire ring and carry it to a light, and at once there is a burst of flame. But this is not sufficient, because the vapour might have condensed upon the bubble in sufficient quantity to make it inflammable, just as in the first lecture enough condensed upon water to weaken the water-skin and let the frame of wire through. So I blow a bubble on a wide pipe, and hold it in the vapour for a moment. Now on removing it you notice that the bubble hangs like a heavy drop; it has lost its perfect roundness, and this looks as if the vapour had found its way in, but this is made certain by bringing a light to the mouth of the tube, when the vapour, forced out by the elasticity of the bubble, catches fire and burns with a flame five or six inches long (Fig. 53). When the bubble was removed, the vapour inside it also began to pass out again and fell away in a heavy stream, but this you could only see by looking at the shadow upon the screen.
+  c05.0027.01 Ether produces a vapour which is very heavy, and which also burns very easily.
+  c05.0027.02 This vapour can get to the other side of a bubble almost at once.
+  c05.0027.03 I shall pour a little ether upon blotting-paper in this bell jar, and fill the jar with its heavy vapour.
+  c05.0027.04 You can see that the jar is filled with something, not by looking at it, for it appears empty, but by looking at its shadow on the screen.
+  c05.0027.05 Now I tilt it gently to one side, and you see something pouring out of it, which is the vapour of ether.
+  c05.0027.06 It is easy to show that this is heavy; it is only necessary to drop into the jar a bubble, and so soon as the bubble meets the heavy vapour it stops falling and remains floating upon the surface as a cork does upon water (Fig. 52).
+  c05.0027.07 Now let me test the bubble and see whether any of the vapour has passed to the inside.
+  c05.0027.08 I pick it up out of the jar with a wire ring and carry it to a light, and at once there is a burst of flame.
+  c05.0027.09 But this is not sufficient to show that the ether vapour has passed to the inside, because it might have condensed in sufficient quantity upon the bubble to make it inflammable.
+  c05.0027.10 You remember that when I poured some of this vapour upon water in the first lecture, sufficient condensed to so weaken the water-skin that the frame of wire could get through to the other side.
+  c05.0027.11 However, I can see whether this is the true explanation or not by blowing a bubble on a wide pipe, and holding it in the vapour for a moment.
+  c05.0027.12 Now on removing it you notice that the bubble hangs like a heavy drop; it has lost the perfect roundness that it had at first, and this looks as if the vapour had found its way in, but this is made certain by bringing a light to the mouth of the tube, when the vapour, forced out by the elasticity of the bubble, catches fire and burns with a flame five or six inches long (Fig. 53).
+  c05.0027.13 You might also have noticed that when the bubble was removed, the vapour inside it began to pass out again and fell away in a heavy stream, but this you could only see by looking at the shadow upon the screen.
+  LOOK new: can, almost — Ether produces a vapour which is very heavy, and which also burns very easily.
+  LOOK gone: not — You can see that the jar is filled with something, not by looking at it, for it appears empty, but by looking at its shadow on the screen.
+  LOOK gone: some, could; new: not, might — You remember that when I poured some of this vapour upon water in the first lecture, sufficient condensed to so weaken the water-skin that the frame of wire could get through to the other side.
+  LOOK gone: can, not — However, I can see whether this is the true explanation or not by blowing a bubble on a wide pipe, and holding it in the vapour for a moment.
+  LOOK gone: might — You might also have noticed that when the bubble was removed, the vapour inside it began to pass out again and fell away in a heavy stream, but this you could only see by looking at the shadow upon the screen.
+
+[c05.0028] {img:54} Fig. 53
+  c05.0028.01 {img:54} Fig. 53
+
+[c05.0029+c05.0030] The drops of oil in the mixture of alcohol and water, when they were brought together, did not at once unite; they pressed against one another and pushed each other away if allowed, just as the water-drops did in the fountain. The drops of water in the paraffin mixture also bounced against one another, or if filled with the paraffin, formed bubbles in which often other small drops, both of water and paraffin, remained floating. In all these cases there was a thin film of something between the drops which they were unable to squeeze out, namely, water, paraffin, or air, as the case might be. Will two soap-bubbles also be unable to squeeze out the air between them? I have blown a pair, and when I hit them together, as you can at home, they remain distinct and separate (Fig. 54).
+  c05.0029.01 You may have noticed when I made the drops of oil in the mixture of alcohol and water, that when they were brought together they did not at once unite; they pressed against one another and pushed each other away if allowed, just as the water-drops did in the fountain of which I showed you a photograph.
+  c05.0029.02 You also may have noticed that the drops of water in the paraffin mixture bounced against one another, or if filled with the paraffin, formed bubbles in which often other small drops, both of water and paraffin, remained floating.
+  LOOK gone: may — You may have noticed when I made the drops of oil in the mixture of alcohol and water, that when they were brought together they did not at once unite; they pressed against one another and pushed each other away if allowed, just as the water-drops did in the fountain of which I showed you a photograph.
+  LOOK gone: may — You also may have noticed that the drops of water in the paraffin mixture bounced against one another, or if filled with the paraffin, formed bubbles in which often other small drops, both of water and paraffin, remained floating.
+  c05.0030.01 In all these cases there was a thin film of something between the drops which they were unable to squeeze out, namely, water, paraffin, or air, as the case might be.
+  c05.0030.02 Will two soap-bubbles also when knocked together be unable to squeeze out the air between them?
+  c05.0030.03 This you can try at home just as well as I can here, but I will perform the experiment at once.
+  c05.0030.04 I have blown a pair of bubbles, and now when I hit them together they remain distinct and separate (Fig. 54).
+  LOOK new: can — I have blown a pair of bubbles, and now when I hit them together they remain distinct and separate (Fig.
+
+[c05.0031] {img:55} Fig. 54.
+  c05.0031.01 {img:55} Fig. 54.
+
+[c05.0032] I shall next place a bubble on a ring, which it is just too large to get through. On another ring I have a flat film, made by placing a bubble upon it and breaking it on one side. If I gently press the bubble with the flat film, I can push it through the ring to the other side (Fig. 55), and backwards and forwards many times, and yet the two have not really touched one another at all.
+  c05.0032.01 I shall next place a bubble on a ring, which it is just too large to get through.
+  c05.0032.02 In my hand I hold a ring, on which I have a flat film, made by placing a bubble upon it and breaking it on one side.
+  c05.0032.03 If I gently press the bubble with the flat film, I can push it through the ring to the other side (Fig. 55), and yet the two have not really touched one another at all.
+  c05.0032.04 The bubble can be pushed backwards and forwards in this way many times.
+  LOOK new: many — 55), and yet the two have not really touched one another at all.
+
+[c05.0033] {img:56} Fig. 55.
+  c05.0033.01 {img:56} Fig. 55.
+
+[c05.0034] I have now blown a bubble and hung it below a ring. To this bubble I can hang another ring of thin wire, which pulls it a little out of shape. Since the pressure inside is less than that corresponding to a complete sphere, and greater than that outside, as we can tell by looking at the caps, the curve is part of one of those represented by the dotted lines in C or E, Fig. 31. I shall now push the end of the pipe inside, blow another bubble there, and let it go. It falls gently until it rests upon the outer bubble; not at the bottom, because the heavy ring keeps that part out of reach, but along a circular line higher up (Fig. 56). I can now drain away the heavy drops of liquid from below the bubbles with a pipe, and pull the lower ring down, squeezing the inner bubble into a shape like an egg (Fig. 57), or swing it round and round, and then with a little care peel away the ring, and leave both bubbles perfectly round every way (Fig. 58). I can draw out the air from the outer bubble till you can hardly see between them, and then blow in, and the harder I blow, the more is it evident that the two are not touching at all; the inner one is now spinning round and round in the very centre of the large bubble. Finally, on breaking the outer one the inner floats away, none the worse.
+  c05.0034.01 I have now blown a bubble and hung it below a ring.
+  c05.0034.02 To this bubble I can hang another ring of thin wire, which pulls it a little out of shape.
+  c05.0034.03 Since the pressure inside is less than that corresponding to a complete sphere, and since it is greater than that outside, and this we can tell by looking at the caps, the curve is part of one of those represented by the dotted lines in C or E, Fig. 31.
+  c05.0034.04 However, without considering the curve any more, I shall push the end of the pipe inside, and blow another bubble there, and let it go.
+  c05.0034.05 It falls gently until it rests upon the outer bubble; not at the bottom, because the heavy ring keeps that part out of reach, but along a circular line higher up (Fig. 56).
+  c05.0034.06 I can now drain away the heavy drops of liquid from below the bubbles with a pipe, and leave them clean and smooth all over.
+  c05.0034.07 I can now pull the lower ring down, squeezing the inner bubble into a shape like an egg (Fig. 57), or swing it round and round, and then with a little care peel away the ring from off the bubble, and leave them both perfectly round every way (Fig. 58).
+  c05.0034.08 I can draw out the air from the outer bubble till you can hardly see between them, and then blow in, and the harder I blow, the more is it evident that the two bubbles are not touching at all; the inner one is now spinning round and round in the very centre of the large bubble, and finally, on breaking the outer one the inner floats away, none the worse for its very unusual treatment.
+  LOOK gone: without — However, without considering the curve any more, I shall push the end of the pipe inside, and blow another bubble there, and let it go.
+  LOOK gone: none — I can draw out the air from the outer bubble till you can hardly see between them, and then blow in, and the harder I blow, the more is it evident that the two bubbles are not touching at all; the inner one is now spinning round and round in the very centre of the large bubble, and finally, on breaking the outer one the inner floats away, none the worse for its very unusual treatment.
+  LOOK gone: can, not, all — I can draw out the air from the outer bubble till you can hardly see between them, and then blow in, and the harder I blow, the more is it evident that the two bubbles are not touching at all; the inner one is now spinning round and round in the very centre of the large bubble, and finally, on breaking the outer one the inner floats away, none the worse for its very unusual treatment.
+
+[c05.0035] {img:57} Fig. 56.
+  c05.0035.01 {img:57} Fig. 56.
+
+[c05.0036] {img:58} Fig. 57.
+  c05.0036.01 {img:58} Fig. 57.
+
+[c05.0037] {img:59} Fig. 58.
+  c05.0037.01 {img:59} Fig. 58.
+
+[c05.0038] For a pretty variation, dissolve a little green dye called fluorescine, or better, uranine, in a separate dish of the soap-water. Blow the outer bubble with clean soap-water, and the inner one with the coloured water. By ordinary light, you will hardly notice any difference; but if you allow sunlight, or electric light from an arc lamp, to shine upon them, the inner one will appear a brilliant green, while the outer one will remain clear as before. They will not mix at all, showing that though the inner one is apparently resting against the outer one, there is in reality a thin cushion of air between.
+  c05.0038.01 There is a pretty variation of the last experiment, which, however, requires that a little green dye called fluorescine, or better, uranine, should be dissolved in a separate dish of the soap-water.
+  c05.0038.02 Then you can blow the outer bubble with clean soap-water, and the inner one with the coloured water.
+  c05.0038.03 Then if you look at the two bubbles by ordinary light, you will hardly notice any difference; but if you allow sunlight, or electric light from an arc lamp, to shine upon them, the inner one will appear a brilliant green, while the outer one will remain clear as before.
+  c05.0038.04 They will not mix at all, showing that though the inner one is apparently resting against the outer one, there is in reality a thin cushion of air between.
+  LOOK gone: can — Then you can blow the outer bubble with clean soap-water, and the inner one with the coloured water.
+
+[c05.0039] Now coal-gas is lighter than air, and so a soap-bubble blown with gas, when let go, floats up to the ceiling at once. I shall blow one on a ring, and it is soon evident that it is pulling upwards. As I go on feeding it with gas, notice the very beautiful shapes that it takes (Fig. 59, but imagine the globe inside removed). These are all exactly the curves that a water-drop assumes when hanging from a pipe, except that they are the other way up. At last the skin is barely able to withstand the pull, and the bubble breaks away just as the drop of water did.
+  c05.0039.01 Now you know that coal-gas is lighter than air, and so a soap-bubble blown with gas, when let go, floats up to the ceiling at once.
+  c05.0039.02 I shall blow a bubble on a ring with coal-gas.
+  c05.0039.03 It is soon evident that it is pulling upwards.
+  c05.0039.04 I shall go on feeding it with gas, and I want you to notice the very beautiful shapes that it takes (Fig. 59, but imagine the globe inside removed).
+  c05.0039.05 These are all exactly the curves that a water-drop assumes when hanging from a pipe, except that they are the other way up.
+  c05.0039.06 The strength of the skin is now barely able to withstand the pull, and now the bubble breaks away just as the drop of water did.
+
+[c05.0040] {img:60} Fig. 59.
+  c05.0040.01 {img:60} Fig. 59.

@@ -1,0 +1,46 @@
+c05.0002.01 OK some curious experiments with a fountain of water, which I have now to explain | some curious experiments with a fountain of water, which I have now to explain
+c05.0002.02 CUT Consider what I have said | call for attention, the subject is taken into the next sentence: "If a liquid cylinder is"
+c05.0002.03 OK a little more than three times as long as it is wide, it cannot retain its form; if it is made very much more than three times as long, it will break up | a little more than three times as long as it is wide, it cannot retain its form; if it is made very much more than three times as long, it will break up
+c05.0002.04 OK less than three diameters apart, some of them would tend to heal up, because a piece of a cylinder less than three diameters long is stable | less than three diameters apart, some of them would tend to heal up, because a piece of a cylinder less than three diameters long is stable
+c05.0002.04 CUT if in any way a series of necks could be developed | the supposition stays as one: "If necks were developed upon it"
+c05.0002.05 OK about three diameters apart, the form being then unstable, the necks would get more pronounced in time, and would at last break through | about three diameters apart, the necks would get more pronounced in time, and would at last break through
+c05.0002.05 CUT the form being then unstable | said by "more than three times as long as it is wide, it cannot retain its form" and by the contrast with "less than three diameters long is stable"
+c05.0002.06 OK it would most easily break up into drops when the necks were just four and a half diameters apart | and most easily when they were just four and a half diameters apart
+c05.0002.06 OK If necks were made at distances more than three diameters apart, then the cylinder would go on breaking up by the narrowing of these necks | At distances more than three diameters apart the cylinder would go on breaking up by the narrowing of these necks
+c05.0002.07 OK a greater number closer together, or a smaller number further apart, if by slight disturbances of the jet very slight waists were impressed | a greater number closer together, or a smaller number further apart, if by slight disturbances of the jet very slight waists were impressed
+c05.0002.07 OK issue from a nozzle held perfectly still, the water would most easily break into beads at the distance of four and a half diameters apart | issue from a nozzle held perfectly still, the water would most easily break into beads four and a half diameters apart
+c05.0002.08 OK as still as possible, there are still accidental tremors of all kinds | as still as possible, there are still accidental tremors of all kinds
+c05.0002.08 OK breaks up irregularly into drops of different sizes and at different distances apart | breaks up irregularly into drops of different sizes and at different distances apart
+c05.0002.09 OK unless they are all exactly alike both in size and distance apart they will many of them bounce together before long | unless they are all exactly alike both in size and distance apart many of them will bounce together before long
+c05.0002.09 OK this will cause the hinder one to hurry on, and the more forward one to lag behind | this will cause the hinder one to hurry on, and the more forward one to lag behind
+c05.0002.09 CUT in the act of separating from one another | same moment as "as they are drawing out the waist"
+c05.0002.10 OK that they would join, but I shall be able to show you in a moment that they do not; they act like two india-rubber balls, and bounce away again | that they would then join, but they do not; they act like two india-rubber balls, and bounce away again
+c05.0002.10 CUT I shall be able to show you in a moment | announcement; the showing itself follows with the two coloured fountains
+c05.0002.11 OK they will tend to separate and to fall, as we have seen, on all parts of the paper down below | so they tend to separate and to fall on all parts of the paper down below
+c05.0002.11 CUT a series of drops of different sizes and at irregular distances bouncing against one another frequently | already said just before: "drops of different sizes and at different distances apart" and "many of them will bounce together before long"
+c05.0002.12 OK what can the musical sound do to stop this from happening? | what can the musical sound do, to stop this from happening?
+c05.0002.13 CUT Let me first take the sealing-wax. | announcement, the next sentence starts with the sealing-wax
+c05.0002.14 OK rubbed on your coat is electrified | rubbed on your coat is electrified
+c05.0002.14 CUT will attract light bits of paper up to it | familiar illustration of being electrified; what matters here, the action on the drops, is kept
+c05.0002.15 OK feebly, it is true, but with sufficient power where they meet to make them break through the air-film | feebly, it is true, but with sufficient power where they meet to make them break through the air-film
+c05.0002.16 OK two fountains of clean water coming from separate bottles, and you can see that they bounce apart perfectly (Fig. 44) | two fountains of clean water coming from separate bottles, and you can see, as I have coloured them differently, that they do really bounce apart (Fig. 44)
+c05.0002.17 OK I have coloured the water in the two bottles differently | as I have coloured them differently
+c05.0002.18 OK retire to the other side of the room, and the instant it appears the jets of water coalesce | retire to the other side of the room, and the instant it appears the jets of water coalesce
+c05.0002.19 OK it never fails | This never fails
+c05.0002.19 CUT may be repeated as often as you like | "never fails" says the same
+c05.0002.20 OK one of the most delicate tests for the presence of electricity that exist | one of the most delicate tests for the presence of electricity that exist
+c05.0002.21 CUT You are now able to understand the first experiment. | link between two steps, kept as "In the first experiment, then"
+c05.0002.22 OK are unable to bounce when the sealing-wax is held up | the separate drops are unable to bounce when the sealing-wax is held up
+c05.0002.22 CUT because of its electrical action | already explained in this paragraph: "acts electrically on the different water-drops, causing them to attract one another"
+c05.0002.22 CUT which bounced away from one another, and scattered in all directions | already said: "bounce away again, and so they tend to separate and to fall on all parts of the paper"
+c05.0002.23 OK instead of a great number of little drops falling all over the paper, the stream pours in a single line, and great drops | instead of a great number of little drops falling all over the paper, the stream pours in a single line, and great drops
+c05.0002.24 OK There can be no doubt that it is for this reason that the drops of rain in a thunder-storm are so large | There can be no doubt that it is for this reason that the drops of rain in a thunder-storm are so large
+c05.0002.25 OK This experiment and its explanation are due to Lord Rayleigh | This experiment and its explanation are due to Lord Rayleigh
+c05.0003.01 OK Fig. 44. | Fig. 44.
+c05.0004.01 OK Fig. 45. | Fig. 45.
+c05.0005.01 OK as lately shown by Mr. Bidwell, does the same thing | as lately shown by Mr. Bidwell, does the same thing
+c05.0005.02 OK The reason probably is that the dirt breaks through the air-film, just as dust in the air will make the two fountains join | The reason probably is that the dirt breaks through the air-film, just as dust in the air will make the two fountains join
+c05.0005.02 CUT as they did when they were electrified | reminder of the experiment described in the paragraph before
+c05.0005.03 OK it is possible that oily matter condensed on the water may have something to do with the effect observed, because oil alone acts quite as well as a flame | it is possible that oily matter condensed on the water may have something to do with it, because oil alone acts quite as well as a flame
+c05.0005.03 OK is not by any means so easily understood | is not by any means so easily understood
+c05.0006.01 OK so much more electrified that they repelled one another as similarly electrified bodies are known to do | so much more electrified that they repelled one another as similarly electrified bodies are known to do

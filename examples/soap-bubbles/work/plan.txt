@@ -1,0 +1,29 @@
+LINK c03.0050 c03.0015 the ether frees "the wire frame" left held under the water's skin by its floating globe; c03.0056 uses it a third time
+LINK c04.0033 c04.0015 the bubble form with no pressure must be named there as the catenoid, the shape of a hanging chain
+LINK c04.0033 c04.0031 needs the focus of each conic section, the section rolled like a wheel, and the dotted lines of Fig. 31
+LINK c04.0034 c04.0030 returns to the tilted candle: one parabola only, when the falling grease just touches the edge of the candlestick
+LINK c04.0038 c04.0019 needs a bulge meaning more pressure and a waist meaning less
+LINK c04.0041 c03.0061 "you may remember": a large drop of one liquid made in another equally heavy one, and large drops recovering their shape slowly
+LINK c04.0043 c06.0036 sends the reader to the use of Fig. 35 (the thaumatrope) in the Practical Hints
+LINK c05.0002 c04.0038 the explanation of the scattering rests on the limit of about three diameters for a stable cylinder
+LINK c05.0002 c04.0055 explains the fountain that stops scattering, in one line with large drops like a thunder-storm, when the sealing-wax appears
+LINK c05.0005 c04.0056 explains why the smoky flame, or a trace of oil, stops the scattering
+LINK c05.0006 c04.0055 explains why the water scatters again, in another way, when the sealing-wax comes nearer
+LINK c05.0007 c04.0058 explains the tuning-fork touching the nozzle, and the jet dividing into several distinct lines
+LINK c05.0009 c04.0043 "the very little drops of which I have so often spoken": the neck gathers into a little drop behind the large one
+LINK c05.0021 c04.0015 "you may remember": the catenoid and the plane are the only figures of revolution with no curvature
+LINK c05.0024 c04.0008 the bubble that shut up when a ring was hung on it and the film inside the ring was broken
+LINK c05.0027 c03.0050 "you remember": ether vapour alone, poured on water, condensed and weakened the skin so that the frame came through
+LINK c05.0034 c04.0019 the caps of a bubble show whether the pressure inside is more or less than outside
+LINK c05.0034 c04.0034 names curves C and E of Fig. 31, the wavy bubble curves on either side of the cylinder
+LINK c05.0039 c03.0009 the gas bubble takes the shapes of the hanging water-drop upside down, and breaks away as the drop did
+LINK c05.0041 c03.0061 the inner bubble floats in the centre as the drop of oil did in the mixture of alcohol and water
+LINK c05.0048 c05.0002 "you remember": electrified sealing-wax makes drops join instead of bouncing, and two fountains detect electricity
+LINK c06.0020 c03.0058 "instead of melting gold": the gold beads, large ones flattened and small ones round
+LINK c06.0043 c06.0022 "all that was said" on Plateau's experiment applies: lower layer slightly heavier, upper slightly lighter, so the drop floats
+LINK c06.0050 c04.0047 the jet photograph (Fig. 40) taken while whistling into a key
+LINK c06.0054 c06.0012 "see a former note": how to soften and draw out quill-glass tube
+LINK c06.0061 c06.0032 uses again the wide tube that blew out the candle
+LINK c06.0061 c06.0043 "like the bisulphide of carbon": the warning that this liquid is dangerous
+LINK c06.0073 c05.0043 "the same experiment" on a light ring: the gas bubble inside lifting ring, cotton and paper
+LINK c06.0074 c06.0073 "as described above": a further bubble blown against the ring makes the outer bubble peel off

@@ -1,0 +1,87 @@
+# LECTURE II.
+
+[left out]
+  c04.0002.01 I did not in the last lecture by any direct experiment show that a soap-film or bubble is really elastic, like a piece of stretched india-rubber.
+
+[c04.0003] A soap-bubble, consisting of a thin layer of liquid, which must have both an inside and an outside surface or skin, must be elastic, and this is easily shown. Tie a thread across a ring rather loosely, and dip the ring into soap water. On taking it out there is a film stretched over the ring, in which the thread moves about quite freely. But if I break the film on one side, immediately the thread is pulled tight by the film on the other side (Fig. 19). It is part of a perfect circle, because that form makes the space on one side as great, and therefore on the other side, where the film is, as small, as possible. In this second ring the thread is double for a short distance in the middle. If I break the film between the threads they are at once pulled, for the same reason, into a perfect circle (Fig. 20). Though the circle will not allow itself to be pulled out of shape, it can move about in the ring quite freely, because such a movement does not make any difference to the space outside it.
+  c04.0003.01 A soap-bubble consisting, as it does, of a thin layer of liquid, which must have of course both an inside and an outside surface or skin, must be elastic, and this is easily shown in many ways.
+  c04.0003.02 Perhaps the easiest way is to tie a thread across a ring rather loosely, and then to dip the ring into soap water.
+  c04.0003.03 On taking it out there is a film stretched over the ring, in which the thread moves about quite freely, as you can see upon the screen.
+  c04.0003.04 But if I break the film on one side, then immediately the thread is pulled by the film on the other side as far as it can go, and it is now tight (Fig. 19).
+  c04.0003.05 You will also notice that it is part of a perfect circle, because that form makes the space on one side as great, and therefore on the other side, where the film is, as small, as possible.
+  c04.0003.06 Or again, in this second ring the thread is double for a short distance in the middle.
+  c04.0003.07 If I break the film between the threads they are at once pulled apart, and are pulled into a perfect circle (Fig. 20), because that is the form which makes the space within it as great as possible, and therefore leaves the space outside it as small as possible.
+  c04.0003.08 You will also notice, that though the circle will not allow itself to be pulled out of shape, yet it can move about in the ring quite freely, because such a movement does not make any difference to the space outside it.
+  LOOK gone: many — A soap-bubble consisting, as it does, of a thin layer of liquid, which must have of course both an inside and an outside surface or skin, must be elastic, and this is easily shown in many ways.
+  LOOK gone: perhaps — Perhaps the easiest way is to tie a thread across a ring rather loosely, and then to dip the ring into soap water.
+  LOOK gone: can — On taking it out there is a film stretched over the ring, in which the thread moves about quite freely, as you can see upon the screen.
+  LOOK gone: can — But if I break the film on one side, then immediately the thread is pulled by the film on the other side as far as it can go, and it is now tight (Fig.
+
+[c04.0004] {img:20} Fig. 19.
+  c04.0004.01 {img:20} Fig. 19.
+
+[c04.0005] {img:21} Fig. 20.
+  c04.0005.01 {img:21} Fig. 20.
+
+[c04.0006] {img:22} Fig. 21.
+  c04.0006.01 {img:22} Fig. 21.
+
+[c04.0007] {img:23} Fig. 22.
+  c04.0007.01 {img:23} Fig. 22.
+
+[c04.0008] I have now blown a bubble upon a ring of wire, hung a small ring upon it, and blown a little smoke into it. When I break the film inside the lower ring, you see the smoke being driven out and the ring lifted up, both of which show the elastic nature of the film. Or again, if I blow a bubble on the end of a wide pipe and hold the open end to a candle flame, the outrushing air blows out the flame at once (Fig. 21). Owing to the elastic skin of a soap-bubble, the air inside is under pressure and will get out if it can. Which would squeeze the air inside it most, a large or a small bubble? You now see two pipes each with a tap, joined together by a third pipe in which there is a third tap. I blow one bubble and shut it off with the tap 1 (Fig. 22), and then the other, and shut it off with the tap 2. They are nearly equal in size. If the pressure in the largest one is greatest it will blow air into the other when I open the tap 3, until they are equal in size; if the pressure in the small one is greatest, it will blow air into the large one, and will itself get smaller until it has quite disappeared. You see immediately that I open the tap 3 the small bubble shuts up and blows out the large one, thus showing that there is a greater pressure in a small than in a large bubble. To show the same thing in another way, here is a little tube shaped like a U half filled with water, with one end joined to a pipe on which a bubble can be blown (Fig. 23). The water will be displaced more when the pressure is more. With a very small bubble, the pressure is about one quarter of an inch on the scale. As the bubble grows the pressure falls, until, when the bubble is double its former size, the pressure is only half what it was; and this is always true, the smaller the bubble the greater the pressure. As the film is always stretched with the same force, whatever size the bubble is, the pressure inside can only depend upon the curvature. A piece of a small circle is said to be a sharp curve, while a piece of a great circle is only slightly curved; and a piece of a very large circle indeed you cannot tell from a straight line. With the surface of a ball it is just the same: the larger the ball the less it is curved, and if the ball is very large indeed, say 8000 miles across, you cannot tell a small piece of it from a true plane. Level water is part of such a surface, and still water in a basin appears perfectly flat, though in a very large lake or the sea you can see that it is curved. So the pressure and the curvature rise and fall together.
+  c04.0008.01 I have now blown a bubble upon a ring of wire.
+  c04.0008.02 I shall hang a small ring upon it, and to show more clearly what is happening, I shall blow a little smoke into the bubble.
+  c04.0008.03 Now that I have broken the film inside the lower ring, you will see the smoke being driven out and the ring lifted up, both of which show the elastic nature of the film.
+  c04.0008.04 Or again, I have blown a bubble on the end of a wide pipe; on holding the open end of the pipe to a candle flame, the outrushing air blows out the flame at once, which shows that the soap-bubble is acting like an elastic bag (Fig. 21).
+  c04.0008.05 You now see that, owing to the elastic skin of a soap-bubble, the air inside is under pressure and will get out if it can.
+  c04.0008.06 Which would you think would squeeze the air inside it most, a large or a small bubble?
+  c04.0008.07 We will find out by trying, and then see if we can tell why.
+  c04.0008.08 You now see two pipes each with a tap.
+  c04.0008.09 These are joined together by a third pipe in which there is a third tap.
+  c04.0008.10 I will first blow one bubble and shut it off with the tap 1 (Fig. 22), and then the other, and shut it off with the tap 2.
+  c04.0008.11 They are now nearly equal in size, but the air cannot yet pass from one to the other because the tap 3 is turned off.
+  c04.0008.12 Now if the pressure in the largest one is greatest it will blow air into the other when I open this tap, until they are equal in size; if, on the other hand, the pressure in the small one is greatest, it will blow air into the large one, and will itself get smaller until it has quite disappeared.
+  c04.0008.13 We will now try the experiment.
+  c04.0008.14 You see immediately that I open the tap 3 the small bubble shuts up and blows out the large one, thus showing that there is a greater pressure in a small than in a large bubble.
+  c04.0008.15 The directions in which the air and the bubble move is indicated in the figure by arrows.
+  c04.0008.16 I want you particularly to notice and remember this, because this is an experiment on which a great deal depends.
+  c04.0008.17 To impress this upon your memory I shall show the same thing in another way.
+  c04.0008.18 There is in front of the lantern a little tube shaped like a U half filled with water.
+  c04.0008.19 One end of the U is joined to a pipe on which a bubble can be blown (Fig. 23).
+  c04.0008.20 You will now be able to see how the pressure changes as the bubble increases in size, because the water will be displaced more when the pressure is more, and less when it is less.
+  c04.0008.21 Now that there is a very small bubble, the pressure as measured by the water is about one quarter of an inch on the scale.
+  c04.0008.22 The bubble is growing and the pressure indicated by the water in the gauge is falling, until, when the bubble is double its former size, the pressure is only half what it was; and this is always true, the smaller the bubble the greater the pressure.
+  c04.0008.23 As the film is always stretched with the same force, whatever size the bubble is, it is clear that the pressure inside can only depend upon the curvature of a bubble.
+  c04.0008.24 In the case of lines, our ordinary language tells us, that the larger a circle is the less is its curvature; a piece of a small circle is said to be a quick or a sharp curve, while a piece of a great circle is only slightly curved; and if you take a piece of a very large circle indeed, then you cannot tell it from a straight line, and you say it is not curved at all.
+  c04.0008.25 With a part of the surface of a ball it is just the same—the larger the ball the less it is curved; and if the ball is very large indeed, say 8000 miles across, you cannot tell a small piece of it from a true plane.
+  c04.0008.26 Level water is part of such a surface, and you know that still water in a basin appears perfectly flat, though in a very large lake or the sea you can see that it is curved.
+  c04.0008.27 We have seen that in large bubbles the pressure is little and the curvature is little, while in small bubbles the pressure is great and the curvature is great.
+  c04.0008.28 The pressure and the curvature rise and fall together.
+  c04.0008.29 We have now learnt the lesson which the experiment of the two bubbles, one blown out by the other, teaches us.
+  LOOK new: if — Or again, I have blown a bubble on the end of a wide pipe; on holding the open end of the pipe to a candle flame, the outrushing air blows out the flame at once, which shows that the soap-bubble is acting like an elastic bag (Fig.
+  LOOK gone: not — They are now nearly equal in size, but the air cannot yet pass from one to the other because the tap 3 is turned off.
+  LOOK gone: if, all — In the case of lines, our ordinary language tells us, that the larger a circle is the less is its curvature; a piece of a small circle is said to be a quick or a sharp curve, while a piece of a great circle is only slightly curved; and if you take a piece of a very large circle indeed, then you cannot tell it from a straight line, and you say it is not curved at all.
+
+[c04.0009] {img:24} Fig. 23.
+  c04.0009.01 {img:24} Fig. 23.
+
+[c04.0010] {img:25} Fig. 24.
+  c04.0010.01 {img:25} Fig. 24.
+
+[c04.0011] A sphere is not the only form which you can give to a soap-bubble. If you take a bubble between two rings, you can pull it out until at last it has the shape of a round straight tube or cylinder. What is the curvature of a cylinder? Looked at sideways, the edge of the wooden cylinder upon the table appears straight; but looked at from above it appears round, and is seen to have a definite curvature (Fig. 24). The pressure in a bubble depends upon the curvature whatever shape it has. If, then, we find what sized sphere will produce the same pressure that a cylinder does, we shall know that their curvature is the same. At each end of a short tube I blow an ordinary bubble, but I pull the lower bubble by means of another tube into the cylindrical form, and blow in more or less air until its sides are perfectly straight (Fig. 25). The pressure in the two bubbles must be exactly the same, as there is a free passage of air between them. On measuring them you see that the sphere is exactly double the cylinder in diameter. But this sphere has only half the curvature that a sphere half its diameter would have. Therefore the cylinder has only half the curvature of a sphere of its own diameter, and the pressure in it is only half that in such a sphere.
+  c04.0011.01 A ball or sphere is not the only form which you can give to a soap-bubble.
+  c04.0011.02 If you take a bubble between two rings, you can pull it out until at last it has the shape of a round straight tube or cylinder as it is called.
+  c04.0011.03 We have spoken of the curvature of a ball or sphere; now what is the curvature of a cylinder?
+  c04.0011.04 Looked at sideways, the edge of the wooden cylinder upon the table appears straight, *i. e.* not curved at all; but looked at from above it appears round, and is seen to have a definite curvature (Fig. 24).
+  c04.0011.05 What then is the curvature of the surface of a cylinder?
+  c04.0011.06 We have seen that the pressure in a bubble depends upon the curvature when they are spheres, and this is true whatever shape they have.
+  c04.0011.07 If, then, we find what sized sphere will produce the same pressure upon the air inside that a cylinder does, then we shall know that the curvature of the cylinder is the same as that of the sphere which balances it.
+  c04.0011.08 Now at each end of a short tube I shall blow an ordinary bubble, but I shall pull the lower bubble by means of another tube into the cylindrical form, and finally blow in more or less air until the sides of the cylinder are perfectly straight.
+  c04.0011.09 That is now done (Fig. 25), and the pressure in the two bubbles must be exactly the same, as there is a free passage of air between the two.
+  c04.0011.10 On measuring them you see that the sphere is exactly double the cylinder in diameter.
+  c04.0011.11 But this sphere has only half the curvature that a sphere half its diameter would have.
+  c04.0011.12 Therefore the cylinder, which we know has the same curvature that the large sphere has, because the two balance, has only half the curvature of a sphere of its own diameter, and the pressure in it is only half that in a sphere of its own diameter.
+
+[c04.0012] {img:26} Fig. 25.
+  c04.0012.01 {img:26} Fig. 25.

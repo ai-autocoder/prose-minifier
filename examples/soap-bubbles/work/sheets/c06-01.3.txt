@@ -1,0 +1,52 @@
+# *Drop with India-rubber Surface.*
+
+[c06.0004] A sheet of thin india-rubber, about the thickness of that used in air-balls, as it appears *before* they have been blown out, must be stretched over a ring of wood or metal eighteen inches in diameter, and securely wired round the edge. The wire will hold better if the edge is grooved. This does not succeed if tried on a smaller scale. This experiment was shown by Sir W. Thomson at the Royal Institution.
+  c06.0004.01 A sheet of thin india-rubber, about the thickness of that used in air-balls, as it appears *before* they have been blown out, must be stretched over a ring of wood or metal eighteen inches in diameter, and securely wired round the edge.
+  c06.0004.02 The wire will hold the india-rubber better if the edge is grooved.
+  c06.0004.03 This does not succeed if tried on a smaller scale.
+  c06.0004.04 This experiment was shown by Sir W. Thomson at the Royal Institution.
+
+# *Narrow Tubes and Capillarity.*
+
+[c06.0012] Get some quill-glass tube, about the size of a pen, from a chemist. If it is more than, say, a foot long, make a firm scratch in one place with a three-cornered file, when it will break at the place easily. To make very narrow tube, hold it near the ends very lightly, so that the middle is high up in the brightest part of an ordinary flat gas flame. Keep it turning until it becomes so soft that it is difficult to hold it straight. It can then be bent into any shape, but to be drawn out it must be held still longer until the black smoke upon it begins to crack and peel up. Then quickly take it out of the flame, and pull the two ends apart. The long narrow tube formed between can be made finer or coarser by regulating the heat and the manner of pulling. No directions will tell any one so much as a very little practice. For drawing out tubes the flame of a Bunsen burner or of a blow-pipe is more convenient; but for bending tubes nothing is so good as the flat gas flame. Where gas is not to be had, the flame of a large spirit-lamp can be made to do, but it is not so good. Do not clean off smoke till the tubes are cold, and do not hurry their cooling by wetting or blowing upon them. The narrower these tubes are, the higher will clean water be observed to rise in them. To colour the water, do not use paints from a colour-box, which are not liquid, and will clog the very fine tubes, but some dye that will quite dissolve (as sugar does). An aniline dye, called soluble blue, does very well. A little vinegar added may make the colour last better.
+  c06.0012.01 Get some quill-glass tube from a chemist, that is, tube about the size of a pen.
+  c06.0012.02 If it is more than, say, a foot long, cut off a piece by first making a firm scratch in one place with a three-cornered file, when it will break at the place easily.
+  c06.0012.03 To make very narrow tube from this, hold it near the ends in the two hands very lightly, so that the middle part is high up in the brightest part of an ordinary bright and flat gas flame.
+  c06.0012.04 Keep it turning until at last it becomes so soft that it is difficult to hold it straight.
+  c06.0012.05 It can then be bent into any shape, but if it is wanted to be drawn out it must be held still longer until the black smoke upon it begins to crack and peel up.
+  c06.0012.06 Then quickly take it out of the flame, and pull the two ends apart, when a long narrow tube will be formed between.
+  c06.0012.07 This can be made finer or coarser by regulating the heat and the manner in which it is pulled out.
+  c06.0012.08 No directions will tell any one so much as a very little practice.
+  c06.0012.09 For drawing out tubes the flame of a Bunsen burner or of a blow-pipe is more convenient; but for bending tubes nothing is so good as the flat gas flame.
+  c06.0012.10 Do not clean off smoke till the tubes are cold, and do not hurry their cooling by wetting or blowing upon them.
+  c06.0012.11 In the country where gas is not to be had, the flame of a large spirit-lamp can be made to do, but it is not so good as a gas-flame.
+  c06.0012.12 The narrower these tubes are, the higher will clean water be observed to rise in them.
+  c06.0012.13 To colour the water, paints from a colour-box must not be used.
+  c06.0012.14 They are not liquid, and will clog the very fine tubes.
+  c06.0012.15 Some dye that will quite dissolve (as sugar does) must be used.
+  c06.0012.16 An aniline dye, called soluble blue, does very well.
+  c06.0012.17 A little vinegar added may make the colour last better.
+  LOOK gone: if — It can then be bent into any shape, but if it is wanted to be drawn out it must be held still longer until the black smoke upon it begins to crack and peel up.
+
+# *Rings for Bubbles.*
+
+[c06.0028] These may be made of any kind of wire. I have used tinned iron about one-twentieth of an inch in diameter. The joint should be smoothly soldered without lumps. If soldering is a difficulty, use the thinnest wire that is stiff enough to support the bubbles steadily, and make the joint by twisting the end of the wire round two or three times. Rings two inches in diameter are convenient. I have seen that dipping the rings in melted paraffin is recommended, but I have not found any advantage from this. The nicest material for the light rings is thin aluminium wire, about as thick as a fine pin (No. 26 to 30, B. W. G.), and as this cannot be soldered, the ends must be twisted. If this is not to be had, very fine wire, nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal, will answer. The rings should be wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried when done with.
+  c06.0028.01 These may be made of any kind of wire.
+  c06.0028.02 I have used tinned iron about one-twentieth of an inch in diameter.
+  c06.0028.03 The joint should be smoothly soldered without lumps.
+  c06.0028.04 If soldering is a difficulty, then use the thinnest wire that is stiff enough to support the bubbles steadily, and make the joint by twisting the end of the wire round two or three times.
+  c06.0028.05 Rings two inches in diameter are convenient.
+  c06.0028.06 I have seen that dipping the rings in melted paraffin is recommended, but I have not found any advantage from this.
+  c06.0028.07 The nicest material for the light rings is thin aluminium wire, about as thick as a fine pin (No. 26 to 30, B. W. G.), and as this cannot be soldered, the ends must be twisted.
+  c06.0028.08 If this is not to be had, very fine wire, nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal, will answer.
+  c06.0028.09 The rings should be wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried when done with.
+
+# *Threads in Ring.*
+
+[c06.0030] The ring with the thread may be dipped in the soap solution, or stroked across with the edge of a piece of paper or india-rubber sheet that has been dipped in the liquid, so as to form a film on both sides of the thread. A needle wetted with the soap may be used to show that the threads are loose. The same needle held for a moment in a candle-flame supplies a convenient means of breaking the film.
+  c06.0030.01 There is no difficulty in showing these experiments.
+  c06.0030.02 The ring with the thread may be dipped in the soap solution, or stroked across with the edge of a piece of paper or india-rubber sheet that has been dipped in the liquid, so as to form a film on both sides of the thread.
+  c06.0030.03 A needle that has also been wetted with the soap may be used to show that the threads are loose.
+  c06.0030.04 The same needle held for a moment in a candle-flame supplies a convenient means of breaking the film.
+  RAISED: There is no difficulty in showing these experiments | - | the author's statement that these experiments are easy to show is gone, and nothing else in the section says it
+  WRITER DISAGREES: the sentence only reassures: it gives no step, condition or reason, and it is the same as "There is no difficulty in filling it" (c06.0010), marked as filler. Everything needed to do the experiment is there: "dipped in the soap solution, or stroked across", "used to show that the threads are loose", "a convenient means of breaking the film"

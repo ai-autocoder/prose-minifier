@@ -1,0 +1,54 @@
+c05.0027.01 OK which is very heavy, and which also burns very easily | which is very heavy, which burns very easily
+c05.0027.02 OK can get to the other side of a bubble almost at once | can get to the other side of a bubble almost at once
+c05.0027.03 OK pour a little ether upon blotting-paper in this bell jar, and fill the jar with its heavy vapour | pour a little ether upon blotting-paper in this bell jar, and fill the jar with its vapour
+c05.0027.04 OK not by looking at it, for it appears empty, but by looking at its shadow on the screen | The jar appears empty, but by its shadow on the screen you can see that it is filled with something
+c05.0027.05 OK you see something pouring out of it, which is the vapour of ether | when I tilt it, you see the vapour pouring out
+c05.0027.06 OK so soon as the bubble meets the heavy vapour it stops falling and remains floating upon the surface as a cork does upon water | so soon as it meets the vapour it stops falling and remains floating upon the surface as a cork does upon water
+c05.0027.07 OK see whether any of the vapour has passed to the inside | see whether any of the vapour has passed to the inside
+c05.0027.08 OK with a wire ring and carry it to a light, and at once there is a burst of flame | with a wire ring and carry it to a light, and at once there is a burst of flame
+c05.0027.09 OK it might have condensed in sufficient quantity upon the bubble to make it inflammable | the vapour might have condensed upon the bubble in sufficient quantity to make it inflammable
+c05.0027.10 OK sufficient condensed to so weaken the water-skin that the frame of wire could get through to the other side | in the first lecture enough condensed upon water to weaken the water-skin and let the frame of wire through
+c05.0027.11 OK blowing a bubble on a wide pipe, and holding it in the vapour for a moment | So I blow a bubble on a wide pipe, and hold it in the vapour for a moment
+c05.0027.11 CUT I can see whether this is the true explanation or not | the purpose is clear from "But this is not sufficient, because" followed by "So I blow a bubble"
+c05.0027.12 OK this looks as if the vapour had found its way in, but this is made certain by bringing a light to the mouth of the tube | this looks as if the vapour had found its way in, but this is made certain by bringing a light to the mouth of the tube
+c05.0027.13 OK this you could only see by looking at the shadow upon the screen | this you could only see by looking at the shadow upon the screen
+c05.0028.01 OK {img:54} Fig. 53 | {img:54} Fig. 53
+c05.0029.01 OK they did not at once unite; they pressed against one another and pushed each other away if allowed | did not at once unite; they pressed against one another and pushed each other away if allowed
+c05.0029.01 CUT of which I showed you a photograph | pointer back to an earlier picture; "just as the water-drops did in the fountain" keeps the comparison
+c05.0029.02 OK bounced against one another, or if filled with the paraffin, formed bubbles in which often other small drops | also bounced against one another, or if filled with the paraffin, formed bubbles in which often other small drops
+c05.0030.01 OK a thin film of something between the drops which they were unable to squeeze out, namely, water, paraffin, or air | a thin film of something between the drops which they were unable to squeeze out, namely, water, paraffin, or air
+c05.0030.02 OK be unable to squeeze out the air between them | be unable to squeeze out the air between them
+c05.0030.03 OK you can try at home just as well as I can here | as you can at home
+c05.0030.03 CUT I will perform the experiment at once | announcement; "I have blown a pair, and when I hit them together" is the experiment
+c05.0030.04 OK when I hit them together they remain distinct and separate (Fig. 54) | they remain distinct and separate (Fig. 54)
+c05.0031.01 OK {img:55} Fig. 54. | {img:55} Fig. 54.
+c05.0032.01 OK which it is just too large to get through | which it is just too large to get through
+c05.0032.02 OK a flat film, made by placing a bubble upon it and breaking it on one side | a flat film, made by placing a bubble upon it and breaking it on one side
+c05.0032.03 OK yet the two have not really touched one another at all | yet the two have not really touched one another at all
+c05.0032.04 OK pushed backwards and forwards in this way many times | backwards and forwards many times
+c05.0033.01 OK {img:56} Fig. 55. | {img:56} Fig. 55.
+c05.0034.01 OK blown a bubble and hung it below a ring | blown a bubble and hung it below a ring
+c05.0034.02 OK another ring of thin wire, which pulls it a little out of shape | another ring of thin wire, which pulls it a little out of shape
+c05.0034.03 OK less than that corresponding to a complete sphere, and since it is greater than that outside | less than that corresponding to a complete sphere, and greater than that outside
+c05.0034.04 OK push the end of the pipe inside, and blow another bubble there, and let it go | push the end of the pipe inside, blow another bubble there, and let it go
+c05.0034.04 CUT without considering the curve any more | a turn of the talk from one subject to the next
+c05.0034.05 OK not at the bottom, because the heavy ring keeps that part out of reach, but along a circular line higher up | not at the bottom, because the heavy ring keeps that part out of reach, but along a circular line higher up
+c05.0034.06 OK drain away the heavy drops of liquid from below the bubbles with a pipe | drain away the heavy drops of liquid from below the bubbles with a pipe
+c05.0034.06 CUT leave them clean and smooth all over | the evident result of "drain away the heavy drops of liquid"
+c05.0034.07 OK then with a little care peel away the ring from off the bubble, and leave them both perfectly round every way | then with a little care peel away the ring, and leave both bubbles perfectly round every way
+c05.0034.08 OK the harder I blow, the more is it evident that the two bubbles are not touching at all | the harder I blow, the more is it evident that the two are not touching at all
+c05.0034.08 CUT for its very unusual treatment | a playful ending; "the inner floats away, none the worse" keeps the outcome
+c05.0035.01 OK {img:57} Fig. 56. | {img:57} Fig. 56.
+c05.0036.01 OK {img:58} Fig. 57. | {img:58} Fig. 57.
+c05.0037.01 OK {img:59} Fig. 58. | {img:59} Fig. 58.
+c05.0038.01 OK a little green dye called fluorescine, or better, uranine, should be dissolved in a separate dish | dissolve a little green dye called fluorescine, or better, uranine, in a separate dish
+c05.0038.02 OK the outer bubble with clean soap-water, and the inner one with the coloured water | the outer bubble with clean soap-water, and the inner one with the coloured water
+c05.0038.03 OK by ordinary light, you will hardly notice any difference; but if you allow sunlight, or electric light from an arc lamp | By ordinary light, you will hardly notice any difference; but if you allow sunlight, or electric light from an arc lamp
+c05.0038.04 OK though the inner one is apparently resting against the outer one, there is in reality a thin cushion of air between | though the inner one is apparently resting against the outer one, there is in reality a thin cushion of air between
+c05.0039.01 OK coal-gas is lighter than air, and so a soap-bubble blown with gas, when let go, floats up | coal-gas is lighter than air, and so a soap-bubble blown with gas, when let go, floats up
+c05.0039.02 OK blow a bubble on a ring with coal-gas | I shall blow one on a ring
+c05.0039.03 OK It is soon evident that it is pulling upwards | it is soon evident that it is pulling upwards
+c05.0039.04 OK the very beautiful shapes that it takes (Fig. 59, but imagine the globe inside removed) | the very beautiful shapes that it takes (Fig. 59, but imagine the globe inside removed)
+c05.0039.05 OK exactly the curves that a water-drop assumes when hanging from a pipe, except that they are the other way up | exactly the curves that a water-drop assumes when hanging from a pipe, except that they are the other way up
+c05.0039.06 OK barely able to withstand the pull, and now the bubble breaks away just as the drop of water did | barely able to withstand the pull, and the bubble breaks away just as the drop of water did
+c05.0040.01 OK {img:60} Fig. 59. | {img:60} Fig. 59.

@@ -1,0 +1,77 @@
+c04.0013.01 CUT I must now make one more step in explaining this question of curvature. | announcement only
+c04.0013.02 OK Now that the cylinder and sphere are balanced I shall blow in more air | Now that the cylinder and sphere are balanced I shall blow in more air
+c04.0013.02 CUT making the sphere larger; what will happen to the cylinder? | the result follows: "You see the sphere enlarging" and the cylinder "develops a waist"
+c04.0013.03 OK The cylinder is, as you see, very short | the cylinder, which is very short
+c04.0013.03 CUT will it become blown out too, or what will happen? | rhetorical question, answered by "develops a waist, the sides are curved inwards"
+c04.0013.04 OK the sphere enlarging, thus relieving the pressure; the cylinder develops a waist | the sphere enlarging, thus relieving the pressure; the cylinder, which is very short, develops a waist, the sides are curved inwards
+c04.0013.04 CUT it is no longer a cylinder | follows from "develops a waist, the sides are curved inwards"
+c04.0013.05 OK they go on falling inwards, but not indefinitely | they go on falling inwards, but not indefinitely
+c04.0013.05 CUT and enlarging the sphere | "You see the sphere enlarging" stands two sentences before
+c04.0013.06 OK till it was of an enormous size the pressure would become extremely small | till it was of an enormous size the pressure would become extremely small
+c04.0013.07 OK make the pressure nothing at all at once by simply breaking the upper bubble, thus allowing the air a free passage | make the pressure nothing at all at once by simply breaking the upper bubble, thus allowing the air a free passage to the outside
+c04.0013.08 OK on a larger scale | On a larger scale
+c04.0013.09 OK two large glass rings, between which I can draw out a film of the same kind | between two large glass rings, I can draw out a film of the same kind
+c04.0013.10 OK it is exactly the same as the smaller one in shape | it is exactly the same as the smaller one in shape
+c04.0013.10 CUT Not only is the outline of the soap-film curved inwards | the smaller one has sides "curved inwards", this one is "exactly the same", and its "most elegant waist" is named below
+c04.0013.11 OK As there is now no pressure there ought to be no curvature, if what I have said is correct. | As there is now no pressure there ought to be no curvature, if what I have said is correct.
+c04.0013.12 OK But look at the soap-film. | But look at the soap-film
+c04.0013.13 CUT Who would venture to say that that was not curved? | rhetorical question; "a glance is sufficient to show that it is so far curved" says it
+c04.0013.13 CUT we had satisfied ourselves that the pressure and the curvature rose and fell together | the rule is in c04.0008, "the pressure and the curvature rise and fall together", and is recalled by "no curvature, if what I have said is correct"
+c04.0013.14 OK seem to have come to an absurd conclusion | We seem to have come to an absurd conclusion
+c04.0013.15 OK a glance is sufficient to show that the film is so far curved as to have a most elegant waist | a glance is sufficient to show that it is so far curved as to have a most elegant waist
+c04.0013.15 CUT Because the pressure is reduced to nothing we say the surface must have no curvature | repeats "As there is now no pressure there ought to be no curvature"
+c04.0013.16 OK a model of a mathematical figure which also has a waist | a model of a mathematical figure which also has a waist
+c04.0014.01 OK Fig. 26. | Fig. 26.
+c04.0015.01 CUT Let us therefore examine this cast more in detail. | announcement only
+c04.0015.02 OK exactly the same diameter as the waist of the cast | exactly the same diameter as the waist of the cast
+c04.0015.03 OK it does not fit the whole curve, it fits the part close to the waist perfectly | though it does not fit the whole curve, it fits the part close to the waist perfectly
+c04.0015.04 OK would appear curved inwards if you looked at it sideways, to the same extent that it would appear curved outwards if you could see it from above | would appear curved inwards if you looked at it sideways, to the same extent that it would appear curved outwards if you could see it from above
+c04.0015.05 CUT it is curved both towards the inside and also away from the inside according to the way you look at it, and to the same extent | repeats the sentence before: curved inwards sideways "to the same extent that it would appear curved outwards" from above
+c04.0015.06 OK The curvature inwards would make the pressure inside less, and the curvature outwards would make it more, and as they are equal they just balance | The curvature inwards would make the pressure inside less, and the curvature outwards would make it more, and as they are equal they just balance, and there is no pressure at all
+c04.0015.07 OK we should find that this was true not only at the waist but at every part of it | we should find that this was true at every part of it
+c04.0015.08 OK which at every point is equally curved opposite ways, is called a surface of no curvature, and so what seemed an absurdity is now explained | which at every point is equally curved opposite ways, is called a surface of no curvature, and so what seemed an absurdity is now explained
+c04.0015.09 OK which is the only one of the kind symmetrical about an axis, except a flat surface, is called a catenoid | which is the only one of the kind symmetrical about an axis, except a flat surface, is called a catenoid, because it is like a chain
+c04.0015.09 CUT as you will see directly | pointer to the chain two lines further on
+c04.0015.10 OK hang a chain in a loop from a level stick | A chain hung in a loop from a level stick (Fig. 28)
+c04.0015.10 CUT throw a strong light upon it, so that you can see it well | lighting of the lecture-room demonstration
+c04.0015.11 OK exactly the same shape as the side of a bubble drawn out between two rings, and open at the end to the air | exactly the same shape as the side of a bubble drawn out between two rings, and open at the end to the air
+c04.0016.01 OK Fig. 27. | Fig. 27.
+c04.0017.01 OK Fig. 28. | Fig. 28.
+c04.0019.01 OK having placed a bubble between them, gradually alter the pressure | place a bubble between two rings, and gradually alter the pressure
+c04.0019.02 OK looking at the part of the film which covers either ring, which I shall call the cap | looking at the part of the film which covers either ring, which I shall call the cap
+c04.0019.03 OK must be part of a sphere, and we know that the curvature of this and the pressure inside rise and fall together | This must be part of a sphere, and we know that its curvature and the pressure inside rise and fall together
+c04.0019.04 OK it is a nearly perfect sphere | it is a nearly perfect sphere
+c04.0019.05 OK the caps become more curved, showing an increased pressure, and the sides bulge out even more than those of a sphere | the caps become more curved, showing an increased pressure, and the sides bulge out even more than those of a sphere
+c04.0019.06 CUT I have now brought the whole bubble back to the spherical form. | the sphere is already the starting point ("adjusted the bubble so that it is a nearly perfect sphere"), blowing in more is only an "If", and the list keeps the order: outside the sphere, the sphere, between the sphere and the cylinder
+c04.0019.07 OK a little less pressure, as shown by the flattening of the caps, makes the sides bulge less | A little less pressure, as shown by the flattening of the caps, makes the sides bulge less
+c04.0019.07 CUT A little increased pressure, as shown by the increased curvature of the cap, makes the sides bulge more | repeats "the caps become more curved, showing an increased pressure, and the sides bulge out even more"
+c04.0019.08 OK forms part of a sphere of twice the diameter of the cylinder | the cap forms part of a sphere of twice the diameter of the cylinder
+c04.0019.08 CUT as we have already seen | reference back to the measurement in c04.0011
+c04.0019.09 OK reducing the pressure until the caps are plane, that is, not curved at all | reducing the pressure until the caps are plane, that is, not curved at all
+c04.0019.10 OK the pressure inside is less than that outside, as you can see by the caps being drawn inwards, and the sides have even a smaller waist than the catenoid | the pressure inside is less than that outside, as you can see by the caps being drawn inwards, and the sides have even a smaller waist than the catenoid
+c04.0019.10 OK taken the form of a hanging chain | There is now no pressure inside, and therefore the sides have taken the form of a hanging chain
+c04.0019.11 OK seven curves as we gradually reduced the pressure | seven curves as we gradually reduced the pressure
+c04.0020.01 OK 1. | 1. Outside the sphere.
+c04.0020.02 OK Outside the sphere. | Outside the sphere.
+c04.0021.01 OK 2. | 2. The sphere.
+c04.0021.02 OK The sphere. | 2. The sphere.
+c04.0022.01 OK 3. | 3. Between the sphere and the cylinder.
+c04.0022.02 OK Between the sphere and the cylinder. | Between the sphere and the cylinder.
+c04.0023.01 OK 4. | 4. The cylinder.
+c04.0023.02 OK The cylinder. | The cylinder.
+c04.0024.01 OK 5. | 5. Between the cylinder and the catenoid.
+c04.0024.02 OK Between the cylinder and the catenoid. | Between the cylinder and the catenoid.
+c04.0025.01 OK 6. | 6. The catenoid.
+c04.0025.02 OK The catenoid. | The catenoid.
+c04.0026.01 OK 7. | 7. Inside the catenoid.
+c04.0026.02 OK Inside the catenoid. | Inside the catenoid.
+c04.0027.01 OK Fig. 29. | Fig. 29.
+c04.0028.01 OK very curious properties that they possess | These curves possess very curious properties
+c04.0028.01 CUT Now I am not going to say much more about all these curves | remark about the course of the lecture
+c04.0028.02 OK the same curvature in every part as the portion of the sphere which forms the cap; in the second place, they must all be the curves of the least possible surface which can enclose the air and join the rings as well | the same curvature in every part as the portion of the sphere which forms the cap; in the second place, they must all be the curves of the least possible surface which can enclose the air and join the rings as well
+c04.0028.03 OK though they are distinct curves there must be some curious and intimate relation between them | though they are distinct curves there must be some curious and intimate relation between them
+c04.0028.04 CUT This though it is a little difficult, I shall explain. | announcement; "I shall show you a simple experiment which will throw some light upon the subject" does the same
+c04.0028.05 OK the roulettes of the conic sections I suppose I should alarm you, and at the same time explain nothing | the roulettes of the conic sections I suppose I should alarm you, and at the same time explain nothing
+c04.0028.05 OK a simple experiment which will throw some light upon the subject, which you can try for yourselves at home | a simple experiment which will throw some light upon the subject, and which you can try for yourselves at home
+c04.0028.05 CUT so I shall not put it in that way | contained in "so instead I shall show you a simple experiment"
+c04.0029.01 OK Fig. 30. | Fig. 30.

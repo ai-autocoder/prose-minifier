@@ -1,0 +1,73 @@
+c04.0002.01 CUT I did not in the last lecture by any direct experiment show | link back to the previous lecture; that the film is elastic is claimed and shown in c04.0003 ("must be elastic, and this is easily shown")
+c04.0003.01 OK which must have of course both an inside and an outside surface or skin, must be elastic, and this is easily shown | which must have both an inside and an outside surface or skin, must be elastic, and this is easily shown
+c04.0003.01 CUT in many ways | the passage goes on to show several ways: thread, double thread, smoke, candle
+c04.0003.02 OK tie a thread across a ring rather loosely, and then to dip the ring into soap water | Tie a thread across a ring rather loosely, and dip the ring into soap water
+c04.0003.02 CUT Perhaps the easiest way is | lead-in to the instruction; "easily shown" stands in the sentence before
+c04.0003.03 OK a film stretched over the ring, in which the thread moves about quite freely | a film stretched over the ring, in which the thread moves about quite freely
+c04.0003.03 CUT as you can see upon the screen | pointer to the lecture-room screen
+c04.0003.04 OK if I break the film on one side, then immediately the thread is pulled by the film on the other side | if I break the film on one side, immediately the thread is pulled tight by the film on the other side
+c04.0003.04 CUT as far as it can go | same as "pulled tight"
+c04.0003.05 OK that form makes the space on one side as great, and therefore on the other side, where the film is, as small, as possible | that form makes the space on one side as great, and therefore on the other side, where the film is, as small, as possible
+c04.0003.06 OK the thread is double for a short distance in the middle | the thread is double for a short distance in the middle
+c04.0003.07 OK If I break the film between the threads they are at once pulled apart, and are pulled into a perfect circle | If I break the film between the threads they are at once pulled, for the same reason, into a perfect circle
+c04.0003.07 CUT because that is the form which makes the space within it as great as possible | "for the same reason" points to the reason given two sentences earlier: one side as great, the film side as small, as possible
+c04.0003.08 OK because such a movement does not make any difference to the space outside it | because such a movement does not make any difference to the space outside it
+c04.0004.01 OK Fig. 19. | Fig. 19.
+c04.0005.01 OK Fig. 20. | Fig. 20.
+c04.0006.01 OK Fig. 21. | Fig. 21.
+c04.0007.01 OK Fig. 22. | Fig. 22.
+c04.0008.01 OK blown a bubble upon a ring of wire | blown a bubble upon a ring of wire
+c04.0008.02 OK hang a small ring upon it | hung a small ring upon it, and blown a little smoke into it
+c04.0008.02 CUT to show more clearly what is happening | purpose is plain from the next sentence, "you see the smoke being driven out"
+c04.0008.03 OK the smoke being driven out and the ring lifted up, both of which show the elastic nature of the film | the smoke being driven out and the ring lifted up, both of which show the elastic nature of the film
+c04.0008.04 OK the outrushing air blows out the flame at once | the outrushing air blows out the flame at once
+c04.0008.04 CUT which shows that the soap-bubble is acting like an elastic bag | "Or again" ties it to "show the elastic nature of the film", and the next sentence says "Owing to the elastic skin of a soap-bubble, the air inside is under pressure"
+c04.0008.05 OK the air inside is under pressure and will get out if it can | the air inside is under pressure and will get out if it can
+c04.0008.06 OK squeeze the air inside it most, a large or a small bubble? | squeeze the air inside it most, a large or a small bubble?
+c04.0008.07 CUT We will find out by trying, and then see if we can tell why. | announcement of the experiment and explanation that follow
+c04.0008.08 OK two pipes each with a tap | two pipes each with a tap
+c04.0008.09 OK joined together by a third pipe in which there is a third tap | joined together by a third pipe in which there is a third tap
+c04.0008.10 OK shut it off with the tap 1 (Fig. 22), and then the other, and shut it off with the tap 2 | shut it off with the tap 1 (Fig. 22), and then the other, and shut it off with the tap 2
+c04.0008.11 OK nearly equal in size | They are nearly equal in size
+c04.0008.11 CUT the air cannot yet pass from one to the other because the tap 3 is turned off | follows from "it will blow air into the other when I open the tap 3"
+c04.0008.12 OK if the pressure in the largest one is greatest it will blow air into the other when I open this tap, until they are equal in size | If the pressure in the largest one is greatest it will blow air into the other when I open the tap 3, until they are equal in size
+c04.0008.12 OK the pressure in the small one is greatest, it will blow air into the large one, and will itself get smaller until it has quite disappeared | the pressure in the small one is greatest, it will blow air into the large one, and will itself get smaller until it has quite disappeared
+c04.0008.13 CUT We will now try the experiment. | announcement only
+c04.0008.14 OK there is a greater pressure in a small than in a large bubble | there is a greater pressure in a small than in a large bubble
+c04.0008.15 CUT The directions in which the air and the bubble move is indicated in the figure by arrows. | legend of the figure; the direction itself is in the text: "the small bubble shuts up and blows out the large one"
+c04.0008.16 CUT I want you particularly to notice and remember this | appeal for attention, no fact about bubbles
+c04.0008.17 OK show the same thing in another way | To show the same thing in another way
+c04.0008.17 CUT To impress this upon your memory | lecturer's appeal to the audience
+c04.0008.18 OK a little tube shaped like a U half filled with water | a little tube shaped like a U half filled with water
+c04.0008.19 OK joined to a pipe on which a bubble can be blown (Fig. 23) | with one end joined to a pipe on which a bubble can be blown (Fig. 23)
+c04.0008.20 OK the water will be displaced more when the pressure is more | The water will be displaced more when the pressure is more
+c04.0008.20 CUT You will now be able to see how the pressure changes as the bubble increases in size | announcement; the change itself is told in "As the bubble grows the pressure falls"
+c04.0008.21 OK a very small bubble, the pressure as measured by the water is about one quarter of an inch on the scale | With a very small bubble, the pressure is about one quarter of an inch on the scale
+c04.0008.22 OK when the bubble is double its former size, the pressure is only half what it was; and this is always true, the smaller the bubble the greater the pressure | when the bubble is double its former size, the pressure is only half what it was; and this is always true, the smaller the bubble the greater the pressure
+c04.0008.23 OK the film is always stretched with the same force, whatever size the bubble is, it is clear that the pressure inside can only depend upon the curvature | the film is always stretched with the same force, whatever size the bubble is, the pressure inside can only depend upon the curvature
+c04.0008.24 OK a piece of a great circle is only slightly curved; and if you take a piece of a very large circle indeed, then you cannot tell it from a straight line | a piece of a great circle is only slightly curved; and a piece of a very large circle indeed you cannot tell from a straight line
+c04.0008.24 CUT the larger a circle is the less is its curvature | said by the small and great circle that follow, and by "it is just the same: the larger the ball the less it is curved"
+c04.0008.24 CUT and you say it is not curved at all | repeats "you cannot tell it from a straight line"
+c04.0008.25 OK if the ball is very large indeed, say 8000 miles across, you cannot tell a small piece of it from a true plane | if the ball is very large indeed, say 8000 miles across, you cannot tell a small piece of it from a true plane
+c04.0008.26 OK still water in a basin appears perfectly flat, though in a very large lake or the sea you can see that it is curved | still water in a basin appears perfectly flat, though in a very large lake or the sea you can see that it is curved
+c04.0008.27 CUT in large bubbles the pressure is little and the curvature is little, while in small bubbles the pressure is great and the curvature is great | recap of "the smaller the bubble the greater the pressure" and "the larger the ball the less it is curved"
+c04.0008.28 OK The pressure and the curvature rise and fall together. | So the pressure and the curvature rise and fall together.
+c04.0008.29 CUT We have now learnt the lesson which the experiment of the two bubbles, one blown out by the other, teaches us. | closing remark, the lesson is the sentence before it
+c04.0009.01 OK Fig. 23. | Fig. 23.
+c04.0010.01 OK Fig. 24. | Fig. 24.
+c04.0011.01 OK sphere is not the only form which you can give to a soap-bubble | A sphere is not the only form which you can give to a soap-bubble
+c04.0011.02 OK If you take a bubble between two rings, you can pull it out until at last it has the shape of a round straight tube or cylinder | If you take a bubble between two rings, you can pull it out until at last it has the shape of a round straight tube or cylinder
+c04.0011.03 OK what is the curvature of a cylinder? | What is the curvature of a cylinder?
+c04.0011.03 CUT We have spoken of the curvature of a ball or sphere | link back to the paragraph before
+c04.0011.04 OK looked at from above it appears round, and is seen to have a definite curvature | looked at from above it appears round, and is seen to have a definite curvature
+c04.0011.04 CUT not curved at all | explains "straight", which is kept: "the edge of the wooden cylinder upon the table appears straight"
+c04.0011.05 CUT What then is the curvature of the surface of a cylinder? | the same question is already asked in "What is the curvature of a cylinder?"
+c04.0011.06 OK the pressure in a bubble depends upon the curvature when they are spheres, and this is true whatever shape they have | The pressure in a bubble depends upon the curvature whatever shape it has
+c04.0011.07 OK what sized sphere will produce the same pressure upon the air inside that a cylinder does, then we shall know that the curvature of the cylinder is the same | what sized sphere will produce the same pressure that a cylinder does, we shall know that their curvature is the same
+c04.0011.08 OK blow in more or less air until the sides of the cylinder are perfectly straight | blow in more or less air until its sides are perfectly straight
+c04.0011.09 OK must be exactly the same, as there is a free passage of air between the two | must be exactly the same, as there is a free passage of air between them
+c04.0011.10 OK the sphere is exactly double the cylinder in diameter | the sphere is exactly double the cylinder in diameter
+c04.0011.11 OK only half the curvature that a sphere half its diameter would have | only half the curvature that a sphere half its diameter would have
+c04.0011.12 OK has only half the curvature of a sphere of its own diameter, and the pressure in it is only half that in a sphere of its own diameter | has only half the curvature of a sphere of its own diameter, and the pressure in it is only half that in such a sphere
+c04.0011.12 CUT which we know has the same curvature that the large sphere has, because the two balance | said before: "we shall know that their curvature is the same" and "The pressure in the two bubbles must be exactly the same"
+c04.0012.01 OK Fig. 25. | Fig. 25.

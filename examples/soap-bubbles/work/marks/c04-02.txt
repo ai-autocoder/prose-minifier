@@ -1,0 +1,27 @@
+c04.0033 P Conic sections rolled on a line draw the bubble forms; the parabola draws the catenary
+c04.0034 P Pressure changes continuously, so bubble curves and conic sections pass continuously into one another
+c04.0035 P A tilted wet glass plate over a match makes a bubble loop of the nodoid
+c04.0036 E Figure 32: air movement between short cylinders
+c04.0037 E Figure 33: air movement between longer cylinders
+c04.0038 P Cylinders become unstable when length equals circumference, 3-1/7 diameters; paired tubes reverse at half that
+c04.0039 E Figure 34: narrow end blows air into the wider end
+c04.0040 E Tube stretched to nearly three widths suddenly waists and breaks into two unequal bubbles
+c04.0041 P A long liquid cylinder must break into drops; large drops in liquid show it slowly
+c04.0042 E Caption of Figure 35: see the diagram at the end of the book
+c04.0043 E Slow drops form a neck that becomes a little drop; cylinders break into balls
+c04.0044 E Figure 36: water cylinder breaking into balls
+c04.0045 E Figure 37: compound bubble drop
+c04.0046 E Figure 38: spider on her geometrical web
+c04.0047 P Spider's wet thread and a water jet both break from cylinders into beads
+c04.0048 E Figure 39: beads on a real web, with scale
+c04.0049 E Picture placed between Figures 39 and 40
+c04.0050 E Figure 40: water jet photographed by electric spark
+c04.0051 P Necks deepen a thousandfold every fortieth second; small drops vibrate enormously faster than large ones
+c04.0052 P A jet leaves as a smooth cylinder, yet its separate drops scatter: why?
+c04.0053 E Figure 41: the fountain scattering
+c04.0054 E Figure 42: the fountain in one continuous line
+c04.0055 P Sealing-wax at a distance stops the scattering; nearer, the water scatters in larger drops
+c04.0056 P A smoky flame touching the water, or a trace of oil, also stops scattering
+c04.0057 E Figure 43: the fountain split into several distinct lines
+c04.0058 P A tuning-fork's note gathers the jet; flow rate and different notes change its form
+c04.0059 F announces what follows

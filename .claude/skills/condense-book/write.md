@@ -35,7 +35,7 @@ One line per paragraph: the numbers it covers in brackets, then the text.
 - **F is left out** completely, and its number appears nowhere.
 - **Merge** neighbours that belong together. The text lands where the first number was, so put the paragraph that leads in first. Never merge across a heading.
 - Keep the order of the book.
-- **Headings, images and tables are not yours.** The script copies them. Do not write them, and do not put their numbers in a bracket.
+- **Headings, images and tables are not yours.** The script copies them. Do not write them, and do not put their numbers in a bracket. The exception is an image that shares its paragraph with a caption, such as `{img:20} Fig. 19.`: that counts as text, so give it a line of its own and copy it exactly.
 
 Inside the text:
 

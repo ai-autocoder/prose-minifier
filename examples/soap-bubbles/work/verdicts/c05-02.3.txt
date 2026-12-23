@@ -1,0 +1,43 @@
+c05.0041.01 OK blow inside it a bubble blown with a mixture of air and gas | blow inside it a bubble blown with a mixture of air and gas
+c05.0041.02 OK rests against the top of the outer bubble (Fig. 60) | rests against the top of the outer bubble (Fig. 60)
+c05.0041.03 OK until the surrounding gas is about as heavy as the inner bubble | until the surrounding gas is about as heavy as the inner bubble
+c05.0041.04 OK no longer rests against the top, but floats about in the centre of the large bubble | no longer rests against the top, but floats about in the centre of the large bubble
+c05.0041.05 OK because if I break the outer one, the inner one rises rapidly to the ceiling | because if I break the outer one, it rises rapidly to the ceiling
+c05.0042.01 OK Fig. 60. | Fig. 60.
+c05.0043.01 OK on a heavy fixed ring, I shall now blow one on a light ring | Instead of a heavy fixed ring, I shall now blow the first bubble on a light ring
+c05.0043.02 OK This bubble contains only air. | This bubble contains only air.
+c05.0043.03 OK the two bubbles are not really touching one another at all | the two bubbles are not really touching one another at all
+c05.0043.03 OK with such force as to make it carry up the wire ring and a yard of cotton | with such force as to make it carry up the wire ring and a yard of cotton
+c05.0043.03 CUT though it is the inner one only which tends to rise | said by "This bubble contains only air" for the outer one, and by the gas-bubble that "will press against the top of the outer one" and make it carry up the ring
+c05.0044.01 OK Fig. 61. | Fig. 61.
+c05.0045.01 OK Fig. 62. | Fig. 62.
+c05.0046.01 OK pushed up inside it a wire with a ring on the end | pushed up inside it a wire with a ring on the end
+c05.0046.02 OK blow another air-bubble on this inner ring | blown another air-bubble on this inner ring
+c05.0046.03 OK is one containing gas, and this is inside the other two, and when let go it rests against the top of the second bubble | inside the other two, contains gas, and when let go it rests against the top of the second bubble
+c05.0046.04 OK make the second bubble a little lighter by blowing a little gas into it, and then make the outer one larger with air | make the second bubble a little lighter by blowing a little gas into it, and then make the outer one larger with air
+c05.0046.05 OK leaving the two inner bubbles free, inside the outer one | leaving the two inner bubbles free, inside the outer one
+c05.0046.06 OK multiple reflections of the brilliant colours of the different bubbles from one to the other | multiple reflections of the brilliant colours from one bubble to the other
+c05.0046.07 OK a fourth bubble in *real* contact with the outer bubble and the ring | a fourth bubble in *real* contact with the outer bubble and the ring
+c05.0047.01 OK Fig. 63. | Fig. 63.
+c05.0048.01 OK bubbles and drops behave in very much the same way | Bubbles and drops behave in very much the same way
+c05.0048.02 OK if electricity will produce the same effect that it did on drops | Let us see if this is so with electricity
+c05.0048.03 OK where two drops met, instead of bouncing, they joined together | where two drops met, instead of bouncing, they joined together
+c05.0048.04 OK just resting against one another, but not really touching | just resting against one another, but not really touching
+c05.0048.05 OK The instant that I take out the sealing-wax you see they join together | The instant that I take out the sealing-wax you see they join together
+c05.0048.06 OK even when present in minute quantity | even when present in minute quantity
+c05.0049.01 OK Fig. 64. | Fig. 64.
+c05.0050.01 OK Fig. 65. | Fig. 65.
+c05.0051.01 OK to prove the truth of one of the well-known actions of electricity | to prove one of the well-known actions of electricity
+c05.0051.02 OK impossible to feel any influence of electricity outside, however much there may be | impossible to feel any influence of electricity outside, however much there may be
+c05.0051.03 OK the two bubbles shown in Fig. 56, and bring an electrified stick of sealing-wax near | the two bubbles shown in Fig. 56, and bring an electrified stick of sealing-wax near
+c05.0051.04 OK so near the bubble that it pulls it all to one side | so near that it pulls the bubble all to one side
+c05.0051.04 OK yet the two bubbles remain separate | yet the two remain separate
+c05.0051.05 OK even to a depth of a hundred-thousandth of an inch, the two bubbles would have instantly come together | even to a depth of a hundred-thousandth of an inch, the two bubbles would have instantly come together
+c05.0052.01 OK Fig. 66. | Fig. 66.
+c05.0053.01 OK it is a combination of the last two, and it beautifully shows the difference between an inside and an outside bubble | One more experiment combines the last two, and beautifully shows the difference between an inside and an outside bubble
+c05.0053.01 CUT which I must show, and this will be the last | lecture announcement; no experiment follows, so the reader sees that it is the last
+c05.0053.02 OK a plain bubble resting against the side of the pair | A plain bubble rests against the side of the pair
+c05.0053.03 OK the two outer bubbles join, while the inner one unharmed and the heavy ring slide down | the two outer bubbles join, while the inner one unharmed and the heavy ring slide down
+c05.0054.01 OK whether now that you know more about them it is not increased | whether now that you know more about them it is not increased
+c05.0054.01 CUT now that our time has drawn to a close | closing phrase of the spoken lecture, no content
+c05.0054.02 OK are not so trivial as to be unworthy of the attention of ordinary people | are not so trivial as to be unworthy of the attention of ordinary people

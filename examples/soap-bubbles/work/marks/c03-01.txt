@@ -1,0 +1,36 @@
+c03.0001 H
+c03.0002 F build-up
+c03.0003 F pep talk
+c03.0004 E An Etruscan vase in the Louvre shows children blowing bubbles in antiquity
+c03.0005 P These forces act whenever you handle a liquid, and you can repeat the experiments yourself
+c03.0006 P An experiment is a question to Nature, answered correctly if properly asked, not a trick
+c03.0007 E Fig. 1: the brush dry, under water, and wet
+c03.0008 P Brush hairs cling only out of the water, so wetness alone is not the reason
+c03.0009 P Drops always fall at one size and shape, as if held in an elastic bag
+c03.0010 E Fig. 2: water-drops of different sizes
+c03.0011 E Fig. 3: the great drop in the rubber sheet
+c03.0012 P An elastic skin on the water's surface would explain both the brush and the drop
+c03.0013 F announces what follows
+c03.0014 E A glass globe floats a wire frame, which can be pressed under the surface
+c03.0015 P The water's skin holds the frame down; about a quarter ounce on top sinks it
+c03.0016 P Van der Mensbrugghe first described this apparatus, which will be used again
+c03.0017 E Fig. 4: the frame and the water's skin
+c03.0018 P A paraffined sieve holds water, unless jolted, because water does not wet the wire
+c03.0019 F aside, nursery rhyme
+c03.0020 F repeats 0018
+c03.0021 E Fig. 5: water poured on paper in the sieve
+c03.0022 P The sieve also floats: its weight cannot stretch the skin through eleven thousand holes
+c03.0023 E Lear's Nonsense Songs tell of going to sea in a sieve
+c03.0024 F first verse, 0026 has the details shown in Fig. 6
+c03.0025 F decoration
+c03.0026 E Lear's sailors use a pea-green veil for a sail and a tobacco-pipe mast
+c03.0027 P A sieve can go to sea if large enough and the water not too rough
+c03.0028 E Fig. 6: the sieve at sea
+c03.0029 P Water runs down a wet rod without spilling, because its skin forms a tube
+c03.0030 E Fig. 7: pouring down a rod
+c03.0031 P The skin is only water, acting like thin india-rubber but perfectly elastic
+c03.0032 P Water climbs narrow tubes until weight balances the skin's pull; double width, half height
+c03.0033 E Fig. 8: tubes in order of size
+c03.0034 P Between plates meeting at one edge, water rises in a hyperbola, highest where narrowest
+c03.0035 E Fig. 9: the curve between the plates
+c03.0036 P Liquid that does not wet the tube, like quicksilver, stands lower in narrow spaces

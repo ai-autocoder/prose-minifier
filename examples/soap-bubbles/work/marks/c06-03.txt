@@ -1,0 +1,24 @@
+c06.0060 H
+c06.0061 P Ether vapour floats bubbles but is dangerously inflammable, so keep it far from lights
+c06.0062 H
+c06.0063 P Use a 5/16 inch glass pipe with a trap, because condensed moisture destroys bubbles
+c06.0064 P Knocked bubbles must not meet a ring, a heavy drop or too much violence
+c06.0065 P Push a not-too-large bubble through a ring downwards; the heavy drop hinders pushing up
+c06.0066 E Fig. 67, the author's own glass pipe, full size
+c06.0067 E Fig. 68, a pipe with a trap made with cork
+c06.0068 P Blow the inner bubble through the top, withdraw briskly, drain drops, peel ring gently
+c06.0069 P Fluorescine needs concentrated light and very little dye; too much kills the fluorescence
+c06.0070 P A T-shaped tube lets you blow gas, air or both, pinching or treading the tube
+c06.0071 P Without a T-piece, swap mouth and gas tube; only the three-bubble experiment is impossible
+c06.0072 P Enter at the highest point, and suck back the pipe's film before blowing again
+c06.0073 P A two-inch light ring needs foot-controlled gas; pull, incline or third bubble frees both
+c06.0074 P Three nested bubbles: start No. 2 on a small inner ring, then gas-filled No. 3
+c06.0075 H
+c06.0076 P Rest two equal bubbles together on rings in ebonite, neither warm-dry nor wet
+c06.0077 P Feeble electrification joins bubbles; strong or close wax destroys them; inner one is screened
+c06.0078 P Project small bubbles with a lens, large ones as shadows from a bare arc
+c06.0079 F apologises for the amount of detail, adds no instruction
+c06.0080 P Full directions suit this book because many experiments need no elaborate apparatus
+c06.0081 H
+c06.0082 F printer's imprint
+c06.0083 E Fig. 35, thaumatrope showing the formation and oscillation of drops

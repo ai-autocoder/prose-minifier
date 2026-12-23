@@ -1,0 +1,8 @@
+c06.0059.01 OK The rest of the apparatus | For the rest of the apparatus
+c06.0059.01 CUT is very simple | encouraging comment; the short instruction that follows, one tube and one piece of rubber, shows it
+c06.0059.02 OK a piece of thin india-rubber sheet, cut from an air-ball that has not been blown out | a piece of thin india-rubber sheet, cut from an air-ball that has not been blown out
+c06.0059.02 CUT It is merely necessary to stretch and tie | "merely" repeats that this is simple; the short version gives the same step as a direct instruction, "stretch and tie over the end of a tube"
+c06.0059.03 OK in which case a side tube must be joined to it, as in Fig. 47, or it may be open at both ends and be held in a clamp | in which case a side tube must be joined to it, as in Fig. 47, or it may be open at both ends and be held in a clamp
+c06.0059.04 OK if the sound is to be heard by many at a time | if the sound is to be heard by many at a time
+c06.0059.05 OK If the experimenter alone wishes to hear as well as possible when faint sounds are produced | If the experimenter alone wishes to hear as well as possible when faint sounds are produced
+c06.0059.06 OK would nearly deafen him with such loud noises as the tick of a watch | would nearly deafen him with such loud noises as the tick of a watch

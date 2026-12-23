@@ -1,0 +1,29 @@
+c04.0030.01 OK a common bedroom candlestick with a flat round base | a common bedroom candlestick with a flat round base
+c04.0030.02 OK exactly upright near to a white wall, then you will see the shadow of the base on the wall below, and the outline of the shadow is a symmetrical curve, called a hyperbola | exactly upright near to a white wall, and the outline of the shadow of the base on the wall below is a symmetrical curve, called a hyperbola
+c04.0030.03 OK the sides of the shadow near the floor will be almost parallel (Fig. 30), and the shape of the shadow will have become a curve, known as a parabola | the sides of the shadow near the floor will be almost parallel (Fig. 30), and the shape will have become a curve, known as a parabola
+c04.0030.03 OK the flame is exactly above the edge of the base | When the flame is exactly above the edge of the base
+c04.0030.03 OK the grease misses the base altogether and falls in a gentle stream upon the carpet | the grease misses the base altogether and falls in a gentle stream upon the carpet
+c04.0030.03 CUT I have it so now | remark on the live demonstration, the position itself is described
+c04.0030.03 ISSUE a curve like an oval, except that the two ends are alike, and this is called an ellipse | a curve like an oval, and this is called an ellipse | the exception that defines an ellipse is gone: unlike an ordinary (egg-shaped) oval, its two ends are alike
+c04.0030.04 OK almost a circle; it would be an exact circle if the flame did not flare up | almost a circle; it would be an exact circle if the flame did not flare up
+c04.0030.05 OK reproduced in the reverse order, but above instead of below you | reproduced in the reverse order, but above instead of below you
+c04.0031.01 OK what all this has to do with a soap-bubble | what all this has to do with a soap-bubble
+c04.0031.02 CUT You will see in a moment. | announcement only, the lecture goes on to show it
+c04.0031.03 OK everywhere round like the base, and gets larger as you get further from the flame, is a cone | everywhere round like the base, and gets larger as you get further from the flame, is a cone
+c04.0031.03 CUT like the wooden model on the table | prop in the lecture room which the reader cannot see
+c04.0031.04 OK the part of the wall which is within this cone | the part of the wall which is within this cone
+c04.0031.05 OK if you were to cut a cone through with a saw, and so these curves which I have shown you are called conic sections | if you were to cut a cone through with a saw, and so these curves are called conic sections
+c04.0031.06 CUT some of them already made in the wooden model on the table | prop in the lecture room, the diagram of Fig. 31 shows the same sections
+c04.0031.07 OK a complete cone at first upright (A), then being gradually tilted over into the positions that I have specified | a complete cone at first upright (A), then being gradually tilted over into the positions that I have specified
+c04.0031.08 OK shows where the cone is cut through, and the shaded area below shows the true shape | shows where the cone is cut through, and the shaded area below shows the true shape
+c04.0031.08 CUT these shadows, or | second name for the pieces cut off; "It is the same shape that you would find if you were to cut a cone through" already says shadow and section are one shape
+c04.0031.09 OK either one or two points, each of which is called a focus | either one or two points, each of which is called a focus
+c04.0031.10 OK In the case of the circle (D Fig. 31), this point is also the centre | In the case of the circle (D Fig. 31), this point is also the centre
+c04.0031.11 OK a pencil at the focus would certainly not draw a straight line | a pencil at the focus would certainly not draw a straight line
+c04.0031.11 OK a pencil at the centre will rule the straight line which is dotted in the lower part of the figure | a pencil at the centre will rule the straight line which is dotted in the lower part of the figure
+c04.0031.12 CUT What shape it would draw is not at once evident. | transition, the next sentences tell what is drawn
+c04.0031.13 OK any of the elliptic sections (C, E, or F) | any of the elliptic sections (C, E, or F)
+c04.0031.13 CUT which you see on either side of the circle | place in the figure, the letters C, E, F identify them
+c04.0031.14 OK the pencil as it moved along would also move up and down | the pencil as it moved along would also move up and down
+c04.0031.15 OK if made to roll along a straight line, would cause pencils at their focal points to draw the other dotted lines | if made to roll along a straight line, would cause pencils at their focal points to draw the other dotted lines
+c04.0032.01 OK Fig. 31. | Fig. 31.

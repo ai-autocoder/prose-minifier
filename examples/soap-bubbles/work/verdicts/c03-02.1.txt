@@ -1,0 +1,61 @@
+c03.0037.01 OK Fig. 10. | Fig. 10.
+c03.0038.01 OK two flat plates partly immersed in water are held close together | two flat plates partly immersed in water are held close together
+c03.0038.02 CUT We have seen that the water rises between them | reminder; the same is said below: "The water that is raised between the plates above the general level"
+c03.0038.03 OK which have air between them and also air outside them | which have air between them and also air outside them (*a* in Fig. 11) are pressed equally in opposite directions by the pressure of the air
+c03.0038.03 OK so these parts do not tend to approach or to recede from one another | so these parts do not tend to approach or to recede from one another
+c03.0038.04 OK which have water on each side of each of them | which have water on each side (*c*) are equally pressed by the water
+c03.0038.05 OK which have water between them and air outside would, you might think, be pushed apart by the water | which have water between them and air outside would, you might think, be pushed apart by the water
+c03.0038.05 CUT you might be led to expect that on this account a pair of plates if free to move would separate at once | spells out the same wrong guess: "you might think, be pushed apart by the water"
+c03.0038.06 OK such an idea though very natural is wrong | Such an idea though very natural is wrong
+c03.0038.07 OK as you go down in water the pressure increases, and so as you go up the pressure must get less | As you go down in water the pressure increases, and so as you go up the pressure must get less
+c03.0038.07 OK being above the general level must be under a less pressure | above the general level is then under a less pressure
+c03.0038.08 OK under a less pressure than the air outside, and so on the whole the plates are pushed together | under a less pressure than the air outside, and so on the whole the plates are pushed together
+c03.0038.09 CUT You can easily see that this is the case | announces the bead experiment that follows
+c03.0038.10 OK two very light hollow glass beads such as are used to decorate a Christmas tree | two very light hollow glass beads such as are used to decorate a Christmas tree
+c03.0038.11 OK will float in water if one end is stopped with sealing-wax | will float in water if one end is stopped with sealing-wax
+c03.0038.12 OK they act in the same way as the two plates, but not so powerfully | they act in the same way as the two plates, but not so powerfully
+c03.0038.13 OK the moment I leave them alone they rush together with considerable force | the moment I leave them alone they rush together with considerable force
+c03.0038.13 CUT you will have no difficulty in seeing | address to the audience
+c03.0038.14 OK two plates which are neither of them wetted … they should be pressed together | two plates which are neither of them wetted, and these should be pressed together too
+c03.0038.14 CUT I think you will see, without any explanation from me | address to the audience; the author gives no explanation either
+c03.0038.14 CUT this is made evident by experiment | announces the next sentence, where the paraffined beads "float up to one another"
+c03.0038.15 OK neither of them wetted by water float up to one another again | not wetted by water, float up to one another just as the clean glass beads did
+c03.0038.15 CUT as though they attracted each other | image for the movement; "float up to one another" says it
+c03.0039.01 OK Fig. 11. | Fig. 11.
+c03.0040.01 OK one that is not wetted tends to move towards the lower level, that is if the level of the liquid on the two sides is made different by capillary action | one that is not wetted tends to move towards the lower level, that is if the level on the two sides is made different by capillary action
+c03.0040.02 OK the non-wetted plate is higher than that outside, while where it meets the wetted plate it is lower than that outside | the non-wetted plate is higher than that outside, while where it meets the wetted plate it is lower than that outside
+c03.0040.02 OK so each plate tends to go away from the other | so each plate tends to go away from the other
+c03.0040.03 CUT They appear to repel one another | repeat of "each plate tends to go away from the other, as you can see"
+c03.0041.01 OK near a wetted plate is curved, with the hollow of the curve upwards, while near a non-wetted plate the reverse is the case | near a wetted plate is curved, with the hollow of the curve upwards, while near a non-wetted plate the reverse is the case
+c03.0041.02 OK this curvature of the surface is of the first importance | this curvature is of the first importance
+c03.0041.02 CUT as easily as the last that I have shown | comparison with the last experiment; "very simple" and "which you can repeat at home" are kept
+c03.0041.03 OK a clean glass bead floating in water in a clean glass vessel, which is not quite full | a clean glass bead floating in water in a clean glass vessel, which is not quite full
+c03.0041.04 OK The bead always goes to the side of the vessel | The bead always goes to the side of the vessel
+c03.0041.05 CUT It is impossible to make it remain in the middle | the reverse of "always goes to the side of the vessel"
+c03.0041.06 OK until the level of the water is rather higher than that of the edge of the vessel | until its level is rather higher than the edge of the vessel
+c03.0041.07 OK rounded near the vessel, while it is hollow near the bead | rounded near the vessel, while it is hollow near the bead
+c03.0041.07 OK can by no possibility be made to stop near either side | can by no possibility be made to stop near either side
+c03.0041.08 OK With a paraffined bead the reverse is the case | With a paraffined bead the reverse is the case
+c03.0041.09 OK will float on water in a tumbler, if placed upon it very gently | will float on water in a tumbler, if placed upon it very gently
+c03.0041.10 OK If the tumbler is not quite full the needle will always go away from the edge, but if rather over-filled it will work up to one side, and then possibly roll over the edge | If the tumbler is not quite full the needle will always go away from the edge, but if rather over-filled it will work up to one side, and then possibly roll over the edge
+c03.0041.10 OK the instant that the water is above the edge of the glass, shoot away from the edge | the instant that the water is above the edge, shoot away from it
+c03.0041.11 OK gradually dipping in and taking out a cork, which will cause the level to slowly change | gradually dipping in and taking out a cork, which will cause the level to slowly change
+c03.0042.01 OK no idea what force is exerted by this elastic skin of water | no idea what force is exerted by this elastic skin of water
+c03.0042.02 ISSUE almost exactly equal to the weight of three and a quarter grains to the inch | exactly equal to the weight of three and a quarter grains to the inch | "almost" is gone: an approximate value became an exact one
+c03.0042.03 OK not yet seen whether other liquids act in the same way, and if so whether in other cases the strength of the elastic skin is the same | not yet seen whether other liquids act in the same way, and if so whether the strength of the elastic skin is the same
+c03.0043.01 OK identical with that from which drops of water were formed, but in this case the liquid is alcohol | identical with that from which drops of water were formed, but in this case the liquid is alcohol
+c03.0043.02 OK a definite size and shape when they fall away, the alcohol drops are not by any means so large as the drops of water | a definite size and shape when they fall away, but are not by any means so large as the drops of water
+c03.0043.03 CUT Two possible reasons might be given to explain this | announcement; the two reasons follow with "Either" and "or else"
+c03.0043.04 OK would account for the smaller drop if the skin in each liquid had the same strength | would account for the smaller drop if the skin in each liquid had the same strength
+c03.0043.04 CUT if alcohol is not heavier than water | implied by "Either … or else"
+c03.0043.05 OK alcohol is a lighter liquid than water, and so still more must the skin of alcohol be weaker | alcohol is a lighter liquid than water, and so still more must its skin be weaker
+c03.0044.01 OK Fig. 12. | Fig. 12.
+c03.0045.01 OK We can easily put this to the test of experiment | We can easily put this to the test of experiment
+c03.0045.02 OK it is the side which pulls the other over the line | the strongest side is the one which pulls the other over the line
+c03.0045.03 OK make alcohol and water play the same game | make alcohol and water play the same game
+c03.0045.04 OK In order that you may see the water, it is coloured blue | The water, coloured blue
+c03.0045.05 OK lying as a shallow layer on the bottom of this white dish | lying as a shallow layer on the bottom of this white dish
+c03.0045.06 OK we have alcohol on one side pulling in, while we have water on the other side pulling out | we have alcohol on one side pulling in, while we have water on the other side pulling out
+c03.0045.06 OK the skin of the water is pulling equally in all directions, and so nothing happens | its skin is pulling equally in all directions, and so nothing happens
+c03.0045.07 OK The water is victorious; it rushes away in all directions, carrying a quantity of the alcohol away with it | The water is victorious; it rushes away in all directions, carrying a quantity of the alcohol away with it
+c03.0046.01 OK Fig. 13. | Fig. 13.

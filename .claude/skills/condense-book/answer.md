@@ -4,7 +4,7 @@ You wrote this chunk, or you take the place of the one who did. A checker compar
 
 **Read:**
 
-- The issues: run `python condense.py check WORK accuracy CHUNK`. Each line gives the paragraph, the words of the original, the words of the short version, what is said to be wrong, and the file for your answer. A line about paragraphs that "need a check" is not for you.
+- The issues: run `python condense.py check WORK accuracy CHUNK`. Each line gives the paragraph, and for each issue the words of the original, the words of the short version, what is said to be wrong, and the file for your answer. A line about paragraphs that "need a check" is not for you.
 - `WORK/chunks/CHUNK.txt`: the original paragraph, and those around it.
 - `WORK/drafts/CHUNK.txt`: as it is **now**. Others may have edited it since you wrote it.
 - `.claude/skills/condense-book/write.md`, if you do not have it in mind: the voice and the format.
@@ -24,13 +24,15 @@ Do not agree to be polite, and do not defend a sentence because it is yours.
 
 ## The answers
 
-One line per issue, in the file the check named (`WORK/answers/CHUNK.1.txt`):
+One line per paragraph with an issue, in the file the check named (`WORK/answers/CHUNK.1.txt`):
 
 ```
 c04.0012 AGREE put "about half" back
 c04.0019 DISAGREE the condition is in the next sentence: "never while a job is running"
 ```
 
+**A paragraph can have several issues,** separated by ` / `. Decide each one. If you fix any of them, the answer is AGREE, and you say in the same line what you fixed and which issue you do not agree with. A new checker reads the whole paragraph again.
+
 ## Before you finish
 
-Run `python condense.py check WORK drafts CHUNK` and fix every FAIL about your changes. Then run `python condense.py check WORK accuracy CHUNK` again: only lines about paragraphs that "need a check" may be left. Reply with one line per issue: the number, AGREE or DISAGREE, and why.
+Run `python condense.py check WORK drafts CHUNK` and fix every FAIL about your changes. Then run `python condense.py check WORK accuracy CHUNK` again: only lines about paragraphs that "need a check" may be left. Reply with one line per paragraph: the number, AGREE or DISAGREE, and why.

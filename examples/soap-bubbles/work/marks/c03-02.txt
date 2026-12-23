@@ -1,0 +1,29 @@
+c03.0037 E Fig. 10
+c03.0038 P Raised water has less pressure, so two wetted or two unwetted plates get pushed together
+c03.0039 E Fig. 11
+c03.0040 P Wetted plates move to higher liquid, unwetted to lower, so unlike pair repels
+c03.0041 P Surface curvature decides whether floating beads, needles and bubbles seek the edge or centre
+c03.0042 P Water's skin pulls with three and a quarter grains to the inch
+c03.0043 P Alcohol, though lighter, makes smaller drops than water, so its skin is weaker
+c03.0044 E Fig. 12
+c03.0045 E Alcohol poured into blue water loses the tug-of-war; the dish runs dry
+c03.0046 E Fig. 13
+c03.0047 P Strong wine climbs the glass because evaporating alcohol leaves a stronger skin; Proverbs mentions it
+c03.0048 P Only strong wine moves so; other obscure passages may also refer to forgotten customs
+c03.0049 E Fig. 14
+c03.0050 P Ether's skin is weaker too; its vapour alone weakens water enough to free the frame
+c03.0051 P Ring a grease-spot with clean benzine first, since greasy benzine runs from pure
+c03.0052 P Hot grease has a weaker skin than cold, which keeps a candle's grease circulating
+c03.0053 F second example of 0052
+c03.0054 F further example of movement shown in 0045 and 0047
+c03.0055 F announces what follows
+c03.0056 P Ox-gall weakens water's skin, so water-colour wets greasy paper; the frame jumps again
+c03.0057 F repeats 0042
+c03.0058 P Skin moulds small drops into balls, but weight flattens large ones, like paper cat-boxes
+c03.0059 E Fig. 15
+c03.0060 E Fig. 16
+c03.0061 P Without weight, large drops are round too: Plateau's oil in equally heavy alcohol and water
+c03.0062 E Fig. 17
+c03.0063 E Fig. 18
+c03.0064 P Bubbles weigh almost nothing, so they are spheres, the smallest surface; large ones oscillate slower
+c03.0065 F repeats 0058, 0061 and 0064

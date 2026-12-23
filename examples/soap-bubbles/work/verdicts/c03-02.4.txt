@@ -1,0 +1,23 @@
+c03.0042.01 OK I have given you no idea what force is exerted by this elastic skin of water | I have given you no idea what force is exerted by this elastic skin of water
+c03.0042.02 OK almost exactly equal to the weight of three and a quarter grains to the inch | almost exactly equal to the weight of three and a quarter grains to the inch
+c03.0042.03 OK whether other liquids act in the same way, and if so whether in other cases the strength of the elastic skin is the same | whether other liquids act in the same way, and if so whether the strength of the elastic skin is the same
+c03.0061.01 OK If it were not for the weight of liquids … large drops would be as perfectly round as small ones | If it were not for the weight of liquids … large drops would be as perfectly round as small ones
+c03.0061.02 OK who placed one liquid inside another which is equally heavy, and with which it does not mix | who placed one liquid inside another which is equally heavy, and with which it does not mix
+c03.0061.03 OK Alcohol is lighter than oil, while water is heavier, but a suitable mixture of alcohol and water is just as heavy as oil, and so oil does not either tend to rise or to fall | Alcohol is lighter than oil, while water is heavier, but a suitable mixture of alcohol and water is just as heavy as oil, and so oil does not tend either to rise or to fall
+c03.0061.04 OK a glass box containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in | a glass box containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in
+c03.0061.05 OK as I remove the tube it becomes a perfect ball as large as a walnut | as I remove the tube it becomes a perfect ball as large as a walnut
+c03.0061.06 OK two or three of these balls of oil all perfectly round | two or three of these balls, all perfectly round
+c03.0061.07 OK the large balls recover their shape slowly, while the small ones become round again much more quickly | the large ones recover their shape slowly, while the small ones become round again much more quickly
+c03.0061.07 CUT I want you to notice that | an address to the audience; the "all" that the script found is the one of sentence 06, "all perfectly round"
+c03.0061.08 OK a very beautiful effect which can be produced with this apparatus … it is well worth while | a very beautiful effect which can be produced with this apparatus, and it is well worth while
+c03.0061.08 CUT though it is not necessary to refer to it | an apology for a digression, says nothing about the experiment
+c03.0061.09 OK an axle with a disc upon it to which I can make the oil adhere | an axle with a disc upon it to which I can make the oil adhere
+c03.0061.10 OK if I slowly turn the wire and disc the oil will turn also | If I slowly turn the disc the oil will turn also
+c03.0061.11 OK the oil tends to fly away in all directions, but the elastic skin retains it | the oil tends to fly away in all directions, but the elastic skin retains it
+c03.0061.12 OK the ball becomes flattened at its poles like the earth itself | the ball becomes flattened at its poles like the earth itself
+c03.0061.13 OK the tendency of the oil to get away is at last too much for the elastic skin, and a ring breaks away | At last the tendency of the oil to get away is too much for the elastic skin, and a ring breaks away
+c03.0061.13 OK almost immediately contracts again on to the rest of the ball as the speed falls | almost immediately contracts again on to the rest of the ball as the speed falls
+c03.0061.13 CUT On increasing the speed | said two sentences earlier by "As I gradually increase the speed", which "At last" continues
+c03.0061.14 OK If I turn it sufficiently fast the ring breaks up into a series of balls | If I turn it sufficiently fast the ring breaks up into a series of balls
+c03.0061.15 OK the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets | the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets
+c03.0061.15 OK a series of balls of different sizes all travelling round in the same direction | a series of balls of different sizes all travelling round in the same direction

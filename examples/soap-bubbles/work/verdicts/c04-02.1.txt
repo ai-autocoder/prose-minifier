@@ -1,0 +1,68 @@
+c04.0033.01 CUT We are now almost able to see what the conic section has to do with a soap-bubble. | announcement, the next sentence states the relation itself
+c04.0033.02 OK in every case they could have been accurately drawn by a pencil at the focus of a suitable conic section made to roll on a straight line | in every case they could have been accurately drawn by a pencil at the focus of a suitable conic section made to roll on a straight line
+c04.0033.02 OK some of which are represented by the dotted lines in the lower part of the figure | some of which are represented by the dotted lines in the lower part of the figure
+c04.0033.03 OK catenoid; this is produced when there is no pressure | I called the catenoid; this is produced when there is no pressure
+c04.0033.04 OK The dotted curve in the second figure B is this one | The dotted curve in the second figure B is this one
+c04.0033.04 OK a board made into the form of the corresponding section, which is called a parabola, and let the chalk at its focus draw its curve | a board made into the form of the corresponding section, which is called a parabola, and let the chalk at its focus draw its curve
+c04.0033.05 OK exactly the curve that a chain makes when hung by its two ends | a chain is hung by its two ends you see that it exactly lies over the chalk line
+c04.0033.06 OK it exactly lies over the chalk line | it exactly lies over the chalk line
+c04.0034.01 OK All this is rather difficult to understand | All this is rather difficult to understand
+c04.0034.01 OK afford a beautiful example of the most important principle of continuity | afford a beautiful example of the most important principle of continuity
+c04.0034.01 CUT I thought it would be a pity to pass it by | lecturer's reason for the digression, the beauty of the example is still named
+c04.0034.02 CUT It may be put in this way. | announcement
+c04.0034.03 OK may be blown between a pair of rings | may be blown between a pair of rings
+c04.0034.04 OK If the pressures are different the curves must be different. | If the pressures are different the curves must be different.
+c04.0034.05 OK the pressures slowly and *continuously* change, and so the curves cannot be altogether different in kind | the pressures slowly and *continuously* change, and so the curves cannot be altogether different in kind
+c04.0034.06 OK they also must pass slowly and continuously one into the other | they also must pass slowly and continuously one into the other
+c04.0034.06 CUT Though they may be different curves | "If the pressures are different the curves must be different" says it two sentences before
+c04.0034.07 OK the bubble curves can be drawn by rolling wheels made in the shape of the conic sections on a straight line | The bubble curves can be drawn by rolling the conic sections on a straight line
+c04.0034.07 OK the conic sections, though distinct curves, must pass slowly and continuously one into the other | the conic sections, though distinct curves, must do the same
+c04.0034.08 OK as the candle was slowly tilted the curves did as a fact slowly and insensibly change from one to the other | as the candle was slowly tilted the curves did as a fact slowly and insensibly change from one to the other
+c04.0034.09 OK when the side of the cone was parallel to the plane of section | when the side of the cone was parallel to the plane of section
+c04.0034.09 OK there is only one bubble with no pressure, the catenoid, and this is drawn by rolling the parabola | there is only one bubble with no pressure, the catenoid, and this is drawn by rolling the parabola
+c04.0034.10 OK at first long ellipses, which gradually become more and more round until a circle is reached, after which they become more and more narrow until a line is reached | at first long ellipses, which become more and more round until a circle is reached, after which they become more and more narrow until a line is reached
+c04.0034.11 OK produced by a gradually increasing pressure | produced by a gradually increasing pressure
+c04.0034.11 OK at first wavy (C), then they become straight when a cylinder is formed (D), then they become wavy again (E and F) | at first wavy (C), then straight when a cylinder is formed (D), then wavy again (E and F)
+c04.0034.11 OK passes through the vertex of the cone the waves become a series of semicircles | passes through the vertex of the cone the waves become a series of semicircles
+c04.0034.12 OK inclined ever so little more a new shape of section is seen (G), and this being rolled, draws a curious curve with a loop in it | inclined ever so little more a new shape of section is seen (G), and this being rolled, draws a curious curve with a loop in it
+c04.0034.12 OK how this is so it would take too long to explain | how this is so, and what the further positions of the cone would give, it would take too long to explain
+c04.0034.13 OK take too long to trace the further positions of the cone | what the further positions of the cone would give, it would take too long to explain
+c04.0034.14 OK may be sufficient to enable you to work out for yourselves what will happen in all cases | may be sufficient to enable you to work out for yourselves what will happen in all cases
+c04.0034.15 OK spinning the dotted lines about the straight line in the lower part of Fig. 31 as an axis | spinning the dotted lines about the straight line in the lower part of Fig. 31 as an axis
+c04.0035.01 OK you cannot make with a soap-bubble a great length of any of these curves at one time, but you may get pieces of any of them | You cannot make with a soap-bubble a great length of any of these curves at one time, but you may get pieces of any of them
+c04.0035.01 CUT As you will soon find out if you try | address to the listener, not a condition of the claim
+c04.0035.02 OK not a complete ring, for that is unstable, but a part of such a ring | not a complete ring, for that is unstable, but a part of such a ring
+c04.0035.03 OK stand upright in a dish of soap water, and project half an inch or so | stand upright in a dish of soap water, and project half an inch or so
+c04.0035.04 OK a sheet of glass resting on the match in middle, and blow a bubble in the water against the match | a sheet of glass resting on the match in middle, and blow a bubble in the water against the match
+c04.0035.05 OK which should be wetted with the soap solution, it will become a cylinder, which will meet the glass plate in a true circle | which should be wetted with the soap solution, it will become a cylinder, which will meet the glass plate in a true circle
+c04.0035.06 OK very slowly incline the plate | very slowly incline the plate
+c04.0035.07 OK work round to the lowest side, and try to pull itself away from the match stick | work round to the lowest side, and try to pull itself away from the match stick
+c04.0035.07 OK exactly true in form if the match or wire were slightly bent, so as to meet both the glass and the surface of the soap water at a right angle | exactly true in form if the match or wire were slightly bent, so as to meet both the glass and the surface of the soap water at a right angle
+c04.0035.08 OK it is not generally known that a complete loop of the nodoid can be made with a soap-bubble | It is not generally known that a complete loop of the nodoid can be made with a soap-bubble
+c04.0035.08 CUT I have described this in detail, because | comment on the lecturer's own description
+c04.0036.01 OK Fig. 32. | Fig. 32.
+c04.0037.01 OK Fig. 33. | Fig. 33.
+c04.0038.01 OK gets less if it begins to develop a waist, and greater if it begins to bulge | gets less if it begins to develop a waist, and greater if it begins to bulge
+c04.0038.02 OK balance one with a bulge against another with a waist | balance one with a bulge against another with a waist
+c04.0038.03 OK the one with a bulge blows air round to the one with a waist and they both become straight | the one with a bulge blows air round to the one with a waist and they both become straight
+c04.0038.04 OK the direction of the movement of the air and of the sides of the bubble is indicated by arrows | the direction of the movement of the air and of the sides of the bubble is indicated by arrows
+c04.0038.05 OK a pair of rather longer cylinders, say about twice as long as they are wide | a pair of rather longer cylinders, say about twice as long as they are wide
+c04.0038.06 CUT They are now ready, one with a bulge and one with a waist. | stage remark; "the one with a waist blows out the other still more" shows the same set-up
+c04.0038.07 OK the one with a waist blows out the other still more (Fig. 33), until at last it has shut itself up | the one with a waist blows out the other still more (Fig. 33), until at last it has shut itself up
+c04.0038.08 OK exactly in the opposite way that the short cylinder did | exactly in the opposite way that the short cylinder did
+c04.0038.09 OK the change occurs when they are just over one and a half times as long as they are wide | the change occurs when they are just over one and a half times as long as they are wide
+c04.0038.10 OK more than about three times as long as it is wide cannot last more than a moment | more than about three times as long as it is wide cannot last more than a moment
+c04.0038.10 OK contract ever so little the pressure there would increase, and the narrow end would blow air into the wider end | contract ever so little the pressure there would increase, and the narrow end would blow air into the wider end
+c04.0038.11 CUT the longest cylinder that is stable, is a little more than three diameters | the next sentence gives the same limit exactly: "becomes unstable when its length is equal to its circumference, and this is 3-1/7 diameters"
+c04.0038.12 OK just becomes unstable when its length is equal to its circumference, and this is 3-1/7 diameters almost exactly | just becomes unstable when its length is equal to its circumference, and this is 3-1/7 diameters almost exactly
+c04.0039.01 OK Fig. 34. | Fig. 34.
+c04.0040.01 OK when the tube gets nearly three times as long as it is wide it is getting very difficult to manage | when the tube gets nearly three times as long as it is wide it is getting very difficult to manage
+c04.0040.01 OK it grows a waist nearer one end than the other, and breaks off forming a pair of separate and unequal bubbles | it grows a waist nearer one end than the other, and breaks off forming a pair of separate and unequal bubbles
+c04.0041.01 OK a cylinder of liquid of great length suddenly formed and left to itself | a cylinder of liquid of great length suddenly formed and left to itself
+c04.0041.01 CUT it clearly cannot retain that form | "it must break up into a series of drops" includes it
+c04.0041.02 OK must break up into a series of drops | must break up into a series of drops
+c04.0041.03 OK no one by merely looking at it could follow the movements of the separate drops | no one by merely looking at it could follow the movements of the separate drops
+c04.0041.03 CUT I hope to be able to show to you in two or three ways exactly what is happening | announcement of the experiments that follow
+c04.0041.04 OK the effect of the weight was neutralized, and as large drops oscillate or change their shape much more slowly than small | the effect of the weight was neutralized, and as large drops oscillate or change their shape much more slowly than small
+c04.0041.05 OK water coloured blue on which is floating paraffin, made heavier by mixing with it a bad-smelling and dangerous liquid called bisulphide of carbon | water coloured blue on which is floating paraffin, made heavier by mixing with it a bad-smelling and dangerous liquid called bisulphide of carbon
+c04.0042.01 OK *See Diagram at the end of the Book.*{br} Fig. 35. | *See Diagram at the end of the Book.*{br} Fig. 35.

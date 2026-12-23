@@ -1,0 +1,76 @@
+# *Thaumatrope for showing the Formation and Oscillations of Drops.*
+
+[c06.0036] The formation of water-drops can be very perfectly imitated, and the movements actually made visible, without using liquids at all, by simply converting Fig. 35 (at end of book) into the old-fashioned instrument called a thaumatrope. What will then be seen is a true representation, because the forms in the figure are copies of a series of photographs taken from the moving drops at the rate of forty-three photographs in two seconds.{note:2}
+  c06.0036.01 The experiment showing the formation of water-drops can be very perfectly imitated, and the movements actually made visible, without any necessity for using liquids at all, by simply converting Fig. 35 (at end of book) into the old-fashioned instrument called a thaumatrope.
+  c06.0036.02 What will then be seen is a true representation, because the forms in the figure are copies of a series of photographs taken from the moving drops at the rate of forty-three photographs in two seconds.{note:2}
+
+[c06.0038] Obtain a piece of good card-board as large as the figure, brush it all over on one side with thin paste, lay the figure upon it, and press it down evenly. Place it upon a table, cover it with a few thicknesses of blotting-paper, and lay over all a flat piece of board large enough to cover it. Weights sufficient to keep it all flat may be added. Leave it all night at least, until the card is quite dry, or else it will curl up and be useless. Now with a sharp knife, or if possible a chisel, cut out the forty-three slits near the edge, accurately following the outline indicated in black and white, and keeping the slits as narrow as possible. Then cut a hole in the middle, so as to fit the projecting part of a sewing-machine cotton-reel, and fasten the cotton-reel on the side away from the figure with glue or small nails, exactly in the middle. Cut the edge down to the outside of the black rim.
+  c06.0038.01 Obtain a piece of good card-board as large as the figure, and having brushed it all over on one side with thin paste, lay the figure upon it, and press it down evenly.
+  c06.0038.02 Place it upon a table, and cover it with a few thicknesses of blotting-paper, and lay over all a flat piece of board large enough to cover it.
+  c06.0038.03 Weights sufficient to keep it all flat may be added.
+  c06.0038.04 This must be left all night at least, until the card is quite dry, or else it will curl up and be useless.
+  c06.0038.05 Now with a sharp chisel or knife, but a chisel if possible, cut out the forty-three slits near the edge, accurately following the outline indicated in black and white, and keeping the slits as narrow as possible.
+  c06.0038.06 Then cut a hole in the middle, so as to fit the projecting part of a sewing-machine cotton-reel, and fasten the cotton-reel on the side away from the figure with glue or small nails.
+  c06.0038.07 It must be fixed exactly in the middle.
+  c06.0038.08 The edge should of course be cut down to the outside of the black rim.
+
+[c06.0039] Now take as an axle a pencil or other rod on which the cotton-reel will freely turn, and holding the disc up in front of a looking-glass, in a good light, slowly and steadily make it turn round. The image of the disc seen through the slit in the looking-glass will then perfectly represent every feature of the growing and falling drop. As the drop grows it will gradually become too heavy to be supported, a waist will form and rapidly get narrower, until the drop at last breaks away. It will fall until it has disappeared in the liquid below, but it has not mixed with this, and so it will presently appear again, having bounced out of the liquid. As it falls it will vibrate as the result of the sudden release from the one-sided pull. The neck will meanwhile have gathered itself in the form of a little drop, which will then be violently hit by the oscillations of the remaining pendant drop above, and driven down. The pendant drop will vibrate and grow at the same time, until it again breaks away.
+  c06.0039.01 Now having found a pencil or other rod on which the cotton-reel will freely turn, use this as an axle, and holding the disc up in front of a looking-glass, and in a good light, slowly and steadily make it turn round.
+  c06.0039.02 The image of the disc seen through the slit in the looking-glass will then perfectly represent every feature of the growing and falling drop.
+  c06.0039.03 As the drop grows it will gradually become too heavy to be supported, a waist will then begin to form which will rapidly get narrower, until the drop at last breaks away.
+  c06.0039.04 It will be seen to continue its fall until it has disappeared in the liquid below, but it has not mixed with this, and so it will presently appear again, having bounced out of the liquid.
+  c06.0039.05 As it falls it will be seen to vibrate as the result of the sudden release from the one-sided pull.
+  c06.0039.06 The neck which was drawn out will meanwhile have gathered itself in the form of a little drop, which will then be violently hit by the oscillations of the remaining pendant drop above, and driven down.
+  c06.0039.07 The pendant drop will be seen to vibrate and grow at the same time, until it again breaks away as before, and so the phenomena are repeated.
+
+[c06.0040+c06.0041] To perfectly reproduce the experiment, the axle should be firmly held upon a stand, and the speed should not exceed one turn in two seconds. The effect is still more real if a screen is placed between the disc and the mirror, which will only allow one of the drops to be seen.
+  c06.0040.01 In order to perfectly reproduce the experiment, the axle should be firmly held upon a stand, and the speed should not exceed one turn in two seconds.
+  c06.0041.01 The effect is still more real if a screen is placed between the disc and the mirror, which will only allow one of the drops to be seen.
+
+# *Water-drops in Paraffin and Bisulphide of Carbon.*
+
+[c06.0043] All that was said in describing the Plateau experiment applies here. Perfectly spherical and large drops of water can be formed in a mixture so made that the lower parts are very little heavier, and the upper parts very little lighter, than water. The addition of bisulphide of carbon makes the mixture heavier. This liquid is very dangerous, and has a most dreadful smell, so it had better not be brought into the house. The form of a hanging drop, and the way in which it breaks off, can be seen if water is used in paraffin alone, but it is much more evident if a little bisulphide of carbon is mixed with the paraffin, so that water will sink slowly in the mixture. Pieces of glass tube, open at both ends, from half an inch to one inch in diameter, show the action best. Pour some water coloured blue into a glass vessel, cover it with several inches of paraffin, or the paraffin mixture, and dip the pipe down into the water, having first closed the upper end with the thumb or the palm of the hand. Remove the hand, and the water will rush up inside the tube. Close the upper end again, and raise the tube until the lower end is well above the water, though still immersed in the paraffin. Then allow air to enter the pipe very slowly by just rolling the thumb the least bit to one side. The water will escape slowly and form a large growing drop, the size of which, before it breaks away, will depend on the density of the mixture and the size of the tube.
+  c06.0043.01 All that was said in describing the Plateau experiment applies here.
+  c06.0043.02 Perfectly spherical and large drops of water can be formed in a mixture so made that the lower parts are very little heavier, and the upper parts very little lighter, than water.
+  c06.0043.03 The addition of bisulphide of carbon makes the mixture heavier.
+  c06.0043.04 This liquid—bisulphide of carbon—is very dangerous, and has a most dreadful smell, so that it had better not be brought into the house.
+  c06.0043.05 The form of a hanging drop, and the way in which it breaks off, can be seen if water is used in paraffin alone, but it is much more evident if a little bisulphide of carbon is mixed with the paraffin, so that water will sink slowly in the mixture.
+  c06.0043.06 Pieces of glass tube, open at both ends from half an inch to one inch in diameter, show the action best.
+  c06.0043.07 Having poured some water coloured blue into a glass vessel, and covered it to a depth of several inches with paraffin, or the paraffin mixture, dip the pipe down into the water, having first closed the upper end with the thumb or the palm of the hand.
+  c06.0043.08 On then removing the hand, the water will rush up inside the tube.
+  c06.0043.09 Again close the upper end as before, and raise the tube until the lower end is well above the water, though still immersed in the paraffin.
+  c06.0043.10 Then allow air to enter the pipe very slowly by just rolling the thumb the least bit to one side.
+  c06.0043.11 The water will escape slowly and form a large growing drop, the size of which, before it breaks away, will depend on the density of the mixture and the size of the tube.
+
+[c06.0044] To form a water cylinder in the paraffin fill the tube with water as before, but now leave the upper end open. When all is quiet withdraw the tube rather rapidly in the direction of its own length, and the water will be left behind in form of a cylinder. It will then break up into spheres so slowly, in the case of a large tube, that the operation can be watched. The depth of paraffin should be quite ten times the diameter of the tube.
+  c06.0044.01 To form a water cylinder in the paraffin the tube must be filled with water as before, but the upper end must now be left open.
+  c06.0044.02 Then when all is quiet the tube is to be rather rapidly withdrawn in the direction of its own length, when the water which was within it will be left behind in form of a cylinder, surrounded by the paraffin.
+  c06.0044.03 It will then break up into spheres so slowly, in the case of a large tube, that the operation can be watched.
+  c06.0044.04 The depth of paraffin should be quite ten times the diameter of the tube.
+
+[c06.0045] To make bubbles of water in the paraffin, dip the tube down into the water with the upper end open all the time, so that it is mostly filled with paraffin. Then close it for a moment above and raise it till the end is completely out of the water. If air is allowed to enter slowly, and the tube is gently raised, bubbles of water filled with paraffin will be formed which can be made to separate from the pipe, like soap-bubbles from a "churchwarden," by a suitable sudden movement. If a number of water-drops are floating in the paraffin in the pipe, which can be easily arranged, the bubbles will contain a number of other drops, or even other bubbles. A very little bisulphide of carbon poured carefully down a pipe will form a heavy layer above the water, on which these compound bubbles will remain floating.
+  c06.0045.01 To make bubbles of water in the paraffin, the tube must be dipped down into the water with the upper end open all the time, so that the tube is mostly filled with paraffin.
+  c06.0045.02 It must then be closed for a moment above and raised till the end is completely out of the water.
+  c06.0045.03 Then if air is allowed to enter slowly, and the tube is gently raised, bubbles of water filled with paraffin will be formed which can be made to separate from the pipe, like soap-bubbles from a "churchwarden," by a suitable sudden movement.
+  c06.0045.04 If a number of water-drops are floating in the paraffin in the pipe, and this can be easily arranged, then the bubbles made will contain possibly a number of other drops, or even other bubbles.
+  c06.0045.05 A very little bisulphide of carbon poured carefully down a pipe will form a heavy layer above the water, on which these compound bubbles will remain floating.
+  LOOK gone: possibly — If a number of water-drops are floating in the paraffin in the pipe, and this can be easily arranged, then the bubbles made will contain possibly a number of other drops, or even other bubbles.
+
+[c06.0046] Cylindrical bubbles of water in paraffin may be made by dipping the pipe down into the water and withdrawing it quickly without ever closing the top at all. These break up into spherical bubbles, as the cylinder of liquid broke up into spheres.
+  c06.0046.01 Cylindrical bubbles of water in paraffin may be made by dipping the pipe down into the water and withdrawing it quickly without ever closing the top at all.
+  c06.0046.02 These break up into spherical bubbles in the same way that the cylinder of liquid broke up into spheres of liquid.
+
+# *Beaded Spider-webs.*
+
+[c06.0048] These beads are found in the spiral part of the webs of all the geometrical spiders. The webs may be found in abundance out of doors in the autumn, or in green-houses at almost any time of the year. To mount them so that the beads may be seen, take a small flat ring of any material, or a piece of card-board with a hole cut out, and smear the face with a very little strong gum. Choose a freshly-made web, and pass the ring, or the card, across it so that some of the spiral web (not the central part) remains stretched across the hole. This must be done without touching or damaging the pieces that are stretched across, except at their ends. The beads are too small to be seen with the naked eye. A strong magnifying-glass, or a low power microscope, will show them and their marvellous regularity. The beads on the webs of very young spiders are not so regular as those on spiders that are fully grown. The beads easily visible to the naked eye on spider lines in the early morning of an autumn day are not made by the spider, but are simply dew. They very perfectly show the spherical form of small water-drops.
+  c06.0048.01 These are found in the spiral part of the webs of all the geometrical spiders.
+  c06.0048.02 The beautiful geometrical webs may be found out of doors in abundance in the autumn, or in green-houses at almost any time of the year.
+  c06.0048.03 To mount these webs so that the beads may be seen, take a small flat ring of any material, or a piece of card-board with a hole cut out with a gun-wad cutter, or otherwise.
+  c06.0048.04 Smear the face of the ring, or the card, with a very little strong gum.
+  c06.0048.05 Choose a freshly-made web, and then pass the ring, or the card, across the web so that some of the spiral web (not the central part of the web) remains stretched across the hole.
+  c06.0048.06 This must be done without touching or damaging the pieces that are stretched across, except at their ends.
+  c06.0048.07 The beads are too small to be seen with the naked eye.
+  c06.0048.08 A strong magnifying-glass, or a low power microscope, will show the beads and their marvellous regularity.
+  c06.0048.09 The beads on the webs of very young spiders are not so regular as those on spiders that are fully grown.
+  c06.0048.10 Those beautiful beads, easily visible to the naked eye, on spider lines in the early morning of an autumn day, are not made by the spider, but are simply dew.
+  c06.0048.11 They very perfectly show the spherical form of small water-drops.

@@ -1,0 +1,7 @@
+c06.0045.01 OK with the upper end open all the time, so that the tube is mostly filled with paraffin | with the upper end open all the time, so that it is mostly filled with paraffin
+c06.0045.02 OK closed for a moment above and raised till the end is completely out of the water | close it for a moment above and raise it till the end is completely out of the water
+c06.0045.03 OK if air is allowed to enter slowly, and the tube is gently raised | If air is allowed to enter slowly, and the tube is gently raised
+c06.0045.03 OK can be made to separate from the pipe, like soap-bubbles from a "churchwarden," by a suitable sudden movement | can be made to separate from the pipe, like soap-bubbles from a "churchwarden," by a suitable sudden movement
+c06.0045.04 OK will contain possibly a number of other drops, or even other bubbles | will contain possibly a number of other drops, or even other bubbles
+c06.0045.04 OK and this can be easily arranged | which can be easily arranged
+c06.0045.05 OK will form a heavy layer above the water, on which these compound bubbles will remain floating | will form a heavy layer above the water, on which these compound bubbles will remain floating

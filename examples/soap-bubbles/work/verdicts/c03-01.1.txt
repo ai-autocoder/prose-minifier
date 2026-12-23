@@ -1,0 +1,70 @@
+c03.0002.01 CUT wondered how it is that such a magnificent object can be so easily produced | rhetorical opening that appeals to the audience's own memories; it makes no claim about bubbles
+c03.0003.01 CUT there is more in a common bubble than those who have only played with them generally imagine | announcement of the lectures, a teaser without content; the reasons for the subject follow in "there are few which so directly bear upon the things which we see every day"
+c03.0004.01 CUT so beautifully portrayed by Millais in a picture, copies of which, thanks to modern advertising enterprise, some of you may possibly have seen | topical aside about an advertisement
+c03.0004.01 ISSUE will, I hope, in no way fall away in consequence of these lectures; I think you will find that it will grow as your knowledge of the subject increases | - | the author's idea that understanding bubbles does not spoil the wonder but makes it grow is gone, and nothing on the sheet says it
+c03.0004.02 OK we are not the only juveniles who have played with bubbles | We are not the only juveniles who have played with bubbles
+c03.0004.02 CUT You may be interested to hear that | announcing phrase; the "may" belongs to it and limits no claim
+c03.0004.03 OK though no mention of this is made by any of the classical authors, we know that they did, because there is an Etruscan vase in the Louvre | though no mention of this is made by any of the classical authors, we know that they did, because there is an Etruscan vase in the Louvre
+c03.0004.04 OK no means of telling now whose soap they used | no means of telling now whose soap they used
+c03.0005.01 CUT some of you may like to know why I have chosen soap-bubbles as my subject | announces the reasons, which follow directly
+c03.0005.02 OK there are few which so directly bear upon the things which we see every day | there are few which so directly bear upon the things which we see every day
+c03.0005.02 CUT more brilliant, or more exciting | synonyms beside "more wonderful", which stays
+c03.0005.03 OK do anything with a liquid of any kind, without setting in action the forces | You cannot do anything with a liquid of any kind without setting in action the forces
+c03.0005.03 CUT You cannot pour water from a jug or tea from a tea-pot | two examples of the general statement "anything with a liquid of any kind", which stays
+c03.0005.04 CUT You cannot then fail to be frequently reminded of what you will hear and see in this room | consequence already contained in "so directly bear upon the things which we see every day"
+c03.0005.04 OK many of the things I am going to show you are so simple that you will be able without any apparatus to repeat for yourselves | many of the things I am going to show you are so simple that you will be able without any apparatus to repeat the experiments for yourselves
+c03.0005.04 OK more interesting and instructive than merely listening to me and watching what I do | more interesting and instructive than merely listening to me and watching what I do
+c03.0006.01 CUT why I am going to show experiments at all | announces the explanation; the reason itself stays in "their chief object is to enable you to see for yourselves"
+c03.0006.02 CUT because it would be so dreadfully dull if I didn't | joke; the point returns in "make these lectures a little less dull"
+c03.0006.03 CUT Perhaps it would. | banter that continues the joke in 02
+c03.0006.04 CUT But that is not the only reason. | transition; "their chief object is to enable you to see for yourselves" gives the main reason
+c03.0006.05 OK when we want to find out anything that we do not know, there are two ways of proceeding | When we want to find out anything that we do not know, we may either ask
+c03.0006.06 OK or else we may adopt the other plan, and by arranging an experiment, try for ourselves | or else we may, by arranging an experiment, try for ourselves
+c03.0006.06 ISSUE which is a very good plan if anybody happens to be able to answer our question | which is a very good plan | the condition is gone: asking or reading is good only if somebody can answer the question, which is also why experiments are needed; now it is good without limit
+c03.0006.07 OK always ready to give a correct answer, provided we ask properly, that is, provided we arrange a proper experiment | always ready to give a correct answer, provided we arrange a proper experiment
+c03.0006.08 OK not a conjuring trick, something simply to make you wonder | It is not a conjuring trick, something simply to make you wonder
+c03.0006.08 CUT nor is it simply shown because it is beautiful, or because it serves to relieve the monotony of a lecture | the same is said by "if any of the experiments I show are beautiful, or make these lectures a little less dull, so much the better; but their chief object"
+c03.0006.08 OK their chief object is to enable you to see for yourselves what the true answers are to questions that I shall ask | their chief object is to enable you to see for yourselves what the true answers are to questions that I shall ask
+c03.0007.01 OK Fig. 1. | Fig. 1.
+c03.0008.01 CUT an experiment which you have all probably tried dozens of times | announcement of the experiment, talk to the audience
+c03.0008.02 OK I have in my hand a common camel's-hair brush | I have in my hand a common camel's-hair brush
+c03.0008.03 OK you say the hairs cling together because the brush is wet | because they are wet, as we are in the habit of saying
+c03.0008.03 CUT If you want to make the hairs cling together and come to a point, you wet it | the same action is shown in "I dip it in the water, and on taking it out, the hairs cling together"
+c03.0008.04 OK I hold it in front of the lantern, and you can see it enlarged upon the screen | held in front of the lantern so that you can see it enlarged upon the screen
+c03.0008.04 CUT as you cannot see this brush across the room | stage talk; "so that you can see it" gives the reason for the lantern
+c03.0008.05 OK Now it is dry, and the hairs are separately visible | Now it is dry, and the hairs are separately visible (Fig. 1, left hand)
+c03.0008.06 OK on taking it out, the hairs, as we expected, cling together (Fig. 1, right hand), because they are wet, as we are in the habit of saying | on taking it out, the hairs cling together (right hand), because they are wet, as we are in the habit of saying
+c03.0008.07 OK the hairs do not cling at all (Fig. 1, middle), and yet they surely are wet now | the hairs do not cling at all (middle), and yet they surely are wet now
+c03.0008.08 OK the reason which we always give is not exactly correct | cling together not only because they are wet, but for some other reason as well
+c03.0008.09 OK not only because they are wet, but for some other reason as well which we do not yet know | not only because they are wet, but for some other reason as well which we do not yet know
+c03.0008.09 CUT which requires nothing more than a brush and a glass of water | the simplicity of the experiments is said in "so simple that you will be able without any apparatus to repeat the experiments"
+c03.0008.10 OK a very common belief as to opening our eyes under water is not founded on fact | This is not the case at all
+c03.0008.11 OK you cannot see properly when you open them under water, because the water gums the eyelashes down over the eyes | you cannot see properly when you open them under water, because the water gums the eyelashes down over the eyes
+c03.0008.11 OK therefore you must dive in with your eyes open if you wish to see under water | you must therefore dive in with your eyes open
+c03.0008.12 OK this is not the case at all; it makes no difference whether your eyes are open or not when you dive in, you can open them and see just as well either way | This is not the case at all; you can open them and see just as well either way
+c03.0008.13 OK water does not cause the hairs to cling together or to anything else when under the water, it is only when taken out | water does not cause the hairs to cling together when under the water, but only when taken out
+c03.0008.13 ISSUE or to anything else when under the water | - | the hairs do not cling to anything else either; that half is what carries the result over from the brush to eyelashes on the eye, and without it the brush no longer explains why the belief is wrong
+c03.0008.14 CUT though it has not explained why the hairs cling together, has at any rate told us that the reason always given is not sufficient | repeats "not only because they are wet, but for some other reason as well which we do not yet know"
+c03.0009.01 CUT I shall now try another experiment as simple as the last | transition
+c03.0009.02 OK a drop forms which slowly grows until it has attained a certain definite size, and then it suddenly falls away | A drop forms which slowly grows until it has attained a certain definite size, and then it suddenly falls away
+c03.0009.02 CUT but it does not fall away continuously | the same is said by the drop that forms, grows and then "suddenly falls away"
+c03.0009.03 OK every time this happens the drop is always exactly the same size and shape | always exactly the same size and shape
+c03.0009.04 OK this cannot be mere chance; there must be some reason for the definite size, and shape | This cannot be mere chance; there must be some reason for it
+c03.0009.05 CUT Why does the water remain at all? | rhetorical question, answered by "as if whatever held it was not strong enough to carry a greater weight"
+c03.0009.06 OK it remains clinging until it is a certain size, and then it suddenly breaks away, as if whatever held it was not strong enough to carry a greater weight | it remains clinging until it is a certain size, and then breaks away, as if whatever held it was not strong enough to carry a greater weight
+c03.0009.07 OK Mr. Worthington has carefully drawn on a magnified scale the exact shape of a drop of water of different sizes | Mr. Worthington has carefully drawn on a magnified scale the exact shape of a drop of water of different sizes (Fig. 2)
+c03.0009.08 OK will probably suggest the idea that the water is hanging suspended in an elastic bag, and that the bag breaks or is torn away when there is too great a weight | will probably suggest the idea that the water is hanging in an elastic bag, which breaks when there is too great a weight
+c03.0009.09 OK there is no bag at all really | There is no bag at all really
+c03.0009.09 CUT yet the drops take a shape which suggests an elastic bag | already said by "These diagrams will probably suggest the idea that the water is hanging in an elastic bag"
+c03.0009.10 OK it always assumes a form like those on the diagram | the rubber always assumes a form like those on the diagram
+c03.0009.10 CUT I have supported by a tripod | detail of the stand; the ring of wood and the rubber sheet stay
+c03.0009.10 CUT the rubber slowly stretching under the increasing weight | visible in the result: with a pailful of water it hangs like a drop, and it "slowly contracts again" when emptied
+c03.0009.11 OK now that there is about a pailful of water in it | Now that there is about a pailful of water in it, it is like the water-drop just before it falls away
+c03.0009.11 CUT it is getting to a state which indicates that it cannot last much longer | the same is said by "like the water-drop just before it falls away"
+c03.0009.11 OK it would immediately tear itself away if it were not for the fact that india-rubber does not stretch indefinitely; after a time it gets tight and will withstand a greater pull without giving way | it would immediately tear itself away if it were not that india-rubber after a time gets tight and will withstand a greater pull
+c03.0009.12 OK almost exactly the same in shape as the water-drop at the point of rupture | almost exactly the same in shape as the water-drop at the point of rupture
+c03.0009.13 OK let the water run out by means of a syphon, and then the drop slowly contracts again | let the water run out by means of a syphon, the drop slowly contracts again
+c03.0009.14 CUT in this case we clearly have a heavy liquid in an elastic bag, whereas in the drop of water we have the same liquid but no bag that is visible | recap of the two set-ups: water poured into the rubber sheet, and "There is no bag at all really" for the drop
+c03.0009.15 OK we should naturally be led to expect that their form and movements are due to the same cause, and that the small water-drop has something holding it together like the india-rubber | we should naturally be led to expect that the small water-drop has something holding it together like the india-rubber
+c03.0010.01 OK Fig. 2. | Fig. 2.
+c03.0011.01 OK Fig. 3. | Fig. 3.

@@ -1,0 +1,82 @@
+[c04.0043] The water is only a very little heavier than the mixture. If I now dip a pipe into the water and let it fill, I can then raise it and allow drops to slowly form. Drops as large as a shilling are now forming, and when each one has reached its full size, a neck forms above it, which is drawn out by the falling drop into a little cylinder. You will notice that the liquid of the neck has gathered itself into a little drop which falls away just after the large drop. Fig. 35 contains forty-three consecutive views of the growth and fall of the drop taken photographically at intervals of one-twentieth of a second. For the use to which this figure is to be put, see page 149. If I again fill the pipe with water, and this time draw it rapidly out of the liquid, I shall leave behind a cylinder which will break up into balls (Fig. 36). You can also blow bubbles of water containing paraffin in the paraffin mixture, and you will see some which have other bubbles and drops of one or other liquid inside again. One of these compound bubble drops is now resting stationary on a heavier layer of liquid (Fig. 37). If I rapidly draw the pipe out of the box I shall leave a long cylindrical bubble of water containing paraffin, and this, too, slowly breaks up into spherical bubbles.
+  c04.0043.01 The water is only a very little heavier than the mixture.
+  c04.0043.02 If I now dip a pipe into the water and let it fill, I can then raise it and allow drops to slowly form.
+  c04.0043.03 Drops as large as a shilling are now forming, and when each one has reached its full size, a neck forms above it, which is drawn out by the falling drop into a little cylinder.
+  c04.0043.04 You will notice that the liquid of the neck has gathered itself into a little drop which falls away just after the large drop.
+  c04.0043.05 The action is now going on so slowly that you can follow it.
+  c04.0043.06 Fig. 35 contains forty-three consecutive views of the growth and fall of the drop taken photographically at intervals of one-twentieth of a second.
+  c04.0043.07 For the use to which this figure is to be put, see page 149.
+  c04.0043.08 If I again fill the pipe with water, and this time draw it rapidly out of the liquid, I shall leave behind a cylinder which will break up into balls, as you can easily see (Fig. 36).
+  c04.0043.09 I should like now to show you, as I have this apparatus in its place, that you can blow bubbles of water containing paraffin in the paraffin mixture, and you will see some which have other bubbles and drops of one or other liquid inside again.
+  c04.0043.10 One of these compound bubble drops is now resting stationary on a heavier layer of liquid, so that you can see it all the better (Fig. 37).
+  c04.0043.11 If I rapidly draw the pipe out of the box I shall leave a long cylindrical bubble of water containing paraffin, and this, as was the case with the water-cylinder, slowly breaks up into spherical bubbles.
+  LOOK gone: can — If I again fill the pipe with water, and this time draw it rapidly out of the liquid, I shall leave behind a cylinder which will break up into balls, as you can easily see (Fig.
+  LOOK gone: can, all — One of these compound bubble drops is now resting stationary on a heavier layer of liquid, so that you can see it all the better (Fig.
+
+[c04.0044] {img:36} Fig. 36.
+  c04.0044.01 {img:36} Fig. 36.
+
+[c04.0045] {img:37} Fig. 37.
+  c04.0045.01 {img:37} Fig. 37.
+
+[c04.0046] {img:38} Fig. 38.
+  c04.0046.01 {img:38} Fig. 38.
+
+[c04.0047] Having now shown that a very large liquid cylinder breaks up regularly into drops, I shall next take an excessively fine one. In a spider's geometrical web (Fig. 38) there are two kinds of web—those that point outwards, which are hard and smooth, and those that go round and round, which are very elastic, and which are covered with beads of a sticky liquid. There are in a good web over a quarter of a million of these beads which catch the flies for the spider's dinner. A spider makes a whole web in an hour, and generally has to make a new one every day. She would not have time to go round and stick all these in place, even if she knew how. Instead of this she spins a thread, and at the same time wets it with a sticky liquid, which of course is at first a cylinder. This breaks up into beads, as the photograph taken with a microscope from a real web beautifully shows (Fig. 39). You see the alternate large and small drops, and sometimes even extra small drops between these again. To show how large these beads really are, I have placed alongside a scale of thousandths of an inch, which was photographed at the same time. To prove to you that this is what happens, I shall now show you a web that I have made by stroking a quartz fibre with a straw dipped in castor-oil. The same alternate large and small beads are again visible, and it is impossible to distinguish between one of my beaded webs and a spider's by looking at them. My webs are just as good as a spider's for catching flies, too. You might say that a large cylinder of water in oil, or a microscopic cylinder on a thread, is not the same as an ordinary jet of water. The next photograph (Fig. 40), taken by the light of an instantaneous electric spark, and magnified three and a quarter times, shows a fine column of water falling from a jet. It is at first a cylinder, as it goes down necks and bulges begin to form, and at last beads separate, and you can see the little drops as well. The beads also vibrate, becoming alternately long and wide, and there can be no doubt that the sparkling portion of a jet, though it appears continuous, is really made up of beads which pass so rapidly before the eye that it is impossible to follow them. (I should explain that for a reason which will appear later, I made a loud note by whistling into a key at the time that this photograph was taken.)
+  c04.0047.01 Having now shown that a very large liquid cylinder breaks up regularly into drops, I shall next go the other extreme, and take as an example an excessively fine cylinder.
+  c04.0047.02 You see a photograph of a spider on her geometrical web (Fig. 38).
+  c04.0047.03 If I had time I should like to tell you how the spider goes to work to make this beautiful structure, and a great deal about these wonderful creatures, but I must do no more than show you that there are two kinds of web—those that point outwards, which are hard and smooth, and those that go round and round, which are very elastic, and which are covered with beads of a sticky liquid.
+  c04.0047.04 Now there are in a good web over a quarter of a million of these beads which catch the flies for the spider's dinner.
+  c04.0047.05 A spider makes a whole web in an hour, and generally has to make a new one every day.
+  c04.0047.06 She would not be able to go round and stick all these in place, even if she knew how, because she would not have time.
+  c04.0047.07 Instead of this she makes use of the way that a liquid cylinder breaks up into beads as follows.
+  c04.0047.08 She spins a thread, and at the same time wets it with a sticky liquid, which of course is at first a cylinder.
+  c04.0047.09 This cannot remain a cylinder, but breaks up into beads, as the photograph taken with a microscope from a real web beautifully shows (Fig. 39).
+  c04.0047.10 You see the alternate large and small drops, and sometimes you even see extra small drops between these again.
+  c04.0047.11 In order that you may see exactly how large these beads really are, I have placed alongside a scale of thousandths of an inch, which was photographed at the same time.
+  c04.0047.12 To prove to you that this is what happens, I shall now show you a web that I have made myself by stroking a quartz fibre with a straw dipped in castor-oil.
+  c04.0047.13 The same alternate large and small beads are again visible just as perfect as they were in the spider's web.
+  c04.0047.14 In fact it is impossible to distinguish between one of my beaded webs and a spider's by looking at them.
+  c04.0047.15 And there is this additional similarity—my webs are just as good as a spider's for catching flies.
+  c04.0047.16 You might say that a large cylinder of water in oil, or a microscopic cylinder on a thread, is not the same as an ordinary jet of water, and that you would like to see if it behaves as I have described.
+  c04.0047.17 The next photograph (Fig. 40), taken by the light of an instantaneous electric spark, and magnified three and a quarter times, shows a fine column of water falling from a jet.
+  c04.0047.18 You will now see that it is at first a cylinder, that as it goes down necks and bulges begin to form, and at last beads separate, and you can see the little drops as well.
+  c04.0047.19 The beads also vibrate, becoming alternately long and wide, and there can be no doubt that the sparkling portion of a jet, though it appears continuous, is really made up of beads which pass so rapidly before the eye that it is impossible to follow them.
+  c04.0047.20 (I should explain that for a reason which will appear later, I made a loud note by whistling into a key at the time that this photograph was taken.)
+  LOOK gone: if, not — If I had time I should like to tell you how the spider goes to work to make this beautiful structure, and a great deal about these wonderful creatures, but I must do no more than show you that there are two kinds of web
+  LOOK gone: not — This cannot remain a cylinder, but breaks up into beads, as the photograph taken with a microscope from a real web beautifully shows (Fig.
+  LOOK gone: may — In order that you may see exactly how large these beads really are, I have placed alongside a scale of thousandths of an inch, which was photographed at the same time.
+  LOOK gone: if — You might say that a large cylinder of water in oil, or a microscopic cylinder on a thread, is not the same as an ordinary jet of water, and that you would like to see if it behaves as I have described.
+
+[c04.0048] {img:39} Fig. 39.
+  c04.0048.01 {img:39} Fig. 39.
+
+[c04.0050] {img:41} Fig. 40.
+  c04.0050.01 {img:41} Fig. 40.
+
+[c04.0051] Lord Rayleigh has shown that in a stream of water one twenty-fifth of an inch in diameter, necks impressed upon the stream, even though imperceptible, develop a thousandfold in depth every fortieth of a second, and thus it is not difficult to understand that in such a stream the water is already broken through before it has fallen many inches. He has also shown that free water drops vibrate at a rate which may be found as follows. A drop two inches in diameter makes one complete vibration in one second. If the diameter is reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth, and so on. The same relation between the diameter and the time of breaking up applies also to cylinders. If we take the diameter of a bead in the spider's web as being one eight-hundredth of an inch, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead. It will therefore, if pulled out of shape and let go suddenly, vibrate sixty-four thousand times a second. Water-drops the size of the little beads, with a diameter of rather less than one three-thousandth of an inch, would vibrate half a million times a second, under the sole influence of the feebly elastic skin of water! We thus see how powerful is its influence on drops that are sufficiently small.
+  c04.0051.01 Lord Rayleigh has shown that in a stream of water one twenty-fifth of an inch in diameter, necks impressed upon the stream, even though imperceptible, develop a thousandfold in depth every fortieth of a second, and thus it is not difficult to understand that in such a stream the water is already broken through before it has fallen many inches.
+  c04.0051.02 He has also shown that free water drops vibrate at a rate which may be found as follows.
+  c04.0051.03 A drop two inches in diameter makes one complete vibration in one second.
+  c04.0051.04 If the diameter is reduced to one quarter of its amount, the time of vibration will be reduced to one-eighth, or if the diameter is reduced to one-hundredth, the time will be reduced to one-thousandth, and so on.
+  c04.0051.05 The same relation between the diameter and the time of breaking up applies also to cylinders.
+  c04.0051.06 We can at once see how fast a bead of water the size of one of those in the spider's web would vibrate if pulled out of shape, and let go suddenly.
+  c04.0051.07 If we take the diameter as being one eight-hundredth of an inch, and it is really even finer, then the bead would have a diameter of one sixteen-hundredth of a two-inch bead, which makes one vibration in one second.
+  c04.0051.08 It will therefore vibrate sixty-four thousand times as fast, or sixty-four thousand times a second.
+  c04.0051.09 Water-drops the size of the little beads, with a diameter of rather less than one three-thousandth of an inch, would vibrate half a million times a second, under the sole influence of the feebly elastic skin of water!
+  c04.0051.10 We thus see how powerful is the influence of the feebly elastic water-skin on drops of water that are sufficiently small.
+  LOOK new: if — It will therefore vibrate sixty-four thousand times as fast, or sixty-four thousand times a second.
+
+[c04.0052] I shall now cause a small fountain to play, and shall allow the water as it falls to patter upon a sheet of paper. You will notice that the water comes out of the nozzle as a smooth cylinder, that it presently begins to glitter, and that the separate drops scatter over a great space (Fig. 41). Now why should the drops scatter? All the water comes out of the jet at the same rate and starts in the same direction, and yet after a short way the separate drops by no means follow the same paths. Instead of explaining this, and then showing experiments to test the explanation, I shall show one or two experiments first, which I think you will all agree are so like magic that if they had been performed a few hundred years ago, the rash person who showed them might have run a serious risk of being burnt alive.
+  c04.0052.01 I shall now cause a small fountain to play, and shall allow the water as it falls to patter upon a sheet of paper.
+  c04.0052.02 You can see both the fountain itself and its shadow upon the screen.
+  c04.0052.03 You will notice that the water comes out of the nozzle as a smooth cylinder, that it presently begins to glitter, and that the separate drops scatter over a great space (Fig. 41).
+  c04.0052.04 Now why should the drops scatter?
+  c04.0052.05 All the water comes out of the jet at the same rate and starts in the same direction, and yet after a short way the separate drops by no means follow the same paths.
+  c04.0052.06 Now instead of explaining this, and then showing experiments to test the truth of the explanation, I shall reverse the usual order, and show one or two experiments first, which I think you will all agree are so like magic, so wonderful are they and yet so simple, that if they had been performed a few hundred years ago, the rash person who showed them might have run a serious risk of being burnt alive.
+
+[c04.0053] {img:42} Fig. 41.
+  c04.0053.01 {img:42} Fig. 41.
+
+[c04.0054] {img:43} Fig. 42.
+  c04.0054.01 {img:43} Fig. 42.

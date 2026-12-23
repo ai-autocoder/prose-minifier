@@ -1,0 +1,70 @@
+c06.0072.01 OK in every case be made to enter the highest point of a bubble | in every case be made to enter the highest point of a bubble
+c06.0072.02 OK pushed horizontally through the side, the inner bubble is sure to break | pushed horizontally through the side, the inner bubble is sure to break
+c06.0072.03 OK blown with gas, it will soon tend to rise | blown with gas, it will soon tend to rise
+c06.0072.04 OK does not creep along it, and so meet the outer one where penetrated by the pipe | does not creep along it, and so meet the outer one where penetrated by the pipe
+c06.0072.05 CUT A few trials will show what is meant. | passing remark on 04, gives no instruction; what to do and what to avoid is fully said in 04
+c06.0072.06 OK rest against the top of the outer one while being enlarged | rest against the top of the outer one while being enlarged
+c06.0072.07 OK into either the inner or the outer bubble, it is not safe after inserting the pipe again to begin to blow at once | into either bubble, it is not safe after inserting the pipe again to begin to blow at once
+c06.0072.07 OK will probably become a third bubble, and this, under the circumstances, is almost certain to cause a failure | will probably become a third bubble, and this is almost certain to cause a failure
+c06.0072.07 CUT under the circumstances | the circumstances are the ones named in the same sentence, blowing again after inserting the pipe
+c06.0072.08 OK instantaneous withdrawal of the air destroys this film by drawing it into the pipe | instantaneous withdrawal of the air destroys this film by drawing it into the pipe
+c06.0072.09 OK may then be blown without danger | may then be blown without danger
+c06.0073.01 OK the left hand will be occupied in holding this ring, and then the gas must be controlled by the foot, or by a friend | the left hand will be occupied in holding this ring, and then the gas must be controlled by the foot, or by a friend
+c06.0073.02 OK quite two inches in diameter | quite two inches in diameter
+c06.0073.03 OK it is possible, by a judicious pull, to cause the two bubbles to leave the ring | it is possible, by a judicious pull, to cause the two bubbles to leave the ring
+c06.0073.04 OK the smallest ring that will carry the paper should be used | the smallest ring that will carry the paper should be used
+c06.0073.05 OK With larger rings the same effect may be produced by inclining the ring | With larger rings the same effect may be produced by inclining the ring
+c06.0073.05 OK blowing a third bubble in real contact with the ring and the outer bubble | blowing a third bubble in real contact with the ring and the outer bubble
+c06.0073.06 OK This will assist the peeling process. | which will assist the peeling
+c06.0074.01 OK one inside the other two, is more difficult | one inside the other two, is more difficult
+c06.0074.02 OK I have found to be fairly certain | I have found to be fairly certain
+c06.0074.03 OK above the ring a bubble the size of a large orange | above the ring a bubble the size of a large orange
+c06.0074.04 OK about an inch in diameter, with a straight wire coming down from one side | about an inch in diameter, with a straight wire coming down from one side
+c06.0074.04 OK after wetting it with the solution, pass it carefully up through the fixed ring | after wetting it with the solution, pass it carefully up through the fixed ring
+c06.0074.05 OK into the outer or No. 1 bubble until it is quite close to the small ring, and begin to blow the No. 2 bubble | into the outer or No. 1 bubble until it is quite close to the small ring, and begin to blow the No. 2 bubble
+c06.0074.06 OK must be started with the pipe almost in contact with the inner ring | must be started with the pipe almost in contact with the inner ring
+c06.0074.06 ISSUE as the film on this ring would destroy a bubble that had attained any size | - | the reason for starting so close is gone: the film on the small ring destroys a bubble that has already grown
+c06.0074.07 OK insert it into the inner bubble, taking care to keep these two bubbles from meeting anywhere | insert it into the inner bubble, taking care to keep these two bubbles from meeting anywhere
+c06.0074.08 OK may rest against the top of No. 2 while it is growing | may rest against the top of No. 2 while it is growing
+c06.0074.09 OK No. 2 may now rest against the top of No. 1 without danger | No. 2 may now rest against the top of No. 1 without danger
+c06.0074.10 OK let some gas into No. 2 to make it lighter, and at the same time diminish the pressure between Nos. 2 and 3 | let some gas into No. 2 to make it lighter, and at the same time diminish the pressure between Nos. 2 and 3
+c06.0074.11 OK the small ring can be peeled off No. 2 and removed altogether | the small ring can be peeled off No. 2 and removed altogether
+c06.0074.12 OK withdraw the pipe from No. 2 and blow air into No. 1 to enlarge it | withdraw the pipe from No. 2 and blow air into No. 1 to enlarge it
+c06.0074.13 OK Then remove the pipe from No. 1. | Then remove the pipe from No. 1.
+c06.0074.14 CUT The three bubbles are now resting one inside the other. | no step, only restates the arrangement that 01 announces with "one inside the other two" and 08 and 09 build up
+c06.0074.15 OK against the fixed ring, No. 1 bubble will peel off, and the three will float away | against the fixed ring, No. 1 bubble will peel off, and the three will float away
+c06.0074.16 OK No. 1 can, while peeling, be transferred to a light wire ring | No. 1 can, while peeling, be transferred to a light wire ring
+c06.0074.17 OK after a little practice the process can be carried out almost with certainty in far less time than it takes to describe it | after a little practice the process can be carried out almost with certainty in far less time than it takes to describe it
+c06.0074.17 CUT so simple does it appear, that no one would suppose that so many details had to be attended to | says again, about the look of it, what the kept half says: it sounds complicated but goes quickly
+c06.0076.01 OK on the whole the most difficult to perform successfully | on the whole the most difficult to perform successfully
+c06.0076.02 CUT The following details should be sufficient to prevent failure. | announces the instructions that follow, all of which are there
+c06.0076.03 OK a pair of wires about six inches long in the straight part | a pair of wires about six inches long in the straight part
+c06.0076.04 OK About one inch at the opposite end from the ring is turned down at a right angle | About one inch at the opposite end from the ring is turned down at a right angle
+c06.0076.05 OK in a non-conductor such as ebonite, about two or three inches apart | in a non-conductor such as ebonite, about two or three inches apart
+c06.0076.06 OK horizontal and at the same level, and they may be moved towards or away from one another | horizontal and at the same level, and may be moved towards or away from one another
+c06.0076.07 OK blow a bubble above or below each, making them nearly the same size | blow a bubble above or below each, making them nearly the same size
+c06.0076.08 OK until the bubbles just, and only just, rest against one another | until the bubbles just, and only just, rest against one another
+c06.0076.09 OK they will not remain long resting in this position, as the convex surfaces can readily squeeze out the air | they will not remain long resting in this position, as the convex surfaces can readily squeeze out the air
+c06.0076.10 OK should not be perfectly warm and dry, for it is then sure to be electrified | should not be perfectly warm and dry, for it is then sure to be electrified
+c06.0076.11 OK must not be wet, because then it will conduct | must not be wet, because then it will conduct
+c06.0076.12 OK sufficiently splashed by the bursting of bubbles to be in the best condition | sufficiently splashed by the bursting of bubbles to be in the best condition
+c06.0076.13 OK must, however, be well wiped occasionally | must, however, be well wiped occasionally
+c06.0077.01 OK under the arm, in a fold or two of *dry* flannel or fur | under the arm, in a fold or two of *dry* flannel or fur
+c06.0077.02 OK very strongly electrified, it is apt to be far too powerful | very strongly electrified, it is apt to be far too powerful
+c06.0077.03 OK A feeble electrification is sufficient | A feeble electrification is sufficient
+c06.0077.04 OK the inner one is screened from electrical action by the outer one | the inner one is screened from electrical action by the outer one
+c06.0077.05 OK It is important not to bring the wax very near, as in that case the bubble will be pulled so far as to touch it | The wax must not be brought very near, or the bubble will be pulled so far as to touch it
+c06.0077.06 OK wetting of the wax will make further electrification very uncertain | wetting of the wax will make further electrification very uncertain
+c06.0077.07 OK the same remarks with regard to undue pressure, electrification, or loss of time apply | the same remarks with regard to undue pressure, electrification, or loss of time apply
+c06.0077.08 OK I have generally found that it is advisable in this experiment not to drain the drops from both the bubbles, as their weight seems to steady them | I have generally found that it is advisable in this experiment not to drain the drops from both the bubbles, as their weight seems to steady them
+c06.0077.08 OK the external bubble may be drained, and if it is not too large | the external bubble may be drained, and if it is not too large
+c06.0077.09 OK eight or nine single bubbles to unite with the outer one of a pair in succession before it became too unwieldy for more accessions to be possible | eight or nine single bubbles to unite with the outer one of a pair in succession before it became too unwieldy for more
+c06.0078.01 CUT It would be going outside my subject to say anything about the management of lanterns. | says only what the author will not discuss
+c06.0078.02 OK the larger bubbles described in the last lecture can only be projected by their shadows | the larger bubbles described in the last lecture can only be projected by their shadows
+c06.0078.02 CUT I may, however, state that | announcement; the "may" belongs to it and limits nothing in the claim itself
+c06.0078.03 OK the condensing lens is removed, and the bare light alone made use of | the condensing lens is removed, and the bare light alone used
+c06.0078.04 OK both because the shadows are sharper, and because the colours are so much more brilliant | both because the shadows are sharper, and because the colours are so much more brilliant
+c06.0078.05 OK even if the light were sufficient in quantity, because the flame would be far too large | even if the light were sufficient in quantity, because the flame would be far too large
+c06.0079.01 CUT which a considerable experience has shown to be necessary for the successful performance | not lost, moved into the short version of c06.0080, which says the same in the same words
+c06.0079.02 CUT The hints will I hope materially assist those who are not in the habit of carrying out experiments | courteous wish, repeats the opening of the chapter in c06.0002
+c06.0079.03 CUT it is probable that in repeating the experiments they will find here and there | not lost, moved into c06.0080: "those who repeat them will find here and there that more detail would have been desirable"

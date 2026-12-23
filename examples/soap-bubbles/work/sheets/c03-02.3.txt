@@ -1,0 +1,73 @@
+[c03.0058] Suppose now that you lay a small quantity of water, say as much as would go into a nut-shell, carefully upon a cake of paraffin wax dusted over with lycopodium, which it does not wet. The weight of the drop will squeeze it against the paraffin and make it spread out into a flat cake. What would happen if the weight could be prevented from acting? The drop would only feel the effect of the elastic skin, which would try to make the surface as small as possible. It would rapidly become a perfectly round ball, because in no other way can so small a surface be obtained. If we were to take a drop about as large as a pin's head, then the weight would be far less, while the skin would be just as strong, and would in reality have a greater moulding power, though why I cannot now explain. We should therefore expect the skin of a sufficiently small quantity of water to be able almost entirely to counteract the weight, so that very small drops should appear like perfect little balls. A very simple illustration will make this clear. Many of you probably know how by folding paper to make this little thing which I hold in my hand (Fig. 15). It is called a cat-box, because of its power of dispelling cats when it is filled with water and well thrown. This one, large enough to hold about half a pint, is made out of a small piece of the *Times* newspaper. You may throw it with your full power, and the strength of the paper skin is sufficient to hold it together until it hits anything. On the other hand, the large one made out of a whole sheet of the *Times* is only just strong enough to allow of its being filled and carried, and then it may be dropped from a height, but you cannot throw it. In the same way the weaker skin of a liquid will not make a large quantity take the shape of a ball, but it will mould a minute drop so perfectly that you cannot tell by looking at it that it is not perfectly round every way. This is most easily seen with quicksilver. A large quantity rolls about like a flat cake, but the very small drops obtained by throwing some violently on the table appear perfectly round. You can see the same difference in the beads of gold now upon the screen (Fig. 16), which were melted and then allowed to cool without being disturbed. Though the large bead is flattened by its weight, the small one appears perfectly round. Finally, if you dust a little lycopodium on the table, water falling will roll itself up into perfect little balls. You may even see the same thing on a dusty day if you water the road with a water-pot.
+  c03.0058.01 Suppose now that you take a small quantity of water, say as much as would go into a nut-shell, and suddenly let it go, what will happen?
+  c03.0058.02 Of course it will fall down and be dashed against the ground.
+  c03.0058.03 Or again, suppose you take the same quantity of water and lay it carefully upon a cake of paraffin wax dusted over with lycopodium which it does not wet, what will happen?
+  c03.0058.04 Here again the weight of the drop—that which makes it fall if not held—will squeeze it against the paraffin and make it spread out into a flat cake.
+  c03.0058.05 What would happen if the weight of the drop or the force pulling it downwards could be prevented from acting?
+  c03.0058.06 In such a case the drop would only feel the effect of the elastic skin, which would try to pull it into such a form as to make the surface as small as possible.
+  c03.0058.07 It would in fact rapidly become a perfectly round ball, because in no other way can so small a surface be obtained.
+  c03.0058.08 If, instead of taking so much water, we were to take a drop about as large as a pin's head, then the weight which tends to squeeze it out or make it fall would be far less, while the skin would be just as strong, and would in reality have a greater moulding power, though why I cannot now explain.
+  c03.0058.09 We should therefore expect that by taking a sufficiently small quantity of water the moulding power of the skin would ultimately be able almost entirely to counteract the weight of the drop, so that very small drops should appear like perfect little balls.
+  c03.0058.10 If you have found any difficulty in following this argument, a very simple illustration will make it clear.
+  c03.0058.11 Many of you probably know how by folding paper to make this little thing which I hold in my hand (Fig. 15).
+  c03.0058.12 It is called a cat-box, because of its power of dispelling cats when it is filled with water and well thrown.
+  c03.0058.13 This one, large enough to hold about half a pint, is made out of a small piece of the *Times* newspaper.
+  c03.0058.14 You may fill it with water and carry it about and throw it with your full power, and the strength of the paper skin is sufficient to hold it together until it hits anything, when of course it bursts and the water comes out.
+  c03.0058.15 On the other hand, the large one made out of a whole sheet of the *Times* is barely able to withstand the weight of the water that it will hold.
+  c03.0058.16 It is only just strong enough to allow of its being filled and carried, and then it may be dropped from a height, but you cannot throw it.
+  c03.0058.17 In the same way the weaker skin of a liquid will not make a large quantity take the shape of a ball, but it will mould a minute drop so perfectly that you cannot tell by looking at it that it is not perfectly round every way.
+  c03.0058.18 This is most easily seen with quicksilver.
+  c03.0058.19 A large quantity rolls about like a flat cake, but the very small drops obtained by throwing some violently on the table and so breaking it up appear perfectly round.
+  c03.0058.20 You can see the same difference in the beads of gold now upon the screen (Fig. 16).
+  c03.0058.21 They are now solid, but they were melted and then allowed to cool without being disturbed.
+  c03.0058.22 Though the large bead is flattened by its weight, the small one appears perfectly round.
+  c03.0058.23 Finally, you may see the same thing with water if you dust a little lycopodium on the table.
+  c03.0058.24 Then water falling will roll itself up into perfect little balls.
+  c03.0058.25 You may even see the same thing on a dusty day if you water the road with a water-pot.
+  LOOK gone: tend — If, instead of taking so much water, we were to take a drop about as large as a pin's head, then the weight which tends to squeeze it out or make it fall would be far less, while the skin would be just as strong, and would in reality have a greater moulding power, though why I cannot now explain.
+  LOOK gone: if — If you have found any difficulty in following this argument, a very simple illustration will make it clear.
+  LOOK new: if — Then water falling will roll itself up into perfect little balls.
+
+[c03.0059] {img:16} Fig. 15.
+  c03.0059.01 {img:16} Fig. 15.
+
+[c03.0060] {img:17} Fig. 16.
+  c03.0060.01 {img:17} Fig. 16.
+
+[c03.0061] If it were not for the weight of liquids, that is the force with which they are pulled down towards the earth, large drops would be as perfectly round as small ones. This was first beautifully shown by Plateau, the blind experimentalist, who placed one liquid inside another which is equally heavy. Alcohol is lighter than oil, while water is heavier, but a suitable mixture of alcohol and water is just as heavy as oil, and so oil does not tend either to rise or to fall when immersed in it. I have in front of the lantern a glass box containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in. You see that as I remove the tube it becomes a perfect ball as large as a walnut. There are now two or three of these balls, all perfectly round, and when I hit them on one side the large ones recover their shape slowly, while the small ones become round again much more quickly. There is a very beautiful effect which can be produced with this apparatus, and it is well worth while to show it to you. In the middle of the box there is an axle with a disc upon it to which I can make the oil adhere. If I slowly turn the disc the oil will turn also. As I gradually increase the speed the oil tends to fly away in all directions, but the elastic skin retains it, and the ball becomes flattened at its poles like the earth itself. At last the tendency of the oil to get away is too much for the elastic skin, and a ring breaks away (Fig. 17), which almost immediately contracts again on to the rest of the ball as the speed falls. If I turn it sufficiently fast the ring breaks up into a series of balls. One cannot help being reminded of the heavenly bodies, for you see a central body and a series of balls of different sizes all travelling round in the same direction (Fig. 18); but the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets.
+  c03.0061.01 If it were not for the weight of liquids, that is the force with which they are pulled down towards the earth, large drops would be as perfectly round as small ones.
+  c03.0061.02 This was first beautifully shown by Plateau, the blind experimentalist, who placed one liquid inside another which is equally heavy, and with which it does not mix.
+  c03.0061.03 Alcohol is lighter than oil, while water is heavier, but a suitable mixture of alcohol and water is just as heavy as oil, and so oil does not either tend to rise or to fall when immersed in such a mixture.
+  c03.0061.04 I have in front of the lantern a glass box containing alcohol and water, and by means of a tube I shall slowly allow oil to flow in.
+  c03.0061.05 You see that as I remove the tube it becomes a perfect ball as large as a walnut.
+  c03.0061.06 There are now two or three of these balls of oil all perfectly round.
+  c03.0061.07 I want you to notice that when I hit them on one side the large balls recover their shape slowly, while the small ones become round again much more quickly.
+  c03.0061.08 There is a very beautiful effect which can be produced with this apparatus, and though it is not necessary to refer to it, it is well worth while now that the apparatus is set up to show it to you.
+  c03.0061.09 In the middle of the box there is an axle with a disc upon it to which I can make the oil adhere.
+  c03.0061.10 Now if I slowly turn the wire and disc the oil will turn also.
+  c03.0061.11 As I gradually increase the speed the oil tends to fly away in all directions, but the elastic skin retains it.
+  c03.0061.12 The result is that the ball becomes flattened at its poles like the earth itself.
+  c03.0061.13 On increasing the speed, the tendency of the oil to get away is at last too much for the elastic skin, and a ring breaks away (Fig. 17), which almost immediately contracts again on to the rest of the ball as the speed falls.
+  c03.0061.14 If I turn it sufficiently fast the ring breaks up into a series of balls which you now see.
+  c03.0061.15 One cannot help being reminded of the heavenly bodies by this beautiful experiment of Plateau's, for you see a central body and a series of balls of different sizes all travelling round in the same direction (Fig. 18); but the forces which are acting in the two cases are totally distinct, and what you see has nothing whatever to do with the sun and the planets.
+  LOOK gone: not — This was first beautifully shown by Plateau, the blind experimentalist, who placed one liquid inside another which is equally heavy, and with which it does not mix.
+  LOOK new: all — I want you to notice that when I hit them on one side the large balls recover their shape slowly, while the small ones become round again much more quickly.
+  LOOK gone: not — There is a very beautiful effect which can be produced with this apparatus, and though it is not necessary to refer to it, it is well worth while now that the apparatus is set up to show it to you.
+
+[c03.0062] {img:18} Fig. 17.
+  c03.0062.01 {img:18} Fig. 17.
+
+[c03.0063] {img:19} Fig. 18.
+  c03.0063.01 {img:19} Fig. 18.
+
+[c03.0064] The disturbing effect of weight is practically of no account in the case of a soap-bubble, because it is so thin that it hardly weighs anything. You all know that a soap-bubble is perfectly round, and now you know why; it is because the elastic film, trying to become as small as it can, must take the form which has the smallest surface for its content, and that form is the sphere. Notice here, as with the oil, that a large bubble oscillates much more slowly than a small one when knocked out of shape with a bat covered with baize or wool.
+  c03.0064.01 We have thus seen that a large ball of liquid can be moulded by the elasticity of its skin if the disturbing effect of its weight is neutralized, as in the last experiment.
+  c03.0064.02 This disturbing effect is practically of no account in the case of a soap-bubble, because it is so thin that it hardly weighs anything.
+  c03.0064.03 You all know, of course, that a soap-bubble is perfectly round, and now you know why; it is because the elastic film, trying to become as small as it can, must take the form which has the smallest surface for its content, and that form is the sphere.
+  c03.0064.04 I want you to notice here, as with the oil, that a large bubble oscillates much more slowly than a small one when knocked out of shape with a bat covered with baize or wool.
+
+[left out]
+  c03.0065.01 The chief result that I have endeavoured to make clear to-day is this.
+  c03.0065.02 The outside of a liquid acts as if it were an elastic skin, which will, as far as it is able, so mould the liquid within it that it shall be as small as possible.
+  c03.0065.03 Generally the weight of liquids, especially when there is a large quantity, is too much for the feebly elastic skin, and its power may not be noticed.
+  c03.0065.04 The disturbing effect of weight is got rid of by immersing one liquid in another which is equally heavy with which it does not mix, and it is hardly noticed when very small drops are examined, or when a bubble is blown, for in these cases the weight is almost nothing, while the elastic power of the skin is just as great as ever.

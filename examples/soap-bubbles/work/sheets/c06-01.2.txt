@@ -1,0 +1,83 @@
+# *A Good Mixture for Soap-Bubbles.*
+
+[c06.0025] Common yellow soap is far better than most of the fancy soaps, which generally contain a little soap and a lot of rubbish. Castille soap is very good, and may be obtained from any chemist.
+  c06.0025.01 Common yellow soap is far better than most of the fancy soaps, which generally contain a little soap and a lot of rubbish.
+  c06.0025.02 Castille soap is very good, and this may be obtained from any chemist.
+
+[c06.0026] Bubbles blown with soap and water alone do not last long enough for many of the experiments described, though they may sometimes be made to succeed. Plateau added glycerine, which greatly improves the lasting quality. The glycerine should be pure; common glycerine is not good, but Price's answers perfectly. The water should be pure distilled water, but if this is not available, clean rain-water will do. Do not choose the first that runs from a roof after a spell of dry weather, but wait till it has rained for some time; the water that then runs off is very good, especially if the roof is blue slate or glass. If fresh rain-water is not to be had, use the softest water that can be obtained. Instead of Castille soap, Plateau found that a pure soap prepared from olive-oil, called oleate of soda, is still better. It should be obtained freshly prepared from a manufacturing chemist. Old, dry stuff is not so good. I have always used a modification of Plateau's formula, with less glycerine, which Professors Reinold and Rücker found to answer so well. Fill a clean stoppered bottle three-quarters full of water. Add one-fortieth part of its weight of oleate of soda, which will probably float on the water. Leave it for a day, when the oleate of soda will be dissolved. Nearly fill up the bottle with Price's glycerine and shake well, or pour it into another clean bottle and back again several times. Leave the bottle, stoppered of course, for about a week in a dark place. Then with a syphon, that is, a bent glass tube reaching to the bottom inside and still further outside, draw off the clear liquid from the scum which will have collected at the top. Add one or two drops of strong liquid ammonia to every pint of the liquid. Then keep it in a stoppered bottle in a dark place. Do not get out this stock every time a bubble is to be blown, but have a small working bottle, and never put any back. In making the liquid *do not warm or filter it*, as either will spoil it. Never leave the stoppers out of the bottles or allow the liquid to be exposed to the air more than is necessary. This liquid is still perfectly good after two years' keeping. I have given these directions very fully, not because I feel sure that all the details are essential, but because this is exactly the way I happen to make it, and because I have never found any other solution so good. Castille soap, Price's glycerine, and rain-water will almost certainly answer every purpose, and the same proportions will probably be found to work well.
+  c06.0026.01 Bubbles blown with soap and water alone do not last long enough for many of the experiments described, though they may sometimes be made to succeed.
+  c06.0026.02 Plateau added glycerine, which greatly improves the lasting quality.
+  c06.0026.03 The glycerine should be pure; common glycerine is not good, but Price's answers perfectly.
+  c06.0026.04 The water should be pure distilled water, but if this is not available, clean rain-water will do.
+  c06.0026.05 Do not choose the first that runs from a roof after a spell of dry weather, but wait till it has rained for some time, the water that then runs off is very good, especially if the roof is blue slate or glass.
+  c06.0026.06 If fresh rain-water is not to be had, the softest water should be employed that can be obtained.
+  c06.0026.07 Instead of Castille soap, Plateau found that a pure soap prepared from olive-oil is still better.
+  c06.0026.08 This is called oleate of soda.
+  c06.0026.09 It should be obtained freshly prepared from a manufacturing chemist.
+  c06.0026.10 Old, dry stuff that has been kept a long time is not so good.
+  c06.0026.11 I have always used a modification of Plateau's formula, which Professors Reinold and Rücker found to answer so well.
+  c06.0026.12 They used less glycerine than Plateau.
+  c06.0026.13 It is best made as follows.
+  c06.0026.14 Fill a clean stoppered bottle three-quarters full of water.
+  c06.0026.15 Add one-fortieth part of its weight of oleate of soda, which will probably float on the water.
+  c06.0026.16 Leave it for a day, when the oleate of soda will be dissolved.
+  c06.0026.17 Nearly fill up the bottle with Price's glycerine and shake well, or pour it into another clean bottle and back again several times.
+  c06.0026.18 Leave the bottle, stoppered of course, for about a week in a dark place.
+  c06.0026.19 Then with a syphon, that is, a bent glass tube which will reach to the bottom inside and still further outside, draw off the clear liquid from the scum which will have collected at the top.
+  c06.0026.20 Add one or two drops of strong liquid ammonia to every pint of the liquid.
+  c06.0026.21 Then carefully keep it in a stoppered bottle in a dark place.
+  c06.0026.22 Do not get out this stock bottle every time a bubble is to be blown, but have a small working bottle.
+  c06.0026.23 Never put any back into the stock.
+  c06.0026.24 In making the liquid *do not warm or filter it*.
+  c06.0026.25 Either will spoil it.
+  c06.0026.26 Never leave the stoppers out of the bottles or allow the liquid to be exposed to the air more than is necessary.
+  c06.0026.27 This liquid is still perfectly good after two years' keeping.
+  c06.0026.28 I have given these directions very fully, not because I feel sure that all the details are essential, but because it exactly describes the way I happen to make it, and because I have never found any other solution so good.
+  c06.0026.29 Castille soap, Price's glycerine, and rain-water will almost certainly answer every purpose, and the same proportions will probably be found to work well.
+  LOOK new: never — Do not get out this stock bottle every time a bubble is to be blown, but have a small working bottle.
+  LOOK new: will — In making the liquid do not warm or filter it.
+
+# *Rings for Bubbles.*
+
+[c06.0028] These may be made of any kind of wire. I have used tinned iron about one-twentieth of an inch in diameter. The joint should be smoothly soldered without lumps. If soldering is a difficulty, use the thinnest wire that is stiff enough to support the bubbles steadily, and make the joint by twisting the end of the wire round two or three times. Rings two inches in diameter are convenient. I have seen that dipping the rings in melted paraffin is recommended, but there is no advantage in this. The nicest material for the light rings is thin aluminium wire, about as thick as a fine pin (No. 26 to 30, B. W. G.), and as this cannot be soldered, the ends must be twisted. If this is not to be had, very fine wire, nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal, will answer. The rings should be wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried when done with.
+  c06.0028.01 These may be made of any kind of wire.
+  c06.0028.02 I have used tinned iron about one-twentieth of an inch in diameter.
+  c06.0028.03 The joint should be smoothly soldered without lumps.
+  c06.0028.04 If soldering is a difficulty, then use the thinnest wire that is stiff enough to support the bubbles steadily, and make the joint by twisting the end of the wire round two or three times.
+  c06.0028.05 Rings two inches in diameter are convenient.
+  c06.0028.06 I have seen that dipping the rings in melted paraffin is recommended, but I have not found any advantage from this.
+  c06.0028.07 The nicest material for the light rings is thin aluminium wire, about as thick as a fine pin (No. 26 to 30, B. W. G.), and as this cannot be soldered, the ends must be twisted.
+  c06.0028.08 If this is not to be had, very fine wire, nearly as fine as a hair (No. 36, B. W. G.), of copper or of any other metal, will answer.
+  c06.0028.09 The rings should be wetted with the soap mixture before a bubble is placed upon them, and must always be well washed and dried when done with.
+
+# *Threads in Ring.*
+
+[c06.0030] The ring with the thread may be dipped in the soap solution, or stroked across with the edge of a piece of paper or india-rubber sheet that has been dipped in the liquid, so as to form a film on both sides of the thread. A needle wetted with the soap may be used to show that the threads are loose. The same needle held for a moment in a candle-flame supplies a convenient means of breaking the film.
+  c06.0030.01 There is no difficulty in showing these experiments.
+  c06.0030.02 The ring with the thread may be dipped in the soap solution, or stroked across with the edge of a piece of paper or india-rubber sheet that has been dipped in the liquid, so as to form a film on both sides of the thread.
+  c06.0030.03 A needle that has also been wetted with the soap may be used to show that the threads are loose.
+  c06.0030.04 The same needle held for a moment in a candle-flame supplies a convenient means of breaking the film.
+
+# *Blow out Candle with Soap-Bubble.*
+
+[c06.0032] Blow the bubble on the end of a short wide pipe, spread out at one end to give it a better hold. The tin funnel supplied with an ordinary gazogene answers perfectly. Wash it before using it again for the gazogene.
+  c06.0032.01 For this, the bubble should be blown on the end of a short wide pipe, spread out at one end to give a better hold for the bubble.
+  c06.0032.02 The tin funnel supplied with an ordinary gazogene answers perfectly.
+  c06.0032.03 This should be washed before it is used again for filling the gazogene.
+
+# *Bubbles balanced against one another.*
+
+[c06.0034] These experiments are most conveniently made on a small scale. Pieces of thin brass tube, three-eighths or half an inch in diameter, are suitable. It is best to have apparatus specially prepared with taps, for easily and quickly stopping the air from leaving either bubble, and for putting the two bubbles into communication when required. It should not be difficult, however, to use india-rubber connecting tubes, pinched with spring clips, in place of taps. One little detail just makes the difference between success and failure: a mouth-piece of glass tube, drawn out so fine that these little bubbles cannot be blown out suddenly by accident. It is very difficult, otherwise, to adjust the quantity of air in such small bubbles with any accuracy. In balancing a spherical against a cylindrical bubble, the short piece of tube, into which the air is supplied, must be made so that it can be easily moved to or from a fixed piece of the same size closed at the other end. Then the two ends of the short tube must have a film spread over them with a piece of paper, or india-rubber, but there must be *no* film stretched across the end of the fixed tube. The two tubes must at first be near together, until the spherical bubble has been formed. They may then be separated gradually, and air blown in so as to keep the sides of the cylinder straight, until the cylinder is sufficiently long to be nearly unstable. It will then show far more evidently, by its change of form, than if it were short, when the pressure due to the spherical bubble exactly balances that due to a cylindrical one. If the shadow of the bubbles, or an image formed by a lens on a screen, is then measured, it will be found that the sphere has a diameter which is very accurately double that of the cylinder.
+  c06.0034.01 These experiments are most conveniently made on a small scale.
+  c06.0034.02 Pieces of thin brass tube, three-eighths or half an inch in diameter, are suitable.
+  c06.0034.03 It is best to have pieces of apparatus, specially prepared with taps, for easily and quickly stopping the air from leaving either bubble, and for putting the two bubbles into communication when required.
+  c06.0034.04 It should not be difficult to contrive to perform the experiments, using india-rubber connecting tubes, pinched with spring clips to take the place of taps.
+  c06.0034.05 There is one little detail which just makes the difference between success and failure.
+  c06.0034.06 This is to supply a mouth-piece for blowing the bubble, made of glass tube, which has been drawn out so fine that these little bubbles cannot be blown out suddenly by accident.
+  c06.0034.07 It is very difficult, otherwise, to adjust the quantity of air in such small bubbles with any accuracy.
+  c06.0034.08 In balancing a spherical against a cylindrical bubble, the short piece of tube, into which the air is supplied, must be made so that it can be easily moved to or from a fixed piece of the same size closed at the other end.
+  c06.0034.09 Then the two ends of the short tube must have a film spread over them with a piece of paper, or india-rubber, but there must be *no* film stretched across the end of the fixed tube.
+  c06.0034.10 The two tubes must at first be near together, until the spherical bubble has been formed.
+  c06.0034.11 They may then be separated gradually more and more, and air blown in so as to keep the sides of the cylinder straight, until the cylinder is sufficiently long to be nearly unstable.
+  c06.0034.12 It will then far more evidently show, by its change of form, than it would if it were short, when the pressure due to the spherical bubble exactly balances that due to a cylindrical one.
+  c06.0034.13 If the shadow of the bubbles, or an image formed by a lens on a screen, is then measured, it will be found that the sphere has a diameter which is very accurately double that of the cylinder.

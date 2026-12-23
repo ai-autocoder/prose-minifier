@@ -1,0 +1,106 @@
+# SOAP-BUBBLES, AND THE FORCES WHICH MOULD THEM.
+
+[c03.0012] The hairs of the brush do not cling together simply because they are wet; it is necessary also that the brush should be taken out of the water, or in other words that the surface or the skin of the water should be present to bind them together. If then we suppose that the surface of water is like an elastic skin, both the experiments with the wet brush and with the water-drop will be explained.
+  c03.0012.01 Let us see how this fits the first experiment with the brush.
+  c03.0012.02 That showed that the hairs do not cling together simply because they are wet; it is necessary also that the brush should be taken out of the water, or in other words it is necessary that the surface or the skin of the water should be present to bind the hairs together.
+  c03.0012.03 If then we suppose that the surface of water is like an elastic skin, then both the experiments with the wet brush and with the water-drop will be explained.
+
+[left out]
+  c03.0013.01 Let us therefore try another experiment to see whether in other ways water behaves as if it had an elastic skin.
+
+[c03.0014+c03.0015] I have here a plain wire frame fixed to a stem with a weight at the bottom, and a hollow glass globe fastened to it, large enough to make the whole thing float in water with the frame up in the air. To make the movement of the frame more evident there is fixed to it a paper flag. If water behaves as if the surface were an elastic skin, then it should resist the upward passage of the frame, which I am now holding below the surface. I let go, and instead of bobbing up it remains tethered down by this skin of the water. If I disturb the water so as to let the frame out at one corner, it dances up immediately (Fig. 4). The skin must have been fairly strong, because a weight of about one quarter of an ounce placed upon the frame is only just sufficient to make the whole thing sink.
+  c03.0014.01 I have here a plain wire frame fixed to a stem with a weight at the bottom, and a hollow glass globe fastened to it with sealing-wax.
+  c03.0014.02 The globe is large enough to make the whole thing float in water with the frame up in the air.
+  c03.0014.03 I can of course press it down so that the frame touches the water.
+  c03.0014.04 To make the movement of the frame more evident there is fixed to it a paper flag.
+  c03.0015.01 Now if water behaves as if the surface were an elastic skin, then it should resist the upward passage of the frame which I am now holding below the surface.
+  c03.0015.02 I let go, and instead of bobbing up as it would do if there were no such action, it remains tethered down by this skin of the water.
+  c03.0015.03 If I disturb the water so as to let the frame out at one corner, then, as you see, it dances up immediately (Fig. 4).
+  c03.0015.04 You can see that the skin of the water must have been fairly strong, because a weight of about one quarter of an ounce placed upon the frame is only just sufficient to make the whole thing sink.
+  LOOK gone: if, not — I let go, and instead of bobbing up as it would do if there were no such action, it remains tethered down by this skin of the water.
+  LOOK gone: can — You can see that the skin of the water must have been fairly strong, because a weight of about one quarter of an ounce placed upon the frame is only just sufficient to make the whole thing sink.
+
+[c03.0016] This apparatus, which was originally described by Van der Mensbrugghe, I shall make use of again in a few minutes.
+  c03.0016.01 This apparatus which was originally described by Van der Mensbrugghe I shall make use of again in a few minutes.
+
+[c03.0017] {img:5} Fig. 4.
+  c03.0017.01 {img:5} Fig. 4.
+
+[c03.0018] I can show you this elastic skin on pure clean water in a more striking way. I have a small sieve made of wire gauze, with about eleven thousand holes in the bottom, any of which will let a common pin through. Clean wire is wetted by water; on the other hand, some materials, such as paraffin wax, are not wetted or really touched by water, as you may see for yourselves if you will only dip a paraffin candle into water. I have dipped this gauze into melted paraffin so as to coat the wire all over, and shaken it well while hot to knock the paraffin out of the holes. Now if water has an elastic skin which it requires force to stretch, it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched. This is only true if the water does not wet or really touch the wire. To prevent the water from striking the bottom with so much force as to drive it through, I pour it on to a small piece of paper in the sieve (Fig. 5). I have now poured in about half a tumbler of water, and I might put in more. I take away the paper but not a drop runs through. If I give the sieve a jolt, in a moment it has all escaped.
+  c03.0018.01 I can show you in a more striking way that there is this elastic layer or skin on pure clean water.
+  c03.0018.02 I have a small sieve made of wire gauze sufficiently coarse to allow a common pin to be put through any of the holes.
+  c03.0018.03 There are moreover about eleven thousand of these holes in the bottom of the sieve.
+  c03.0018.04 Now, as you know, clean wire is wetted by water, that is, if it is dipped in water it comes out wet; on the other hand, some materials, such as paraffin wax, of which paraffin candles are made, are not wetted or really touched by water, as you may see for yourselves if you will only dip a paraffin candle into water.
+  c03.0018.05 I have melted a quantity of paraffin in a dish and dipped this gauze into the melted paraffin so as to coat the wire all over with it, but I have shaken it well while hot to knock the paraffin out of the holes.
+  c03.0018.06 You can now see on the screen that the holes, all except one or two, are open, and that a common pin can be passed through readily enough.
+  c03.0018.07 This then is the apparatus.
+  c03.0018.08 Now if water has an elastic skin which it requires force to stretch, it ought not to run through these holes very readily; it ought not to be able to get through at all unless forced, because at each hole the skin would have to be stretched to allow the water to get to the other side.
+  c03.0018.09 This you understand is only true if the water does not wet or really touch the wire.
+  c03.0018.10 Now to prevent the water that I am going to pour in from striking the bottom with so much force as to drive it through, I have laid a small piece of paper in the sieve, and am pouring the water on to the paper, which breaks the fall (Fig. 5).
+  c03.0018.11 I have now poured in about half a tumbler of water, and I might put in more.
+  c03.0018.12 I take away the paper but not a drop runs through.
+  c03.0018.13 If I give the sieve a jolt then the water is driven to the other side, and in a moment it has all escaped.
+  c03.0018.14 Perhaps this will remind you of one of the exploits of our old friend Simple Simon,
+  LOOK new: will — I have a small sieve made of wire gauze sufficiently coarse to allow a common pin to be put through any of the holes.
+
+[left out]
+  c03.0019.01 "Who went for water in a sieve,{br} But soon it all ran through."{br}
+
+[left out]
+  c03.0020.01 But you see if you only manage the sieve properly, this is not quite so absurd as people generally suppose.
+
+[c03.0021] {img:6} Fig. 5.
+  c03.0021.01 {img:6} Fig. 5.
+
+[c03.0022] If now I shake the water off the sieve, I can, for the same reason, set it to float on water, because its weight is not sufficient to stretch the skin of the water through all the holes. This experiment also illustrates how difficult it is to write real and perfect nonsense.
+  c03.0022.01 If now I shake the water off the sieve, I can, for the same reason, set it to float on water, because its weight is not sufficient to stretch the skin of the water through all the holes.
+  c03.0022.02 The water, therefore, remains on the other side, and it floats even though, as I have already said, there are eleven thousand holes in the bottom, any one of which is large enough to allow an ordinary pin to pass through.
+  c03.0022.03 This experiment also illustrates how difficult it is to write real and perfect nonsense.
+
+[c03.0023] You may remember one of the stories in Lear's book of Nonsense Songs.
+  c03.0023.01 You may remember one of the stories in Lear's book of Nonsense Songs.
+
+[left out]
+  c03.0024.01 "They went to sea in a sieve, they did,{br} In a sieve they went to sea:{br} In spite of all their friends could say,{br} On a winter's morn, on a stormy day,{br} In a sieve they went to sea.{br}
+
+[left out]
+  c03.0025.01       \*      \*      \*      \*      \*{br}
+
+[c03.0026] "They sailed away in a sieve, they did,{br} In a sieve they sailed so fast,{br} With only a beautiful pea-green veil,{br} Tied with a riband by way of a sail,{br} To a small tobacco-pipe mast;"{br}
+  c03.0026.01 "They sailed away in a sieve, they did,{br} In a sieve they sailed so fast,{br} With only a beautiful pea-green veil,{br} Tied with a riband by way of a sail,{br} To a small tobacco-pipe mast;"{br}
+
+[c03.0027] You see that it is quite possible to go to sea in a sieve—that is, if the water is not too rough—and that the above lines are now realized in every particular (Fig. 6).
+  c03.0027.01 And so on.
+  c03.0027.02 You see that it is quite possible to go to sea in a sieve—that is, if the sieve is large enough and the water is not too rough—and that the above lines are now realized in every particular (Fig. 6).
+
+[c03.0028] {img:7} Fig. 6.
+  c03.0028.01 {img:7} Fig. 6.
+
+[c03.0029] If you wish to pour water from a tumbler into a narrow-necked bottle, you know how if you pour slowly it nearly all runs down the side of the glass and gets spilled about, whereas if you pour quickly there is no room for the water to pass into the bottle all at once, and so it gets spilled again. But if you hold a piece of stick or a glass rod against the edge of the tumbler, then the water runs down the rod and into the bottle, and none is lost (Fig. 7), even if the rod is inclined to one side, because this elastic skin forms a kind of tube which prevents the water from escaping. This action is often made use of in the country to carry the water from the gutters under the roof into a water-butt below. A piece of stick does nearly as well as an iron pipe, and it does not cost anything like so much.
+  c03.0029.01 I may give one more example of the power of this elastic skin of water.
+  c03.0029.02 If you wish to pour water from a tumbler into a narrow-necked bottle, you know how if you pour slowly it nearly all runs down the side of the glass and gets spilled about, whereas if you pour quickly there is no room for the great quantity of water to pass into the bottle all at once, and so it gets spilled again.
+  c03.0029.03 But if you take a piece of stick or a glass rod, and hold it against the edge of the tumbler, then the water runs down the rod and into the bottle, and none is lost (Fig. 7); you may even hold the rod inclined to one side, as I am now doing, but the water runs down the wet rod because this elastic skin forms a kind of tube which prevents the water from escaping.
+  c03.0029.04 This action is often made use of in the country to carry the water from the gutters under the roof into a water-butt below.
+  c03.0029.05 A piece of stick does nearly as well as an iron pipe, and it does not cost anything like so much.
+  LOOK gone: may; new: if — 7); you may even hold the rod inclined to one side, as I am now doing, but the water runs down the wet rod because this elastic skin forms a kind of tube which prevents the water from escaping.
+
+[c03.0030] {img:8} Fig. 7.
+  c03.0030.01 {img:8} Fig. 7.
+
+[c03.0031] On the surface of water, then, there is a kind of elastic skin. I do not mean that there is anything that is not water on the surface, but that the water while there acts in a different way to what it does inside, as if it were an elastic skin made of something like very thin india-rubber, only that it is perfectly and absolutely elastic, which india-rubber is not.
+  c03.0031.01 I think then I have now done enough to show that on the surface of water there is a kind of elastic skin.
+  c03.0031.02 I do not mean that there is anything that is not water on the surface, but that the water while there acts in a different way to what it does inside, and that it acts as if it were an elastic skin made of something like very thin india-rubber, only that it is perfectly and absolutely elastic, which india-rubber is not.
+
+[c03.0032] You will now be in a position to understand how it is that in narrow tubes water does not find its own level. When I dip a very narrow glass pipe into this dish of blue water, the water immediately rushes up and stands about half an inch above the general level. The tube inside is wet. The elastic skin of the water is therefore attached to the tube, and goes on pulling up the water until the weight of the water raised above the general level is equal to the force exerted by the skin. In a tube about twice as big, this pulling action, which is going on all round the tube, will lift twice the weight of water, but if the water were pulled up as high its weight would be four times as great, because the larger tube holds so much more water for a given length. It will therefore rise to only half the height. In a tube as fine as a hair the water would go up ever so much higher. It is for this reason that this is called Capillarity, from the Latin word *capillus*, a hair.
+  c03.0032.01 You will now be in a position to understand how it is that in narrow tubes water does not find its own level, but behaves in an unexpected manner.
+  c03.0032.02 I have placed in front of the lantern a dish of water coloured blue so that you may the more easily see it.
+  c03.0032.03 I shall now dip into the water a very narrow glass pipe, and immediately the water rushes up and stands about half an inch above the general level.
+  c03.0032.04 The tube inside is wet.
+  c03.0032.05 The elastic skin of the water is therefore attached to the tube, and goes on pulling up the water until the weight of the water raised above the general level is equal to the force exerted by the skin.
+  c03.0032.06 If I take a tube about twice as big, then this pulling action which is going on all round the tube will cause it to lift twice the weight of water, but this will not make the water rise twice as high, because the larger tube holds so much more water for a given length than the smaller tube.
+  c03.0032.07 It will not even pull it up as high as it did in the case of the smaller tube, because if it were pulled up as high the weight of the water raised would in that case be four times as great, and not only twice as great, as you might at first think.
+  c03.0032.08 It will therefore only raise the water in the larger tube to half the height, and now that the two tubes are side by side you see the water in the smaller tube standing twice as high as it does in the larger tube.
+  c03.0032.09 In the same way, if I were to take a tube as fine as a hair the water would go up ever so much higher.
+  c03.0032.10 It is for this reason that this is called Capillarity, from the Latin word *capillus*, a hair, because the action is so marked in a tube the size of a hair.
+  LOOK gone: not — If I take a tube about twice as big, then this pulling action which is going on all round the tube will cause it to lift twice the weight of water, but this will not make the water rise twice as high, because the larger tube holds so much more water for a given length than the smaller tube.
+  LOOK gone: if — In the same way, if I were to take a tube as fine as a hair the water would go up ever so much higher.

@@ -1,0 +1,102 @@
+# LECTURE II.
+
+[c04.0013] Now that the cylinder and sphere are balanced I shall blow in more air. You see the sphere enlarging, thus relieving the pressure; the cylinder, which is very short, develops a waist, the sides are curved inwards. As I go on blowing, they go on falling inwards, but not indefinitely. If I were to blow the upper bubble till it was of an enormous size the pressure would become extremely small. Let us make the pressure nothing at all at once by simply breaking the upper bubble, thus allowing the air a free passage to the outside. On a larger scale, between two large glass rings, I can draw out a film of the same kind, and it is exactly the same as the smaller one in shape (Fig. 26). As there is now no pressure there ought to be no curvature, if what I have said is correct. But look at the soap-film: a glance is sufficient to show that it is so far curved as to have a most elegant waist. We seem to have come to an absurd conclusion. Now look at the plaster model on the table, which is a model of a mathematical figure which also has a waist.
+  c04.0013.01 I must now make one more step in explaining this question of curvature.
+  c04.0013.02 Now that the cylinder and sphere are balanced I shall blow in more air, making the sphere larger; what will happen to the cylinder?
+  c04.0013.03 The cylinder is, as you see, very short; will it become blown out too, or what will happen?
+  c04.0013.04 Now that I am blowing in air you see the sphere enlarging, thus relieving the pressure; the cylinder develops a waist, it is no longer a cylinder, the sides are curved inwards.
+  c04.0013.05 As I go on blowing and enlarging the sphere, they go on falling inwards, but not indefinitely.
+  c04.0013.06 If I were to blow the upper bubble till it was of an enormous size the pressure would become extremely small.
+  c04.0013.07 Let us make the pressure nothing at all at once by simply breaking the upper bubble, thus allowing the air a free passage from the inside to the outside of what was the cylinder.
+  c04.0013.08 Let me repeat this experiment on a larger scale.
+  c04.0013.09 I have two large glass rings, between which I can draw out a film of the same kind.
+  c04.0013.10 Not only is the outline of the soap-film curved inwards, but it is exactly the same as the smaller one in shape (Fig. 26).
+  c04.0013.11 As there is now no pressure there ought to be no curvature, if what I have said is correct.
+  c04.0013.12 But look at the soap-film.
+  c04.0013.13 Who would venture to say that that was not curved? and yet we had satisfied ourselves that the pressure and the curvature rose and fell together.
+  c04.0013.14 We now seem to have come to an absurd conclusion.
+  c04.0013.15 Because the pressure is reduced to nothing we say the surface must have no curvature, and yet a glance is sufficient to show that the film is so far curved as to have a most elegant waist.
+  c04.0013.16 Now look at the plaster model on the table, which is a model of a mathematical figure which also has a waist.
+  LOOK gone: not — Now that I am blowing in air you see the sphere enlarging, thus relieving the pressure; the cylinder develops a waist, it is no longer a cylinder, the sides are curved inwards.
+  LOOK gone: not — Because the pressure is reduced to nothing we say the surface must have no curvature, and yet a glance is sufficient to show that the film is so far curved as to have a most elegant waist.
+
+[c04.0014] {img:27} Fig. 26.
+  c04.0014.01 {img:27} Fig. 26.
+
+[c04.0015] I have a disc of card which has exactly the same diameter as the waist of the cast. I hold this edgeways against the waist (Fig. 27), and though it does not fit the whole curve, it fits the part close to the waist perfectly. This part of the cast, then, would appear curved inwards if you looked at it sideways, to the same extent that it would appear curved outwards if you could see it from above. The curvature inwards would make the pressure inside less, and the curvature outwards would make it more, and as they are equal they just balance, and there is no pressure at all. If we could examine the bubble with the waist in the same way, we should find that this was true at every part of it. Any surface like this which at every point is equally curved opposite ways, is called a surface of no curvature, and so what seemed an absurdity is now explained. This surface, which is the only one of the kind symmetrical about an axis, except a flat surface, is called a catenoid, because it is like a chain, and *catena* is the Latin for a chain. A chain hung in a loop from a level stick (Fig. 28) is exactly the same shape as the side of a bubble drawn out between two rings, and open at the end to the air.{note:1}
+  c04.0015.01 Let us therefore examine this cast more in detail.
+  c04.0015.02 I have a disc of card which has exactly the same diameter as the waist of the cast.
+  c04.0015.03 I now hold this edgeways against the waist (Fig. 27), and though you can see that it does not fit the whole curve, it fits the part close to the waist perfectly.
+  c04.0015.04 This then shows that this part of the cast would appear curved inwards if you looked at it sideways, to the same extent that it would appear curved outwards if you could see it from above.
+  c04.0015.05 So considering the waist only, it is curved both towards the inside and also away from the inside according to the way you look at it, and to the same extent.
+  c04.0015.06 The curvature inwards would make the pressure inside less, and the curvature outwards would make it more, and as they are equal they just balance, and there is no pressure at all.
+  c04.0015.07 If we could in the same way examine the bubble with the waist, we should find that this was true not only at the waist but at every part of it.
+  c04.0015.08 Any curved surface like this which at every point is equally curved opposite ways, is called a surface of no curvature, and so what seemed an absurdity is now explained.
+  c04.0015.09 Now this surface, which is the only one of the kind symmetrical about an axis, except a flat surface, is called a catenoid, because it is like a chain, as you will see directly, and, as you know, *catena* is the Latin for a chain.
+  c04.0015.10 I shall now hang a chain in a loop from a level stick, and throw a strong light upon it, so that you can see it well (Fig. 28).
+  c04.0015.11 This is exactly the same shape as the side of a bubble drawn out between two rings, and open at the end to the air.{note:1}
+  LOOK gone: can — 27), and though you can see that it does not fit the whole curve, it fits the part close to the waist perfectly.
+  LOOK gone: not, only — If we could in the same way examine the bubble with the waist, we should find that this was true not only at the waist but at every part of it.
+  LOOK gone: can — I shall now hang a chain in a loop from a level stick, and throw a strong light upon it, so that you can see it well (Fig.
+
+[c04.0016] {img:28} Fig. 27.
+  c04.0016.01 {img:28} Fig. 27.
+
+[c04.0017] {img:29} Fig. 28.
+  c04.0017.01 {img:29} Fig. 28.
+
+[c04.0019] Let us now place a bubble between two rings, and gradually alter the pressure. You can tell what the pressure is by looking at the part of the film which covers either ring, which I shall call the cap. This must be part of a sphere, and we know that its curvature and the pressure inside rise and fall together. I have now adjusted the bubble so that it is a nearly perfect sphere. If I blow in more air the caps become more curved, showing an increased pressure, and the sides bulge out even more than those of a sphere (Fig. 29). A little less pressure, as shown by the flattening of the caps, makes the sides bulge less. Now the sides are straight, and the cap forms part of a sphere of twice the diameter of the cylinder. I am still further reducing the pressure until the caps are plane, that is, not curved at all. There is now no pressure inside, and therefore the sides have taken the form of a hanging chain; and now, finally, the pressure inside is less than that outside, as you can see by the caps being drawn inwards, and the sides have even a smaller waist than the catenoid. We have now seen seven curves as we gradually reduced the pressure, namely—
+  c04.0019.01 Let us now take two rings, and having placed a bubble between them, gradually alter the pressure.
+  c04.0019.02 You can tell what the pressure is by looking at the part of the film which covers either ring, which I shall call the cap.
+  c04.0019.03 This must be part of a sphere, and we know that the curvature of this and the pressure inside rise and fall together.
+  c04.0019.04 I have now adjusted the bubble so that it is a nearly perfect sphere.
+  c04.0019.05 If I blow in more air the caps become more curved, showing an increased pressure, and the sides bulge out even more than those of a sphere (Fig. 29).
+  c04.0019.06 I have now brought the whole bubble back to the spherical form.
+  c04.0019.07 A little increased pressure, as shown by the increased curvature of the cap, makes the sides bulge more; a little less pressure, as shown by the flattening of the caps, makes the sides bulge less.
+  c04.0019.08 Now the sides are straight, and the cap, as we have already seen, forms part of a sphere of twice the diameter of the cylinder.
+  c04.0019.09 I am still further reducing the pressure until the caps are plane, that is, not curved at all.
+  c04.0019.10 There is now no pressure inside, and therefore the sides have, as we have already seen, taken the form of a hanging chain; and now, finally, the pressure inside is less than that outside, as you can see by the caps being drawn inwards, and the sides have even a smaller waist than the catenoid.
+  c04.0019.11 We have now seen seven curves as we gradually reduced the pressure, namely—
+
+[c04.0020] 1. Outside the sphere.
+  c04.0020.01 1.
+  c04.0020.02 Outside the sphere.
+
+[c04.0021] 2. The sphere.
+  c04.0021.01 2.
+  c04.0021.02 The sphere.
+
+[c04.0022] 3. Between the sphere and the cylinder.
+  c04.0022.01 3.
+  c04.0022.02 Between the sphere and the cylinder.
+
+[c04.0023] 4. The cylinder.
+  c04.0023.01 4.
+  c04.0023.02 The cylinder.
+
+[c04.0024] 5. Between the cylinder and the catenoid.
+  c04.0024.01 5.
+  c04.0024.02 Between the cylinder and the catenoid.
+
+[c04.0025] 6. The catenoid.
+  c04.0025.01 6.
+  c04.0025.02 The catenoid.
+
+[c04.0026] 7. Inside the catenoid.
+  c04.0026.01 7.
+  c04.0026.02 Inside the catenoid.
+
+[c04.0027] {img:30} Fig. 29.
+  c04.0027.01 {img:30} Fig. 29.
+
+[c04.0028] These curves possess very curious properties. In the first place, they must all of them have the same curvature in every part as the portion of the sphere which forms the cap; in the second place, they must all be the curves of the least possible surface which can enclose the air and join the rings as well. And finally, since they pass insensibly from one to the other as the pressure gradually changes, though they are distinct curves there must be some curious and intimate relation between them. If I were to say that these curves are the roulettes of the conic sections I suppose I should alarm you, and at the same time explain nothing, so instead I shall show you a simple experiment which will throw some light upon the subject, and which you can try for yourselves at home.
+  c04.0028.01 Now I am not going to say much more about all these curves, but I must refer to the very curious properties that they possess.
+  c04.0028.02 In the first place, they must all of them have the same curvature in every part as the portion of the sphere which forms the cap; in the second place, they must all be the curves of the least possible surface which can enclose the air and join the rings as well.
+  c04.0028.03 And finally, since they pass insensibly from one to the other as the pressure gradually changes, though they are distinct curves there must be some curious and intimate relation between them.
+  c04.0028.04 This though it is a little difficult, I shall explain.
+  c04.0028.05 If I were to say that these curves are the roulettes of the conic sections I suppose I should alarm you, and at the same time explain nothing, so I shall not put it in that way; but instead, I shall show you a simple experiment which will throw some light upon the subject, which you can try for yourselves at home.
+  LOOK gone: not, all — Now I am not going to say much more about all these curves, but I must refer to the very curious properties that they possess.
+  LOOK gone: not — If I were to say that these curves are the roulettes of the conic sections I suppose I should alarm you, and at the same time explain nothing, so I shall not put it in that way; but instead, I shall show you a simple experiment which will throw some light upon the subject, which you can try for yourselves at home.
+
+[c04.0029] {img:31} Fig. 30.
+  c04.0029.01 {img:31} Fig. 30.
