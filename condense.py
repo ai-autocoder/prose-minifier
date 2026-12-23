@@ -549,12 +549,12 @@ def read_drafts(path: Path) -> list[Draft]:
     return drafts
 
 
-def mark_lines(path: Path) -> list[tuple[str, str, str]]:
+def mark_lines(path: Path, example="P statement") -> list[tuple[str, str, str]]:
     rows = []
     for n, line in lines_of(path):
         m = re.match(r"(c\d+\.\d+)\s+(\S+)\s*(.*)", line)
         if not m:
-            raise BookError(f"{path.name} line {n}: expected “c01.0001 P statement”, found “{line[:60]}”")
+            raise BookError(f"{path.name} line {n}: expected “c01.0001 {example}”, found “{line[:60]}”")
         rows.append((m[1], m[2], m[3]))
     return rows
 
@@ -798,6 +798,267 @@ def check_drafts(work: Path, chunks: list[str] | None = None, record=True) -> li
     return issues
 
 
+# ---------- Checking the meaning: sheets for a checker, verdicts, answers of the writer
+
+PLANTED = 20      # known errors, to measure how many the checkers catch
+LAST_ISSUE = 3    # after this many issues a paragraph goes back to the original
+
+
+@dataclass
+class Row:
+    ids: list[str]  # the bracket it is in; empty when it was left out
+    short: str      # the condensed text, empty when it was left out
+    original: str
+
+
+@dataclass
+class Verdict:
+    sheet: str
+    issues: list[str]        # empty: the paragraph is right
+    answer: tuple[str, str]  # AGREE or DISAGREE, and why; ("", "") when the writer has not answered
+
+
+@dataclass
+class Accuracy:
+    now: dict[str, dict[str, str]] = field(default_factory=dict)    # chunk -> paragraph -> its text in the draft, or ""
+    last: dict[str, Verdict] = field(default_factory=dict)          # the newest verdict on the text a paragraph has now
+    raised: Counter = field(default_factory=Counter)                # how often a paragraph had an issue
+    first: dict[str, str] = field(default_factory=dict)             # the text its first issue was about
+    planted: dict[tuple[str, ...], bool] = field(default_factory=dict)  # planted error -> was it caught?
+
+    def put_back(self, i: str) -> bool:
+        """The build uses the original for these: something is wrong, or it was wrong too often."""
+        return bool(self.last[i].issues) if i in self.last else self.raised[i] >= LAST_ISSUE
+
+    def given_up(self, i: str) -> bool:
+        return self.raised[i] >= LAST_ISSUE and self.put_back(i)
+
+    def to_check(self, chunk: str) -> list[str]:
+        """No verdict on the present text yet, or the writer disagrees with the one there is."""
+        return [i for i in self.now[chunk] if not self.given_up(i) and
+                (i not in self.last or (self.last[i].issues and self.last[i].answer[0] == "DISAGREE" and self.last[i].answer[1]))]
+
+
+def sheet_names(work: Path, chunk: str) -> list[str]:
+    """The sheets of a chunk in order: c03-02.1, c03-02.2, ..."""
+    return sorted((f.stem for f in (Path(work) / "sheets").glob(f"{chunk}.*.txt")), key=lambda x: int(x.split(".")[1]))
+
+
+def read_sheet(work: Path, name: str) -> dict[str, Row]:
+    rows, ids, short = {}, [], ""
+    for line in (Path(work) / f"sheets/{name}.txt").read_text("utf-8").split("\n"):
+        if line.startswith("["):
+            head, _, short = line[1:].partition("] ")
+            ids = head.split("+") if short else []
+        elif m := re.match(r"  (c\d+\.\d+) (.*)", line):
+            rows[m[1]] = Row(ids, short, m[2])
+    return rows
+
+
+def read_verdicts(work: Path, name: str) -> dict[str, list[tuple[str, list[str]]]]:
+    path, verdicts = Path(work) / f"verdicts/{name}.txt", {}
+    if path.exists():
+        for i, word, rest in mark_lines(path, "OK original words | short words"):
+            verdicts.setdefault(i, []).append((word, [x.strip() for x in rest.split("|")]))
+    return verdicts
+
+
+def quoted(quote: str, text: str) -> str:
+    """What is wrong with a quote, or nothing. Case, punctuation and spaces do not count, and … may stand for a gap."""
+    bare = lambda x: re.sub(r"[\W_]+", "", visible(x)).lower()
+    text, at, size = bare(text), 0, 0
+    for part in map(bare, re.split(r"…|\.\.\.", quote)):
+        found = text.find(part, at)
+        if found < 0:
+            return "does not contain"
+        at, size = found + len(part), size + len(part)
+    return "needs a longer quote than" if size < min(10, len(text)) or not size else ""
+
+
+def wrong_verdicts(rows: dict[str, Row], verdicts) -> dict[str, str]:
+    """Verdicts that do not count, by paragraph."""
+    wrong = {i: "has no verdict" for i in rows if i not in verdicts}
+    for i, found in verdicts.items():
+        if i not in rows:
+            wrong[i] = "is not on this sheet"
+            continue
+        row, kinds = rows[i], {word for word, _ in found}
+        if kinds - {"OK", "ISSUE"}:
+            wrong[i] = "needs the verdict OK or ISSUE"
+        elif len(kinds) == 2:
+            wrong[i] = "is both OK and ISSUE"
+        for word, parts in found:
+            if i in wrong:
+                break
+            if word == "OK" and (len(parts) != 2 or not all(parts)):
+                wrong[i] = "OK needs two parts: original words | " + ("words of the short version" if row.ids else "why nothing is lost")
+            elif word == "ISSUE" and (len(parts) != 3 or not all(parts)):
+                wrong[i] = "ISSUE needs three parts: original words or - | words of the short version or - | what is wrong"
+            elif word == "ISSUE" and parts[:2] == ["-", "-"]:
+                wrong[i] = "ISSUE has to quote the original or the short version"
+            else:
+                quotes = [("the original", parts[0], row.original)]
+                if row.ids or word == "ISSUE":
+                    quotes.append(("the short version", parts[1], row.short))
+                for where, quote, text in quotes:
+                    if not (word == "ISSUE" and quote == "-") and (problem := quoted(quote, text)):
+                        wrong[i] = f"{where} {problem} “{quote[:60]}”"
+    return wrong
+
+
+def planted_errors(work: Path) -> dict[tuple[str, ...], tuple[str, str]]:
+    """Paragraph -> (its text, the text with an error in it)."""
+    paths = [Path(work) / name for name in ("plant.txt", "planted.txt")]
+    if not all(p.exists() for p in paths):
+        return {}
+    was, now = ({tuple(d.ids): d.text for d in read_drafts(p)} for p in paths)
+    return {ids: (was[ids], text) for ids, text in now.items() if ids in was and text != was[ids]}
+
+
+def judge(work: Path, book: Book) -> Accuracy:
+    """What the checkers and writers have said so far about the text as it is now."""
+    work, a = Path(work), Accuracy()
+    kinds = {b.id: b.kind for b in book.blocks}
+    repeats, _ = read_plan(work)
+    planted = planted_errors(work)
+    for chunk, ids in main_chunks(work).items():
+        if not ((work / f"marks/{chunk}.txt").exists() and (work / f"drafts/{chunk}.txt").exists()):
+            continue
+        marks = read_marks(work / f"marks/{chunk}.txt")
+        text = {i: d.text for d in read_drafts(work / f"drafts/{chunk}.txt") for i in d.ids}
+        now = a.now[chunk] = {i: text.get(i, "") for i in ids if kinds[i] == "text" and (  # a missed point comes back as it was
+            i in text or marks.get(i, ("P",))[0] == "F" or (i in repeats and marks.get(i, ("P",))[0] in ("P", "E")))}
+        for name in sheet_names(work, chunk):
+            rows, verdicts = read_sheet(work, name), read_verdicts(work, name)
+            wrong, path = wrong_verdicts(rows, verdicts), work / f"answers/{name}.txt"
+            answers = {i: (x, why) for i, x, why in mark_lines(path, "AGREE what changed")} if path.exists() else {}
+            for i in (i for i in verdicts if i not in wrong):
+                row = rows[i]
+                issues = [" | ".join(parts) for word, parts in verdicts[i] if word == "ISSUE"]
+                group = tuple(row.ids)
+                if group in planted and planted[group][1] == row.short:
+                    a.planted[group] = a.planted.get(group, False) or bool(issues)
+                    continue
+                if issues:
+                    a.raised[i] += 1
+                    a.first.setdefault(i, row.short)
+                if row.short == now.get(i):
+                    a.last[i] = Verdict(name, issues, answers.get(i, ("", "")))
+    return a
+
+
+def plant(work: Path) -> int:
+    """Choose paragraphs all over the book for the planted errors: one in ten, at most PLANTED."""
+    work = Path(work)
+    drafts = [d for k in pick_chunks(work, None) if (work / f"drafts/{k}.txt").exists() for d in read_drafts(work / f"drafts/{k}.txt")]
+    long = [d for d in drafts if words(d.text) >= 12]
+    n = min(PLANTED, -(-len(long) // 10))
+    write(work / "plant.txt", "".join(f"[{'+'.join(d.ids)}] {d.text}\n" for d in (long[((2 * k + 1) * len(long) - 1) // (2 * n)] for k in range(n))))
+    return n
+
+
+def make_sheets(work: Path, chunks: list[str] | None = None) -> list[str]:
+    """A sheet for every chunk with something to check. A sheet nobody has worked on yet is replaced."""
+    work, names = Path(work), []
+    picked, book = pick_chunks(work, chunks), open_work(work)
+    a, by_id, planted = judge(work, book), {b.id: b for b in book.blocks}, planted_errors(work)
+    for chunk, ids in picked.items():
+        if chunk not in a.now:
+            raise BookError(f"Not ready to check: no marks or draft yet for {chunk}")
+        old = sheet_names(work, chunk)
+        if old and not (work / f"verdicts/{old[-1]}.txt").exists():
+            (work / f"sheets/{old.pop()}.txt").unlink()
+        todo = set(a.to_check(chunk))
+        if not todo:
+            continue
+        marks = read_marks(work / f"marks/{chunk}.txt")
+        group = {i: d.ids for d in read_drafts(work / f"drafts/{chunk}.txt") for i in d.ids}
+        parts, heading, done = [], "", set()
+        for i in ids:
+            if marks.get(i, ("P",))[0] == "H":
+                heading = f"# {by_id[i].text}"
+            if i not in todo or i in done:
+                continue
+            here = [x for x in group.get(i, [i]) if x in todo]
+            done |= set(here)
+            short = a.now[chunk][i]
+            if not old and planted.get(tuple(group.get(i, ())), ("", ""))[0] == short != "":
+                short = planted[tuple(group[i])][1]
+            part = f"[{'+'.join(group[i])}] {short}\n" if short else "[left out]\n"
+            for x in here:
+                part += f"  {x} {by_id[x].text}\n"
+                if x in a.last:  # a dispute: both sides, for the checker who decides
+                    part += "".join(f"  RAISED: {issue}\n" for issue in a.last[x].issues) + f"  WRITER DISAGREES: {a.last[x].answer[1]}\n"
+            parts += [f"{heading}\n"] * bool(heading) + [part]
+            heading = ""
+        names.append(f"{chunk}.{len(old) + 1}")
+        write(work / f"sheets/{names[-1]}.txt", "\n".join(parts))
+    return names
+
+
+def check_verdicts(work: Path, sheets: list[str] | None = None) -> list[Issue]:
+    """Did the checker judge every paragraph on the sheet, with quotes that are really there?"""
+    work, issues = Path(work), []
+    for name in sheets or [n[-1] for k in pick_chunks(work, None) if (n := sheet_names(work, k))]:
+        if not (work / f"sheets/{name}.txt").exists():
+            raise BookError(f"There is no sheet {name} in {work}")
+        if not (work / f"verdicts/{name}.txt").exists():
+            issues.append(Issue(name, "FAIL", NOT_YET))
+            continue
+        try:
+            wrong = wrong_verdicts(read_sheet(work, name), read_verdicts(work, name))
+        except BookError as e:
+            wrong = {str(e): ""}
+        issues += [Issue(name, "FAIL", f"{i} {problem}".strip()) for i, problem in wrong.items()]
+    return issues
+
+
+def check_accuracy(work: Path, chunks: list[str] | None = None) -> list[Issue]:
+    """What still stands between the drafts and a book in which every paragraph was checked."""
+    work, issues = Path(work), []
+    picked, a = pick_chunks(work, chunks), judge(work, open_work(work))
+    for chunk in picked:
+        fail = lambda message: issues.append(Issue(chunk, "FAIL", message))
+        if chunk not in a.now:
+            fail(NOT_YET)
+            continue
+        for i in a.now[chunk]:
+            if i not in a.last or not a.last[i].issues or a.given_up(i):
+                continue
+            v = a.last[i]
+            if not v.answer[0]:
+                fail(f"{i} {' / '.join(v.issues)} (answer it in answers/{v.sheet}.txt)")
+            elif v.answer[0] == "AGREE":
+                fail(f"{i} is answered AGREE, but its text has not changed")
+            elif v.answer[0] != "DISAGREE":
+                fail(f"{i} has the unknown answer {v.answer[0]}: use AGREE or DISAGREE")
+            elif not v.answer[1]:
+                fail(f"{i} is answered DISAGREE without a reason")
+        if todo := a.to_check(chunk):
+            fail(f"{len(todo)} paragraph{'s need' if len(todo) > 1 else ' needs'} a check: {', '.join(todo[:5])}{', …' * (len(todo) > 5)}")
+    return issues
+
+
+def accuracy_report(a: Accuracy) -> str:
+    now = {i: text for chunk in a.now.values() for i, text in chunk.items()}
+    if not (a.last or a.raised or a.planted):
+        return "Accuracy check: not done\n"
+    unchecked = [i for i in now if i not in a.last and not a.put_back(i)]
+    found = [i for i in now if a.raised[i]]
+    back = sum(map(a.put_back, found))
+    right = [i for i in found if i in a.last and not a.put_back(i)]
+    withdrawn = sum(a.first[i] == now[i] for i in right)
+    text = f"Accuracy check: {len(now) - len(unchecked)} of {len(now)} paragraphs compared with the original\n"
+    text += f"  Paragraphs with a problem: {len(found)}"
+    text += f" ({len(right) - withdrawn} fixed, {withdrawn} withdrawn, {back} put back in full)\n" if found else "\n"
+    if unchecked:
+        text += f"  Not checked: {', '.join(unchecked)}\n"
+    if a.planted:
+        missed = ["+".join(ids) for ids, caught in a.planted.items() if not caught]
+        text += f"  Planted errors caught: {len(a.planted) - len(missed)} of {len(a.planted)}{' (missed: ' * bool(missed)}{', '.join(missed)}{')' * bool(missed)}\n"
+    return text
+
+
 # ---------- Rebuilding the book
 
 def set_text(el: Element, text: str, originals: dict[str, Element]) -> None:
@@ -923,11 +1184,13 @@ def build(work: Path, out_dir=Path("output")) -> Path:
     blocks = book.blocks
     by_id = {b.id: b for b in blocks}
     repeats, _ = read_plan(work)
+    accuracy = judge(work, book)
     drafts, placed = [], {}  # placed: block id -> the block now holding its content
     as_is = set()
     for chunk, ids in chunks.items():
         marks = read_marks(work / f"marks/{chunk}.txt")
         carried = {i for i in ids if marks.get(i, ("P",))[0] == "H" or (by_id[i].kind != "text" and marks.get(i, ("P",))[0] != "F")}
+        doubtful = {i for i in accuracy.now[chunk] if accuracy.put_back(i)}
         for d in read_drafts(work / f"drafts/{chunk}.txt"):
             for i in d.ids:
                 if i not in ids:
@@ -937,16 +1200,21 @@ def build(work: Path, out_dir=Path("output")) -> Path:
                 if i in placed:
                     raise BookError(f"drafts/{chunk}.txt covers {i} twice")
                 placed[i] = by_id[d.ids[0]]
-            drafts.append(d)
+            if any(map(accuracy.put_back, d.ids)):  # it says something wrong: the original comes back instead
+                doubtful |= set(d.ids)
+                for i in d.ids:
+                    del placed[i]
+            else:
+                drafts.append(d)
         for i in ids:
             if i in placed:
                 continue
             uncovered = marks.get(i, ("P",))[0] in ("P", "E") and i not in repeats
-            if i in carried or uncovered:
+            if i in carried or uncovered or i in doubtful:
                 placed[i] = by_id[i]
                 as_is.add(i)
                 if i not in carried:
-                    log(work, chunk, "build", "KEPT", i)
+                    log(work, chunk, "build", "DOUBT" if i in doubtful else "KEPT", i)
     for ch in book.chapters:
         for b in ch.blocks:
             if ch.role in ("keep", "index") and b.kind != "note":
@@ -1294,6 +1562,10 @@ def report(work: Path, out_dir=Path("output")) -> str:
     restored = [message for _, stage, level, message in lines if (stage, level) == ("build", "KEPT")]
     if restored:
         text += f"Points put back in full because the draft missed them: {len(restored)} ({', '.join(restored)})\n"
+    doubted = [message for _, stage, level, message in lines if (stage, level) == ("build", "DOUBT")]
+    if doubted:
+        text += f"Points put back in full because the accuracy check was not satisfied: {len(doubted)} ({', '.join(doubted)})\n"
+    text += accuracy_report(judge(work, before))
     text += f"Repeats merged: {len(read_plan(work)[0])}\n"
     for _, stage, level, message in lines:
         if (stage, level) == ("build", "REMOVED"):
@@ -1312,12 +1584,20 @@ def status(work: Path, out_dir=Path("output")) -> str:
         return f"{name}: " + (f"{len(chunks) - len(todo)} of {len(chunks)} chunks done, to do: {', '.join(todo)}" if todo else "done")
 
     marks = check_marks(work, record=False)
+    drafts = [] if marks else check_drafts(work, record=False)
+    try:
+        accuracy = ("Accuracy: finish the drafts first" if marks or any(i.level == "FAIL" for i in drafts)
+                    else line("Accuracy", check_accuracy(work)))
+    except BookError as e:
+        accuracy = f"Accuracy: {e}"
     out = finished_book(open_work(work).path, out_dir)
-    inputs = [f for f in (work / "chapters.tsv", work / "plan.txt", *work.glob("marks/*.txt"), *work.glob("drafts/*.txt")) if f.exists()]
+    inputs = [f for f in (work / "chapters.tsv", work / "plan.txt", *work.glob("marks/*.txt"), *work.glob("drafts/*.txt"),
+                          *work.glob("verdicts/*.txt")) if f.exists()]
     return "\n".join([
         line("Marks", marks),
         "Plan: " + ("done" if (work / "plan.txt").exists() else "to do"),
-        "Drafts: finish the marks first" if marks else line("Drafts", check_drafts(work, record=False)),
+        "Drafts: finish the marks first" if marks else line("Drafts", drafts),
+        accuracy,
         "Book: " + ("not built" if not out.exists() else
                     "out of date, build it again" if max(f.stat().st_mtime for f in inputs) > out.stat().st_mtime else f"built, {out}")])
 
@@ -1330,10 +1610,14 @@ def main() -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("extract", help="number the paragraphs of an EPUB and split it into chunks").add_argument("epub", type=Path)
     commands.add_parser("build", help="put the drafts into a copy of the book").add_argument("work", type=Path)
-    check = commands.add_parser("check", help="check the marks or drafts the agent wrote")
+    check = commands.add_parser("check", help="check what the agent wrote")
     check.add_argument("work", type=Path)
-    check.add_argument("stage", choices=("marks", "drafts"))
-    check.add_argument("chunks", nargs="*", help="only these chunks, such as c08-01")
+    check.add_argument("stage", choices=("marks", "drafts", "verdicts", "accuracy"))
+    check.add_argument("chunks", nargs="*", help="only these chunks, such as c08-01 (for verdicts: sheets, such as c08-01.1)")
+    commands.add_parser("plant", help="choose paragraphs for planted errors, to measure the accuracy check").add_argument("work", type=Path)
+    sheets = commands.add_parser("sheets", help="put the drafts next to the original, for the accuracy check")
+    sheets.add_argument("work", type=Path)
+    sheets.add_argument("chunks", nargs="*", help="only these chunks, such as c08-01")
     commands.add_parser("report", help="compare the length of the original and the condensed book").add_argument("work", type=Path)
     commands.add_parser("status", help="show what is left to do").add_argument("work", type=Path)
     args = parser.parse_args()
@@ -1342,7 +1626,8 @@ def main() -> int:
             work = extract(args.epub)
             print(f"{work}\n\n{(work / 'chapters.tsv').read_text('utf-8')}\n{len(main_chunks(work))} chunks to condense")
         elif args.command == "check":
-            issues = (check_marks if args.stage == "marks" else check_drafts)(args.work, args.chunks or None)
+            stages = {"marks": check_marks, "drafts": check_drafts, "verdicts": check_verdicts, "accuracy": check_accuracy}
+            issues = stages[args.stage](args.work, args.chunks or None)
             for i in issues:
                 print(f"{i.level} {i.chunk}: {i.message}")
             if issues:
@@ -1351,6 +1636,14 @@ def main() -> int:
             if args.stage == "marks" and not args.chunks:
                 total, filler, expected = forecast(args.work)
                 print(f"{filler / total:.0%} of {total:,} words is filler. Expected length: about {expected:,} words ({expected / total:.0%}).")
+        elif args.command == "plant":
+            print(f"Paragraphs chosen: {plant(args.work)}, in {args.work / 'plant.txt'}")
+        elif args.command == "sheets":
+            names = make_sheets(args.work, args.chunks or None)
+            hidden = planted_errors(args.work)
+            on = sum(text == row.short for n in names for ids, (_, text) in hidden.items()
+                     for i, row in read_sheet(args.work, n).items() if i == ids[0])
+            print("\n".join([*names, f"Sheets: {len(names)}, planted errors on them: {on}"]) if names else "Nothing to check")
         elif args.command == "build":
             print(build(args.work))
         elif args.command == "report":

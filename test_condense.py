@@ -55,19 +55,20 @@ def make_epub(path, files, toc, nav=False, extra={}):
     page = ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" '
             'xmlns:epub="http://www.idpf.org/2007/ops"><head><title>t</title></head><body>{}</body></html>')
     with zipfile.ZipFile(path, "w") as z:
-        z.writestr("mimetype", "application/epub+zip")
-        z.writestr("META-INF/container.xml",
-                   '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles>'
-                   '<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
-        z.writestr("OEBPS/content.opf", opf)
-        z.writestr("OEBPS/toc.ncx", ncx)
+        add = lambda name, data: z.writestr(zipfile.ZipInfo(name), data)  # a fixed date: the same book is the same file
+        add("mimetype", "application/epub+zip")
+        add("META-INF/container.xml",
+            '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles>'
+            '<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
+        add("OEBPS/content.opf", opf)
+        add("OEBPS/toc.ncx", ncx)
         if nav:
             flat = "".join(f"<li><a href={link(t)}>{escape(l)}</a></li>" for _, l, t in toc)
-            z.writestr("OEBPS/nav.xhtml", page.format(f'<nav epub:type="toc"><ol>{flat}</ol></nav>'))
+            add("OEBPS/nav.xhtml", page.format(f'<nav epub:type="toc"><ol>{flat}</ol></nav>'))
         for n, body in files.items():
-            z.writestr("OEBPS/" + n, page.format(body))
+            add("OEBPS/" + n, page.format(body))
         for n, data in extra.items():
-            z.writestr(n if "/" in n else "OEBPS/" + n, data)
+            add(n if "/" in n else "OEBPS/" + n, data)
     return Path(path)
 
 
@@ -737,6 +738,272 @@ class Checks(Case):
         work = self.work({"a.xhtml": para(60) + para(20) + para(20)})
         c.write(work / "marks/c01-01.txt", "c01.0001 P x\nc01.0002 E y\nc01.0003 F padding")
         self.assertEqual(c.forecast(work), (100, 20, 52))  # words, filler words, expected words: 60 * 0.7 + 20 * 0.5
+
+
+class Accuracy(Case):
+    BODY = ("<h1>Top</h1><p>Restore one file every month, but only when the job is idle.</p><p>Let me start with a question for you.</p>"
+            "<p>Anna warned Mark that the disk would fail.</p><p>Half of the forty teams ignored her.</p>")
+    MARKS = "c01.0001 H\nc01.0002 P restore\nc01.0003 F build-up\nc01.0004 P anna\nc01.0005 P half\n"
+    GOOD = ["[c01.0002] Restore one file every month, but only when the job is idle.",
+            "[c01.0004+0005] Anna warned Mark that the disk would fail. Half of the forty teams ignored her."]
+    OK = {"0002": "OK only when the job is idle | but only when the job is idle", "0003": "OK Let me start with a question | build-up",
+          "0004": "OK Anna warned Mark | Anna warned Mark", "0005": "OK Half of the forty teams | Half of the forty teams"}
+    ISSUE = "ISSUE only when the job is idle | Restore one file every month | the condition is gone"
+
+    def setUp(self):
+        super().setUp()
+        self.folder = self.work({"a.xhtml": self.BODY})
+        c.write(self.folder / "marks/c01-01.txt", self.MARKS)
+        self.draft(*self.GOOD)
+
+    def draft(self, *lines):
+        c.write(self.folder / "drafts/c01-01.txt", "\n".join(lines))
+
+    def verdicts(self, n=1, only=None, **changed):
+        rows = self.OK | {k[1:]: v for k, v in changed.items()}
+        c.write(self.folder / f"verdicts/c01-01.{n}.txt", "".join(f"c01.{i} {v}\n" for i, v in rows.items() if v and i in (only or rows)))
+
+    def answer(self, n, line):
+        c.write(self.folder / f"answers/c01-01.{n}.txt", line)
+
+    def sheet(self, n):
+        return (self.folder / f"sheets/c01-01.{n}.txt").read_text("utf-8")
+
+    def messages(self, stage=None):
+        return [i.message for i in (stage or c.check_accuracy)(self.folder)]
+
+    def built(self):
+        return texts(self.build(self.folder))
+
+    # sheets
+    def test_sheet_shows_short_text_and_originals(self):
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.1"])
+        self.assertEqual(self.sheet(1), (
+            "# Top\n\n[c01.0002] Restore one file every month, but only when the job is idle.\n"
+            "  c01.0002 Restore one file every month, but only when the job is idle.\n\n"
+            "[left out]\n  c01.0003 Let me start with a question for you.\n\n"
+            "[c01.0004+c01.0005] Anna warned Mark that the disk would fail. Half of the forty teams ignored her.\n"
+            "  c01.0004 Anna warned Mark that the disk would fail.\n  c01.0005 Half of the forty teams ignored her.\n"))
+
+    def test_clean_run(self):
+        self.assertIn("4 paragraphs need a check", self.messages()[0])
+        c.make_sheets(self.folder)
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.1"])  # not answered yet: the same round
+        self.verdicts()
+        self.assertEqual(self.messages(c.check_verdicts), [])
+        self.assertEqual(self.messages(), [])
+        self.assertEqual(c.make_sheets(self.folder), [])
+
+    def test_later_edit_reopens_only_that_paragraph(self):
+        c.make_sheets(self.folder)
+        self.verdicts()
+        self.draft("[c01.0002] Restore a file every month, only when the job is idle.", self.GOOD[1])
+        self.assertIn("1 paragraph needs a check", self.messages()[0])
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.2"])
+        self.assertIn("c01.0002", self.sheet(2))
+        self.assertNotIn("c01.0004", self.sheet(2))
+
+    def test_edit_while_the_checker_reads(self):
+        c.make_sheets(self.folder)
+        self.draft("[c01.0002] Restore one file every month, but only when the job is idle, never else.", self.GOOD[1])
+        self.verdicts()
+        self.assertIn("1 paragraph needs a check", self.messages()[0])
+
+    def test_repeat_left_out_is_checked_and_missed_point_is_not(self):
+        self.draft(self.GOOD[0])  # c01.0004 and c01.0005 are not covered
+        c.write(self.folder / "plan.txt", "REPEAT c01.0005 c01.0004")
+        c.make_sheets(self.folder)
+        self.assertIn("[left out]\n  c01.0005", self.sheet(1))
+        self.assertNotIn("  c01.0004", self.sheet(1))  # the build puts it back as it was
+
+    # verdicts
+    def test_verdicts_that_do_not_count(self):
+        c.make_sheets(self.folder)
+        for bad, part in ((None, "no verdict"), ("MAYBE x | y", "OK or ISSUE"), ("OK only when the job is busy | but only when the job", "original"),
+                          ("OK only when the job is idle | but never when the job", "short version"), ("OK only when the job is idle", "two parts"),
+                          ("OK the | but only when the job", "longer"), ("ISSUE - | - | odd", "quote"),
+                          ("ISSUE only when the job is idle | -", "three parts"), ("OK", "two parts")):
+            with self.subTest(bad):
+                self.verdicts(_0002=bad)
+                found = self.messages(c.check_verdicts)
+                self.assertEqual(len(found), 1, found)
+                self.assertIn("c01.0002", found[0])
+                self.assertIn(part, found[0])
+                self.assertIn("1 paragraph needs a check", self.messages()[0])
+
+    def test_verdict_on_unknown_paragraph_or_both_ways(self):
+        c.make_sheets(self.folder)
+        self.verdicts(_0099="OK a b c | d")
+        self.assertIn("c01.0099 is not on this sheet", self.messages(c.check_verdicts)[0])
+        self.verdicts(_0002=self.OK["0002"] + "\nc01.0002 " + self.ISSUE)
+        self.assertIn("both OK and ISSUE", self.messages(c.check_verdicts)[0])
+
+    def test_quotes_ignore_case_punctuation_and_marks(self):
+        self.draft("[c01.0002] Restore *one* file every month{br}but “only” when the job is idle.", self.GOOD[1])
+        c.make_sheets(self.folder)
+        self.verdicts(_0002="OK restore one file … job is idle | restore one file every month, but only when")
+        self.assertEqual(self.messages(c.check_verdicts), [])
+
+    def test_quotes_in_other_scripts_and_short_paragraphs(self):
+        self.assertEqual(c.quoted("只有在备份任务空闲时才能", "每月恢复一个文件，只有在备份任务空闲时才能这样做。"), "")
+        self.assertEqual(c.quoted("Only then.", "Only then."), "")
+        self.assertEqual(c.quoted("Дела́ идут хорошо", "Все дела́ идут хорошо."), "")
+        self.assertIn("longer", c.quoted("…", "Only then."))
+        self.assertIn("not contain", c.quoted("idle is the job … only when", "but only when the job is idle"))
+
+    def test_ten_rounds_stay_in_order(self):
+        for n in (10, 2, 1):
+            c.write(self.folder / f"sheets/c01-01.{n}.txt", "")
+        self.assertEqual(c.sheet_names(self.folder, "c01-01"), ["c01-01.1", "c01-01.2", "c01-01.10"])
+
+    def test_plants_are_spread_and_few(self):
+        work = self.work({"a.xhtml": para(12) * 400}, name="long.epub")
+        ids = c.main_chunks(work)["c01-01"]
+        for k, ids in c.main_chunks(work).items():
+            c.write(work / f"drafts/{k}.txt", "".join(f"[{i}] {'word ' * 12}\n" for i in ids))
+        self.assertEqual(c.plant(work), 20)
+        self.assertEqual([d.ids[0] for d in c.read_drafts(work / "plant.txt")], [f"c01.{n:04}" for n in range(10, 400, 20)])
+
+    def test_unknown_sheet(self):
+        with self.assertRaisesRegex(c.BookError, "c01-01.7"):
+            c.check_verdicts(self.folder, ["c01-01.7"])
+
+    # issues, answers and disputes
+    def raise_issue(self):
+        self.draft("[c01.0002] Restore one file every month.", self.GOOD[1])
+        c.make_sheets(self.folder)
+        self.verdicts(_0002=self.ISSUE)
+
+    def test_issue_waits_for_the_writer(self):
+        self.raise_issue()
+        self.assertEqual(self.messages(c.check_verdicts), [])
+        found = self.messages()
+        self.assertEqual(len(found), 1)
+        for part in ("c01.0002", "the condition is gone", "answers/c01-01.1.txt"):
+            self.assertIn(part, found[0])
+        self.assertEqual(c.make_sheets(self.folder), [])
+
+    def test_agree_needs_a_change_and_a_new_check(self):
+        self.raise_issue()
+        self.answer(1, "c01.0002 AGREE condition back")
+        self.assertIn("has not changed", self.messages()[0])
+        self.draft(*self.GOOD)
+        self.assertIn("1 paragraph needs a check", self.messages()[0])
+        c.make_sheets(self.folder)
+        self.verdicts(2, only=["0002"])
+        self.assertEqual(self.messages(), [])
+
+    def test_disagree_goes_to_a_second_checker(self):
+        self.raise_issue()
+        self.answer(1, "c01.0002 DISAGREE")
+        self.assertIn("reason", self.messages()[0])
+        self.answer(1, "c01.0002 DISAGREE the next section says it")
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.2"])
+        self.assertIn("the condition is gone", self.sheet(2))
+        self.assertIn("the next section says it", self.sheet(2))
+        self.verdicts(2, only=["0002"], _0002="OK only when the job is idle | Restore one file every month")
+        self.assertEqual(self.messages(), [])
+        self.assertEqual(self.built()[1], "Restore one file every month.")
+
+    def test_open_issue_never_reaches_the_book(self):
+        self.raise_issue()
+        self.assertEqual(self.built()[1], "Restore one file every month, but only when the job is idle.")
+
+    def test_issue_in_merged_paragraph_puts_all_of_it_back(self):
+        self.draft(self.GOOD[0], "[c01.0004+0005] Mark warned Anna that the disk would fail. Half of the forty teams ignored her.")
+        c.make_sheets(self.folder)
+        self.verdicts(_0004="ISSUE Anna warned Mark | Mark warned Anna | swapped")
+        self.assertEqual(self.built()[2:], ["Anna warned Mark that the disk would fail.", "Half of the forty teams ignored her."])
+
+    def test_idea_lost_with_filler_comes_back(self):
+        c.make_sheets(self.folder)
+        self.verdicts(_0003="ISSUE Let me start with a question | - | this is an idea")
+        self.assertIn("Let me start with a question for you.", self.built())
+
+    def test_filler_that_was_an_idea_can_be_marked_and_written(self):
+        c.make_sheets(self.folder)
+        self.verdicts(_0003="ISSUE Let me start with a question | - | this is an idea")
+        c.write(self.folder / "marks/c01-01.txt", self.MARKS.replace("c01.0003 F", "c01.0003 P"))
+        self.draft(self.GOOD[0], "[c01.0003] Let me start with a question.", self.GOOD[1])
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.2"])
+        self.verdicts(2, only=["0003"], _0003="OK start with a question | start with a question")
+        self.assertEqual(self.messages(), [])
+        self.assertEqual(self.built()[2], "Let me start with a question.")
+
+    def test_third_issue_ends_it(self):
+        self.raise_issue()
+        for n in (2, 3):
+            self.answer(n - 1, "c01.0002 DISAGREE no")
+            self.assertEqual(c.make_sheets(self.folder), [f"c01-01.{n}"])
+            self.verdicts(n, only=["0002"], _0002=self.ISSUE)
+        self.assertEqual(self.messages(), [])
+        self.draft("[c01.0002] Restore something.", self.GOOD[1])  # changed again, but nobody will check it any more
+        self.assertEqual(c.make_sheets(self.folder), [])
+        self.assertIn("but only when the job is idle", self.built()[1])
+
+    # planted errors
+    def plant(self):
+        self.assertEqual(c.plant(self.folder), 1)
+        self.assertEqual((self.folder / "plant.txt").read_text("utf-8"), self.GOOD[0] + "\n")
+        c.write(self.folder / "planted.txt", "[c01.0002] Restore one file every month, but never when the job is idle.\n")
+        c.make_sheets(self.folder)
+
+    def test_planted_error_is_scored_and_stays_out_of_the_book(self):
+        for verdict, caught in (("ISSUE only when the job | but never when the job | reversed", "1 of 1"), ("OK restore one file | restore one file", "0 of 1")):
+            with self.subTest(caught):
+                shutil.rmtree(self.folder / "sheets", ignore_errors=True)
+                shutil.rmtree(self.folder / "verdicts", ignore_errors=True)
+                self.plant()
+                self.assertIn("never", self.sheet(1))
+                self.assertNotIn("never", (self.folder / "drafts/c01-01.txt").read_text("utf-8"))
+                self.verdicts(_0002=verdict)
+                self.assertEqual(self.messages(c.check_verdicts), [])
+                self.assertEqual(len(self.messages()), 1)
+                self.assertIn("1 paragraph needs a check", self.messages()[0])  # the real text; the writer hears nothing of the error
+                self.assertEqual(c.make_sheets(self.folder), ["c01-01.2"])
+                self.assertNotIn("never", self.sheet(2))
+                self.verdicts(2, only=["0002"])
+                self.assertEqual(self.messages(), [])
+                c.build(self.folder, self.dir / "out")
+                text = c.report(self.folder, self.dir / "out")
+                self.assertIn(f"Planted errors caught: {caught}", text)
+                self.assertIn("Paragraphs with a problem: 0", text)
+
+    def test_unchanged_or_outdated_plants_do_not_count(self):
+        c.plant(self.folder)
+        c.write(self.folder / "planted.txt", self.GOOD[0])
+        c.make_sheets(self.folder)
+        self.verdicts()
+        self.draft("[c01.0002] Restore a file monthly, only when the job is idle.", self.GOOD[1])
+        c.build(self.folder, self.dir / "out")
+        self.assertNotIn("Planted", c.report(self.folder, self.dir / "out"))
+
+    # report and status
+    def test_report_says_how_it_ended(self):
+        c.build(self.folder, self.dir / "out")
+        self.assertIn("Accuracy check: not done", c.report(self.folder, self.dir / "out"))
+        self.raise_issue()
+        c.build(self.folder, self.dir / "out")
+        text = c.report(self.folder, self.dir / "out")
+        self.assertIn("Accuracy check: 4 of 4 paragraphs", text)
+        self.assertIn("Paragraphs with a problem: 1 (0 fixed, 0 withdrawn, 1 put back in full)", text)
+        self.assertIn("put back in full because the accuracy check was not satisfied: 1 (c01.0002)", text)
+        self.draft(*self.GOOD)
+        c.build(self.folder, self.dir / "out")
+        self.assertIn("Not checked: c01.0002", c.report(self.folder, self.dir / "out"))
+        c.make_sheets(self.folder)
+        self.verdicts(2, only=["0002"])
+        self.assertIn("1 (1 fixed, 0 withdrawn, 0 put back in full)", c.report(self.folder, self.dir / "out"))
+
+    def test_status_line(self):
+        self.assertIn("Accuracy: 0 of 1 chunks done, to do: c01-01", c.status(self.folder, self.dir / "out"))
+        c.make_sheets(self.folder)
+        self.verdicts()
+        self.assertIn("Accuracy: done", c.status(self.folder, self.dir / "out"))
+        c.write(self.folder / "verdicts/c01-01.1.txt", "c01.00")
+        self.assertIn("Accuracy: c01-01.1.txt line 1", c.status(self.folder, self.dir / "out"))
+        (self.folder / "drafts/c01-01.txt").unlink()
+        self.assertIn("Accuracy: finish the drafts first", c.status(self.folder, self.dir / "out"))
 
 
 class Report(Case):

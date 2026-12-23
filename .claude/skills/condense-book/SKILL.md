@@ -15,7 +15,7 @@ The result is the same book, shorter. It still sounds like the author, keeps eve
 
 Only EPUB files work for now. If the book was started before, `extract` changes nothing and prints the same folder. Run `python condense.py status WORK` and continue from the first line that is not done. Every result is a file, so nothing finished is lost.
 
-## The nine passes
+## The ten passes
 
 ### 1. Extract
 
@@ -85,7 +85,50 @@ One helper for the whole book:
 
 Then run `python condense.py check WORK drafts` once more.
 
-### 8. Rebuild
+### 8. Check the accuracy
+
+This comes after the last edit, so that the words that are checked are the words that are printed. A verdict belongs to the exact text it was given for. If anyone edits a paragraph later, for whatever reason, only that paragraph needs a new check: repeat steps b to d, not the whole pass.
+
+**The checker never repairs, and the writer never judges its own repair.**
+
+**a. Plant errors,** once per book, to measure how many the checkers find:
+
+```
+python condense.py plant WORK
+```
+
+> Read `.claude/skills/condense-book/plant.md` and follow it. Work folder: `WORK`.
+
+Do not show the errors to anyone, and do not tell a checker that there are any. They are only on the sheets, never in a draft.
+
+**b. Make the sheets,** the short version next to the original:
+
+```
+python condense.py sheets WORK
+```
+
+It prints their names, such as `c03-02.1`, for everything that still needs a check. If it prints "Nothing to check", go to d.
+
+**c. Check them.** One new helper per sheet, up to 5 at the same time, never one that wrote or reviewed that chapter. From the second round on sheets are short, so one helper can take up to 10.
+
+> Read `.claude/skills/condense-book/verify.md` and follow it. Work folder: `WORK`. Sheets: `c03-02.1`.
+
+Done when `python condense.py check WORK verdicts` prints "All good".
+
+**d. Let the writers answer.**
+
+```
+python condense.py check WORK accuracy
+```
+
+- **"All good":** this pass is done.
+- **A line with an issue:** send it back to the helper that wrote this chunk in pass 4, if you can still reach it. Otherwise start a new one:
+  > Read `.claude/skills/condense-book/answer.md` and follow it. Work folder: `WORK`. Chunk: `c03-02`.
+- **Only lines that say paragraphs "need a check":** go back to b. This always happens after the first round, because the paragraphs that carried a planted error have not been checked themselves yet.
+
+Do not settle a dispute yourself. A new checker sees both sides in the next round. This always ends: after its third issue a paragraph is not checked again. **The build puts the original back for every paragraph that still has an issue.**
+
+### 9. Rebuild
 
 ```
 python condense.py build WORK
@@ -93,13 +136,15 @@ python condense.py build WORK
 
 It prints the path of the new book. The original file is never changed.
 
-### 9. Report
+### 10. Report
 
 ```
 python condense.py report WORK
 ```
 
-Finish by showing the user the whole report as printed, where the new book is, and anything you decided or could not fix. The report is also saved next to the book.
+If the report says that paragraphs were not checked, go back to pass 8 first.
+
+Finish by showing the user the whole report as printed, where the new book is, and anything you decided or could not fix. Explain the planted errors in a sentence: how many of the known errors were caught. It is a rough number and a hopeful one, because real errors can be harder to see. If fewer than 8 in 10 were caught, say that the check was weak on this book. The report is also saved next to the book.
 
 ## When a check fails
 
