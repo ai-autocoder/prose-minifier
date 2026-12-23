@@ -91,13 +91,15 @@ This comes after the last edit, so that the words that are checked are the words
 
 **The checker never repairs, and the writer never judges its own repair.**
 
-**a. Plant errors,** once per book, to measure how many the checkers find:
+**a. Plant errors,** once for every full check, to measure how many the checkers find:
 
 ```
 python condense.py plant WORK
 ```
 
-> Read `.claude/skills/condense-book/plant.md` and follow it. Work folder: `WORK`.
+> Read `.claude/skills/condense-book/plant.md` and follow it. Work folder: `WORK`. Read `plant.txt`, write `planted.txt`.
+
+The command prints the names of the two files. From the second full check on they are `plant-2.txt` and `planted-2.txt`.
 
 Do not show the errors to anyone, and do not tell a checker that there are any. They are only on the sheets, never in a draft.
 
@@ -107,9 +109,11 @@ Do not show the errors to anyone, and do not tell a checker that there are any. 
 python condense.py sheets WORK
 ```
 
-It prints their names, such as `c03-02.1`, for everything that still needs a check. If it prints "Nothing to check", go to d.
+It prints their names, such as `c03-02.1`, and their length, for everything that still needs a check. A sheet has about 3,000 words at most, because a checker who reads more at a time misses more. If it prints "Nothing to check", go to d.
 
-**c. Check them.** One new helper per sheet, up to 5 at the same time, never one that wrote or reviewed that chapter. From the second round on sheets are short, so one helper can take up to 10.
+Under some paragraphs the script adds a `LOOK` line: a word that limits a claim, such as "often", is gone or new. The checker settles each one.
+
+**c. Check them.** New helpers, up to 5 at the same time, never one that wrote or reviewed that chapter. Give each one sheets of up to 6,000 words together.
 
 > Read `.claude/skills/condense-book/verify.md` and follow it. Work folder: `WORK`. Sheets: `c03-02.1`.
 
@@ -121,12 +125,25 @@ Done when `python condense.py check WORK verdicts` prints "All good".
 python condense.py check WORK accuracy
 ```
 
-- **"All good":** this pass is done.
+- **"All good":** every issue is settled. The line below it says whether the pass is done. See e.
 - **A line with an issue:** send it back to the helper that wrote this chunk in pass 4, if you can still reach it. Otherwise start a new one:
   > Read `.claude/skills/condense-book/answer.md` and follow it. Work folder: `WORK`. Chunk: `c03-02`.
 - **Only lines that say paragraphs "need a check":** go back to b. This always happens after the first round, because the paragraphs that carried a planted error have not been checked themselves yet.
 
 Do not settle a dispute yourself. A new checker sees both sides in the next round. This always ends: after its third issue a paragraph is not checked again. **The build puts the original back for every paragraph that still has an issue.**
+
+**e. Another full check, only if this one says so.** After "All good" the script prints what the full check found, and decides:
+
+- **"No other full check needed":** this pass is done.
+- **"The whole book needs another check":** the check found real problems in more than 5% of the paragraphs, or caught fewer than 3 in 4 of the planted errors. Where it found that many, it has missed some too. Run the command it prints, then start again at a, with new helpers for the checks:
+
+```
+python condense.py recheck WORK
+```
+
+- **"Stop, and tell the user":** three full checks were not enough. Do not start a fourth. Tell the user what the line says and let them decide. More checks rarely help then: the drafts themselves are the problem.
+
+A withdrawn issue does not count as a real problem. The user can always ask for another full check, whatever the script says.
 
 ### 9. Rebuild
 

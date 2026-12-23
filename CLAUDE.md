@@ -22,7 +22,7 @@ To continue a book that was started earlier, run `python condense.py status WORK
 | `.claude/skills/condense-book/plant.md` | Plant known errors, to measure the accuracy check |
 | `.claude/skills/condense-book/verify.md` | Accuracy check: compare the final text with the original, report only |
 | `.claude/skills/condense-book/answer.md` | The writer verifies each issue, then fixes it or disagrees |
-| `condense.py` | The script: `extract`, `check`, `plant`, `sheets`, `build`, `report`, `status` |
+| `condense.py` | The script: `extract`, `check`, `plant`, `sheets`, `recheck`, `build`, `report`, `status` |
 | `test_condense.py` | Its tests |
 | `.github/workflows/tests.yml` | Runs the tests on every push, on Linux and Windows |
 | `docs/superpowers/specs/` | The design: what was decided and why (only on this computer) |

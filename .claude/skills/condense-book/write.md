@@ -88,6 +88,17 @@ Loosely written paragraphs shrink to a third or a half this way. Dense ones hard
 - **E:** keep what makes the point convincing: who, what happened, how it turned out, and the one detail people remember. Cut the scenery.
 - **Steps, exercises and definitions:** keep every step and every part. Trim only the wording.
 
+### What is never padding
+
+Shorter must not mean stronger. These words are short and look harmless to cut, but without them the reader learns something the author did not say:
+
+- **Words that limit a claim:** can, may, might, often, usually, in general, typically, sometimes, some, most, tends to, seems. "Green tests can hide a broken build" is not "Green tests hide a broken build".
+- **Who says so:** "the idea is that", "she believes", "studies suggest", "according to". A reported view must not become the author's own, or a fact.
+- **Conditions and caveats:** only if, unless, except, "it depends on the context". A caveat is not a repeat because it is short.
+- **Every part of a result, a definition or a list of effects.** If something has two effects, both stay. "Or simply" at the end of a list often holds the most important one.
+
+If a sentence gets long, drop another sentence whole. Do not save words here.
+
 ### A loosely written paragraph
 
 ```
@@ -144,5 +155,6 @@ The advice is there, but not the reasons: why finished work gets polite answers,
 
 1. **Cut your own draft once more.** A first draft always keeps too much, because every sentence sounds fine on its own. Read it section by section: do two of your paragraphs in a row develop the same idea? Merge them. For each sentence of yours, name what the reader would lose without it. If the answer is only "it says it more fully" or "it sounds nice", drop it.
 2. Go through the marks. For every P and E, find the words in your draft that make the point. Put back a reason or a condition that got lost.
-3. Run `python condense.py check WORK drafts CHUNK`. Fix what it reports, at most twice. **FAIL** has to be fixed. **FLAG** means unusual. If the draft is flagged as too long, go through it once more with the sentence test above. If it is flagged as too short, look for a reason or a condition you dropped. Do not pad, and do not cut a sentence that passes the test, just to reach the number. The check is a wide net, not a goal: a draft can pass it and still be padded.
-4. Reply with the last output of the check and, for each FLAG that stays, one line saying why. Nothing else.
+3. Run `python condense.py check WORK wording CHUNK`. A script compares each of your sentences with the original one it seems to come from, and lists the limiting words that are `gone` or `new`. **Settle every line:** go to the two sentences and ask whether yours now claims more, less or something broader than the author did. If so, put the author's word back. Often it is fine, because the word went with something you rightly cut. Do not put words back only to empty the list. The script knows only English words, and it cannot see a lost reason or a lost second effect: you have to.
+4. Run `python condense.py check WORK drafts CHUNK`. Fix what it reports, at most twice. **FAIL** has to be fixed. **FLAG** means unusual. If the draft is flagged as too long, go through it once more with the sentence test above. If it is flagged as too short, look for a reason or a condition you dropped. Do not pad, and do not cut a sentence that passes the test, just to reach the number. The check is a wide net, not a goal: a draft can pass it and still be padded.
+5. Reply with the last output of the drafts check and, for each FLAG that stays, one line saying why. Then one line: how many wording hints there were, and in how many places you put a word back. Nothing else.

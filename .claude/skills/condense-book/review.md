@@ -26,6 +26,9 @@ Look closely at:
 
 - a bracket with three or more numbers: is one of them only there for show?
 - conditions, exceptions and numbers: "only when", "except", "half of"
+- words that limit a claim: "can", "may", "often", "usually", "tends to". Does the draft now claim more than the author did?
+- a view the author only reports ("the idea is that", "she believes") that now sounds like a fact
+- a result, a definition or a list of effects of which one part is gone
 - the reason behind a claim, when only the claim is left
 - who did what: names and causes can get swapped when paragraphs are merged
 - quotations from other people: each word must be in the original, with … where words were cut in the middle
@@ -44,4 +47,4 @@ Do not polish sentences that work, shorten further, or add anything the book doe
 
 ## Before you finish
 
-Run `python condense.py check WORK drafts` followed by the chunks of this chapter. Fix what it reports about your changes. Reply with one line per change: the number, and what was missing or wrong. If nothing was, say so.
+Run `python condense.py check WORK wording` followed by the chunks of this chapter. It lists limiting words that are gone or new. The writer has already judged them, so only look for the ones where the claim did change. Then run `python condense.py check WORK drafts` with the same chunks. Fix what it reports about your changes. Reply with one line per change: the number, and what was missing or wrong. If nothing was, say so.

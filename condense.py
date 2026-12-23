@@ -587,7 +587,7 @@ DRIFT, DRIFT_WORDS = 1 / 5, 20  # how far off a draft may be: a fifth, or 20 wor
 @dataclass
 class Issue:
     chunk: str
-    level: str  # FAIL: has to be fixed | FLAG: fix it or give a reason
+    level: str  # FAIL: has to be fixed | FLAG: fix it or give a reason | LOOK: a hint to judge
     message: str
 
 
@@ -798,10 +798,72 @@ def check_drafts(work: Path, chunks: list[str] | None = None, record=True) -> li
     return issues
 
 
+# ---------- Words that limit a claim: a script can see that "often" is gone, not whether it matters
+
+# shortcut: English only, add a list per language when a book in another language comes up
+LIMITS = set("""can could may might often usually generally general normally typically sometimes occasionally mostly mainly largely
+primarily some many most few several almost nearly around roughly approximately likely unlikely probably possibly perhaps maybe
+seem appear apparently tend suggest said according slightly somewhat relatively fairly
+partly not never without unless except only if until always all every none necessarily least merely rarely seldom frequently
+commonly potentially certain""".split())
+SAME = {"no": "not", "cannot": "not", "seems": "seem", "seemed": "seem", "appears": "appear", "appeared": "appear", "tends": "tend",
+        "tended": "tend", "suggests": "suggest", "suggested": "suggest"}
+LITTLE = set("""a an the of to in on at for and or but is are was were be been it its this that these those they them their he she his
+her you your we our i as with by from so then than do does did have has had will""".split())  # says nothing about the topic
+
+
+def lost_limits(short: str, originals: list[str]) -> list[tuple[str, str]]:
+    """For every condensed sentence: the limiting words that are gone or new, and the original sentence it comes from."""
+    def tokens(text):
+        found = re.findall(r"[a-z0-9]+(?:'[a-z]+)?", text.lower().replace("’", "'"))
+        return ["not" if w.endswith("n't") else SAME.get(w, w) for w in found]
+
+    def sentences(text):
+        return [s.strip() for s in re.split(r"(?<=[.!?])[”\"')]*\s+|—", visible(text)) if len(tokens(s)) > 2]
+
+    topic = lambda text: {w[:6] for w in tokens(text)} - {w[:6] for w in LIMITS | LITTLE}
+    source, found = [s for o in originals for s in sentences(o)], []
+    for sentence in sentences(short):
+        about = topic(sentence)
+        best = max(source, key=lambda s: (len(about & topic(s)), -len(topic(s))), default="")
+        if not about or len(about & topic(best)) < len(about) / 2:
+            continue
+        was, now = tokens(best), tokens(sentence)
+        gone = [w for w in dict.fromkeys(was) if w in LIMITS and w not in now]
+        new = [w for w in dict.fromkeys(now) if w in LIMITS and w not in was]
+        if "will" in now and not any(w == "will" or w.endswith("'ll") for w in was):
+            new.append("will")
+        if gone or new:
+            found.append(("; ".join(f"{name}: {', '.join(x)}" for name, x in (("gone", gone), ("new", new)) if x), best))
+    return found
+
+
+def check_wording(work: Path, chunks: list[str] | None = None) -> list[Issue]:
+    """Hints for the writer, who has to judge each one. Most are harmless."""
+    work, issues = Path(work), []
+    by_id = {b.id: b for b in open_work(work).blocks}
+    for chunk in pick_chunks(work, chunks):
+        path = work / f"drafts/{chunk}.txt"
+        if not path.exists():
+            issues.append(Issue(chunk, "FAIL", NOT_YET))
+            continue
+        for d in read_drafts(path):
+            for what, sentence in lost_limits(d.text, [by_id[i].text for i in d.ids if i in by_id]):
+                home = next(i for i in d.ids if i in by_id and sentence in visible(by_id[i].text))
+                issues.append(Issue(chunk, "LOOK", f"{home} {what} — {sentence}"))
+    return issues
+
+
 # ---------- Checking the meaning: sheets for a checker, verdicts, answers of the writer
 
-PLANTED = 20      # known errors, to measure how many the checkers catch
-LAST_ISSUE = 3    # after this many issues a paragraph goes back to the original
+PLANTED = 20          # known errors, to measure how many the checkers catch
+LAST_ISSUE = 3        # after this many issues a paragraph goes back to the original
+SHEET_WORDS = 3000    # a checker who reads more at a time misses more
+# When the whole book needs another full check. Measured on one book so far: a check that found real problems in 10% of the
+# paragraphs, and caught 16 of 20 planted errors, still left some behind.
+REPEAT_SHARE = 0.05   # real problems in more than this share of the paragraphs
+REPEAT_CAUGHT = 0.75  # or less than this share of the planted errors caught
+FULL_CHECKS = 3       # then stop, and let the user decide
 
 
 @dataclass
@@ -825,6 +887,8 @@ class Accuracy:
     raised: Counter = field(default_factory=Counter)                # how often a paragraph had an issue
     first: dict[str, str] = field(default_factory=dict)             # the text its first issue was about
     planted: dict[tuple[str, ...], bool] = field(default_factory=dict)  # planted error -> was it caught?
+    round: int = 1                                                  # the full check of the book this is about
+    found: dict[str, str] = field(default_factory=dict)             # like first, for this full check only
 
     def put_back(self, i: str) -> bool:
         """The build uses the original for these: something is wrong, or it was wrong too often."""
@@ -841,7 +905,24 @@ class Accuracy:
 
 def sheet_names(work: Path, chunk: str) -> list[str]:
     """The sheets of a chunk in order: c03-02.1, c03-02.2, ..."""
-    return sorted((f.stem for f in (Path(work) / "sheets").glob(f"{chunk}.*.txt")), key=lambda x: int(x.split(".")[1]))
+    return sorted((f.stem for f in (Path(work) / "sheets").glob(f"{chunk}.*.txt")), key=sheet_number)
+
+
+def sheet_number(name: str) -> int:
+    return int(name.split(".")[1])
+
+
+def full_checks(work: Path) -> tuple[int, dict[str, int]]:
+    """Which full check of the book this is, and the last sheet of every chunk before it began."""
+    path = Path(work) / "checks.txt"
+    rows = [line.split() for _, line in lines_of(path)] if path.exists() else []
+    now = max((int(n) for n, _, _ in rows), default=1)
+    return now, {chunk: int(sheet) for n, chunk, sheet in rows if int(n) == now}
+
+
+def plant_files(work: Path, n: int) -> list[Path]:
+    """Every full check has its own planted errors."""
+    return [Path(work) / f"{name}{f'-{n}' * (n > 1)}.txt" for name in ("plant", "planted")]
 
 
 def read_sheet(work: Path, name: str) -> dict[str, Row]:
@@ -906,13 +987,15 @@ def wrong_verdicts(rows: dict[str, Row], verdicts) -> dict[str, str]:
     return wrong
 
 
-def planted_errors(work: Path) -> dict[tuple[str, ...], tuple[str, str]]:
-    """Paragraph -> (its text, the text with an error in it)."""
-    paths = [Path(work) / name for name in ("plant.txt", "planted.txt")]
-    if not all(p.exists() for p in paths):
-        return {}
-    was, now = ({tuple(d.ids): d.text for d in read_drafts(p)} for p in paths)
-    return {ids: (was[ids], text) for ids, text in now.items() if ids in was and text != was[ids]}
+def planted_errors(work: Path, only: int = 0) -> dict[tuple[str, ...], tuple[str, str]]:
+    """Paragraph -> (its text, the text with an error in it), of one full check or of all."""
+    planted = {}
+    for n in [only] if only else range(1, full_checks(work)[0] + 1):
+        paths = plant_files(work, n)
+        if all(p.exists() for p in paths):
+            was, now = ({tuple(d.ids): d.text for d in read_drafts(p)} for p in paths)
+            planted |= {ids: (was[ids], text) for ids, text in now.items() if ids in was and text != was[ids]}
+    return planted
 
 
 def judge(work: Path, book: Book) -> Accuracy:
@@ -921,6 +1004,7 @@ def judge(work: Path, book: Book) -> Accuracy:
     kinds = {b.id: b.kind for b in book.blocks}
     repeats, _ = read_plan(work)
     planted = planted_errors(work)
+    a.round, before = full_checks(work)
     for chunk, ids in main_chunks(work).items():
         if not ((work / f"marks/{chunk}.txt").exists() and (work / f"drafts/{chunk}.txt").exists()):
             continue
@@ -942,6 +1026,10 @@ def judge(work: Path, book: Book) -> Accuracy:
                 if issues:
                     a.raised[i] += 1
                     a.first.setdefault(i, row.short)
+                if sheet_number(name) <= before.get(chunk, 0):
+                    continue  # an earlier full check
+                if issues:
+                    a.found.setdefault(i, row.short)
                 if row.short == now.get(i):
                     a.last[i] = Verdict(name, issues, answers.get(i, ("", "")))
     return a
@@ -950,15 +1038,19 @@ def judge(work: Path, book: Book) -> Accuracy:
 def plant(work: Path) -> int:
     """Choose paragraphs all over the book for the planted errors: one in ten, at most PLANTED."""
     work = Path(work)
+    now = full_checks(work)[0]
+    used = {i for n in range(1, now) for ids in planted_errors(work, n) for i in ids}
     drafts = [d for k in pick_chunks(work, None) if (work / f"drafts/{k}.txt").exists() for d in read_drafts(work / f"drafts/{k}.txt")]
-    long = [d for d in drafts if words(d.text) >= 12]
+    long = [d for d in drafts if words(d.text) >= 12 and not used & set(d.ids)]
     n = min(PLANTED, -(-len(long) // 10))
-    write(work / "plant.txt", "".join(f"[{'+'.join(d.ids)}] {d.text}\n" for d in (long[((2 * k + 1) * len(long) - 1) // (2 * n)] for k in range(n))))
+    chosen, planted = plant_files(work, now)
+    planted.unlink(missing_ok=True)
+    write(chosen, "".join(f"[{'+'.join(d.ids)}] {d.text}\n" for d in (long[((2 * k + 1) * len(long) - 1) // (2 * n)] for k in range(n))))
     return n
 
 
 def make_sheets(work: Path, chunks: list[str] | None = None) -> list[str]:
-    """A sheet for every chunk with something to check. A sheet nobody has worked on yet is replaced."""
+    """Sheets of about SHEET_WORDS for every chunk with something to check. A sheet without verdicts is replaced."""
     work, names = Path(work), []
     picked, book = pick_chunks(work, chunks), open_work(work)
     a, by_id, planted = judge(work, book), {b.id: b for b in book.blocks}, planted_errors(work)
@@ -966,14 +1058,15 @@ def make_sheets(work: Path, chunks: list[str] | None = None) -> list[str]:
         if chunk not in a.now:
             raise BookError(f"Not ready to check: no marks or draft yet for {chunk}")
         old = sheet_names(work, chunk)
-        if old and not (work / f"verdicts/{old[-1]}.txt").exists():
-            (work / f"sheets/{old.pop()}.txt").unlink()
+        for name in [n for n in old if not (work / f"verdicts/{n}.txt").exists()]:
+            (work / f"sheets/{name}.txt").unlink()
+            old.remove(name)
         todo = set(a.to_check(chunk))
         if not todo:
             continue
         marks = read_marks(work / f"marks/{chunk}.txt")
         group = {i: d.ids for d in read_drafts(work / f"drafts/{chunk}.txt") for i in d.ids}
-        parts, heading, done = [], "", set()
+        entries, heading, done = [], "", set()
         for i in ids:
             if marks.get(i, ("P",))[0] == "H":
                 heading = f"# {by_id[i].text}"
@@ -982,24 +1075,79 @@ def make_sheets(work: Path, chunks: list[str] | None = None) -> list[str]:
             here = [x for x in group.get(i, [i]) if x in todo]
             done |= set(here)
             short = a.now[chunk][i]
-            if not old and planted.get(tuple(group.get(i, ())), ("", ""))[0] == short != "":
-                short = planted[tuple(group[i])][1]
+            error = tuple(group.get(i, ()))
+            if error not in a.planted and planted.get(error, ("", ""))[0] == short != "":
+                short = planted[error][1]
+            hints = lost_limits(short, [by_id[x].text for x in group.get(i, [i])])
             part = f"[{'+'.join(group[i])}] {short}\n" if short else "[left out]\n"
             for x in here:
                 part += f"  {x} {by_id[x].text}\n"
+                part += "".join(f"  LOOK {what} — {sentence}\n" for what, sentence in hints if sentence in visible(by_id[x].text))
                 if x in a.last:  # a dispute: both sides, for the checker who decides
                     part += "".join(f"  RAISED: {issue}\n" for issue in a.last[x].issues) + f"  WRITER DISAGREES: {a.last[x].answer[1]}\n"
-            parts += [f"{heading}\n"] * bool(heading) + [part]
-            heading = ""
-        names.append(f"{chunk}.{len(old) + 1}")
-        write(work / f"sheets/{names[-1]}.txt", "\n".join(parts))
+            entries.append((heading, part))
+        sheets, size = [], 0
+        for heading, part in entries:
+            if not sheets or size + words(part) > SHEET_WORDS:
+                sheets.append([])
+                size, last = 0, ""
+            sheets[-1] += [f"{heading}\n"] * (heading != last) + [part]
+            size, last = size + words(part), heading
+        for n, parts in enumerate(sheets, sheet_number(old[-1]) + 1 if old else 1):
+            names.append(f"{chunk}.{n}")
+            write(work / f"sheets/{names[-1]}.txt", "\n".join(parts))
     return names
+
+
+def recheck(work: Path) -> int:
+    """Start another full check: from here on, the verdicts there are no longer count."""
+    work = Path(work)
+    if check_accuracy(work):
+        raise BookError("Finish the check of the accuracy first: python condense.py check WORK accuracy")
+    n, path = full_checks(work)[0] + 1, work / "checks.txt"
+    lines = [f"{n} {chunk} {sheet_number(names[-1]) if (names := sheet_names(work, chunk)) else 0}\n" for chunk in main_chunks(work)]
+    write(path, (path.read_text("utf-8") if path.exists() else "") + "".join(lines))
+    return n
+
+
+def summary(work: Path, a: Accuracy) -> tuple[str, float, float]:
+    """What the present full check found, the share of paragraphs with a real problem, and of planted errors caught."""
+    now = {i: text for chunk in a.now.values() for i, text in chunk.items()}
+    real = sum(now[i] != text or a.put_back(i) for i, text in a.found.items() if i in now)  # the others were withdrawn
+    planted = [a.planted[ids] for ids in planted_errors(work, a.round) if ids in a.planted]
+    share, caught = real / max(1, len(now)), sum(planted) / len(planted) if planted else 1
+    text = f"Full check {a.round}: real problems in {real} of {len(now)} paragraphs ({share:.0%})"
+    text += f", {sum(planted)} of {len(planted)} planted errors caught" if planted else ""
+    return text, share, caught
+
+
+def still_there(work: Path, a: Accuracy) -> int:
+    """A rough guess: if the check missed real problems as often as planted ones, this many paragraphs still have one."""
+    _, share, _ = summary(work, a)
+    planted = [a.planted[ids] for ids in planted_errors(work, a.round) if ids in a.planted]
+    caught = (sum(planted) + 1) / (len(planted) + 2)  # 20 of 20 does not prove that nothing gets through
+    return max(1, round(share * sum(map(len, a.now.values())) * (1 - caught) / caught))
+
+
+def advice(work: Path) -> str:
+    """Once a full check is finished: what it found, and whether the book needs another one."""
+    if check_accuracy(work):
+        return ""
+    a = judge(work, open_work(work))
+    text, share, caught = summary(work, a)
+    if share <= REPEAT_SHARE and caught >= REPEAT_CAUGHT:
+        return f"{text}. No other full check needed."
+    why = " and ".join([f"more than {REPEAT_SHARE:.0%} real problems"] * (share > REPEAT_SHARE)
+                       + [f"less than {REPEAT_CAUGHT:.0%} of the planted errors caught"] * (caught < REPEAT_CAUGHT))
+    if a.round >= FULL_CHECKS:
+        return f"{text}. Still {why}, after {a.round} full checks: stop, and tell the user."
+    return f"{text}. That is {why}, so the whole book needs another check: python condense.py recheck {Path(work).as_posix()}"
 
 
 def check_verdicts(work: Path, sheets: list[str] | None = None) -> list[Issue]:
     """Did the checker judge every paragraph on the sheet, with quotes that are really there?"""
     work, issues = Path(work), []
-    for name in sheets or [n[-1] for k in pick_chunks(work, None) if (n := sheet_names(work, k))]:
+    for name in sheets or [n for k in pick_chunks(work, None) for n in sheet_names(work, k)]:
         if not (work / f"sheets/{name}.txt").exists():
             raise BookError(f"There is no sheet {name} in {work}")
         if not (work / f"verdicts/{name}.txt").exists():
@@ -1039,7 +1187,7 @@ def check_accuracy(work: Path, chunks: list[str] | None = None) -> list[Issue]:
     return issues
 
 
-def accuracy_report(a: Accuracy) -> str:
+def accuracy_report(work: Path, a: Accuracy) -> str:
     now = {i: text for chunk in a.now.values() for i, text in chunk.items()}
     if not (a.last or a.raised or a.planted):
         return "Accuracy check: not done\n"
@@ -1053,9 +1201,12 @@ def accuracy_report(a: Accuracy) -> str:
     text += f" ({len(right) - withdrawn} fixed, {withdrawn} withdrawn, {back} put back in full)\n" if found else "\n"
     if unchecked:
         text += f"  Not checked: {', '.join(unchecked)}\n"
+    text += f"  {summary(work, a)[0]}\n"
     if a.planted:
         missed = ["+".join(ids) for ids, caught in a.planted.items() if not caught]
         text += f"  Planted errors caught: {len(a.planted) - len(missed)} of {len(a.planted)}{' (missed: ' * bool(missed)}{', '.join(missed)}{')' * bool(missed)}\n"
+    if not unchecked and any(ids in a.planted for ids in planted_errors(work, a.round)):
+        text += f"  Rough estimate of paragraphs that still have a problem nobody saw: {still_there(work, a)}\n"
     return text
 
 
@@ -1565,7 +1716,7 @@ def report(work: Path, out_dir=Path("output")) -> str:
     doubted = [message for _, stage, level, message in lines if (stage, level) == ("build", "DOUBT")]
     if doubted:
         text += f"Points put back in full because the accuracy check was not satisfied: {len(doubted)} ({', '.join(doubted)})\n"
-    text += accuracy_report(judge(work, before))
+    text += accuracy_report(work, judge(work, before))
     text += f"Repeats merged: {len(read_plan(work)[0])}\n"
     for _, stage, level, message in lines:
         if (stage, level) == ("build", "REMOVED"):
@@ -1587,7 +1738,7 @@ def status(work: Path, out_dir=Path("output")) -> str:
     drafts = [] if marks else check_drafts(work, record=False)
     try:
         accuracy = ("Accuracy: finish the drafts first" if marks or any(i.level == "FAIL" for i in drafts)
-                    else line("Accuracy", check_accuracy(work)))
+                    else line("Accuracy", check_accuracy(work)) + f". {advice(work)}".rstrip(". "))
     except BookError as e:
         accuracy = f"Accuracy: {e}"
     out = finished_book(open_work(work).path, out_dir)
@@ -1612,12 +1763,13 @@ def main() -> int:
     commands.add_parser("build", help="put the drafts into a copy of the book").add_argument("work", type=Path)
     check = commands.add_parser("check", help="check what the agent wrote")
     check.add_argument("work", type=Path)
-    check.add_argument("stage", choices=("marks", "drafts", "verdicts", "accuracy"))
+    check.add_argument("stage", choices=("marks", "drafts", "wording", "verdicts", "accuracy"))
     check.add_argument("chunks", nargs="*", help="only these chunks, such as c08-01 (for verdicts: sheets, such as c08-01.1)")
     commands.add_parser("plant", help="choose paragraphs for planted errors, to measure the accuracy check").add_argument("work", type=Path)
     sheets = commands.add_parser("sheets", help="put the drafts next to the original, for the accuracy check")
     sheets.add_argument("work", type=Path)
     sheets.add_argument("chunks", nargs="*", help="only these chunks, such as c08-01")
+    commands.add_parser("recheck", help="start another accuracy check of the whole book").add_argument("work", type=Path)
     commands.add_parser("report", help="compare the length of the original and the condensed book").add_argument("work", type=Path)
     commands.add_parser("status", help="show what is left to do").add_argument("work", type=Path)
     args = parser.parse_args()
@@ -1626,7 +1778,7 @@ def main() -> int:
             work = extract(args.epub)
             print(f"{work}\n\n{(work / 'chapters.tsv').read_text('utf-8')}\n{len(main_chunks(work))} chunks to condense")
         elif args.command == "check":
-            stages = {"marks": check_marks, "drafts": check_drafts, "verdicts": check_verdicts, "accuracy": check_accuracy}
+            stages = {"marks": check_marks, "drafts": check_drafts, "wording": check_wording, "verdicts": check_verdicts, "accuracy": check_accuracy}
             issues = stages[args.stage](args.work, args.chunks or None)
             for i in issues:
                 print(f"{i.level} {i.chunk}: {i.message}")
@@ -1636,14 +1788,20 @@ def main() -> int:
             if args.stage == "marks" and not args.chunks:
                 total, filler, expected = forecast(args.work)
                 print(f"{filler / total:.0%} of {total:,} words is filler. Expected length: about {expected:,} words ({expected / total:.0%}).")
+            if args.stage == "accuracy" and not args.chunks:
+                print(advice(args.work))
         elif args.command == "plant":
-            print(f"Paragraphs chosen: {plant(args.work)}, in {args.work / 'plant.txt'}")
+            chosen, planted = plant_files(args.work, full_checks(args.work)[0])
+            print(f"Paragraphs chosen: {plant(args.work)}, in {chosen}. Write the errors to {planted}")
+        elif args.command == "recheck":
+            print(f"Full check {recheck(args.work)} of the whole book: plant new errors, then make the sheets")
         elif args.command == "sheets":
             names = make_sheets(args.work, args.chunks or None)
             hidden = planted_errors(args.work)
             on = sum(text == row.short for n in names for ids, (_, text) in hidden.items()
                      for i, row in read_sheet(args.work, n).items() if i == ids[0])
-            print("\n".join([*names, f"Sheets: {len(names)}, planted errors on them: {on}"]) if names else "Nothing to check")
+            size = lambda n: words((args.work / f"sheets/{n}.txt").read_text("utf-8"))
+            print("\n".join([*(f"{n}  {size(n):,} words" for n in names), f"Sheets: {len(names)}, planted errors on them: {on}"]) if names else "Nothing to check")
         elif args.command == "build":
             print(build(args.work))
         elif args.command == "report":

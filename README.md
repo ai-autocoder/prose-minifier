@@ -50,6 +50,7 @@ flowchart TB
     subgraph three [3. Check the accuracy]
         direction LR
         J[Sheets] --> K[Compare with the original] -- issue --> L[Writer fixes or disagrees] --> J
+        K -- all settled --> M{Too many problems?} -- yes, check all again --> J
     end
     subgraph four [4. Make the new book]
         direction LR
@@ -57,7 +58,7 @@ flowchart TB
     end
     one --> two --> three --> four
     classDef script fill:#1f6feb,color:#fff,stroke:#1f6feb
-    class A,E,H,I,J script
+    class A,E,H,I,J,M script
 ```
 
 Blue steps are the script. The others are the agent.
@@ -68,7 +69,9 @@ Blue steps are the script. The others are the agent.
 - **The writer never reviews its own work.** A separate helper compares each chapter with the original.
 - **The final text is checked, with proof.** After the last edit, a new helper compares every paragraph with the original in both directions and quotes both sides. The script checks that the quotes are real. A later edit makes that paragraph, and only that one, unchecked again.
 - **The checker reports, the writer decides, a new checker confirms.** The checker changes nothing. The writer verifies each issue, then fixes it or says why not. If they cannot settle it, the original paragraph goes back in.
-- **The check is measured.** Up to 20 known errors are planted on the sheets the checkers read, never in the book, and the report says how many were caught.
+- **Lost "often" and "may" are found by the script.** It compares each sentence with the original and lists the limiting words that are gone. The writer settles each one, and the checker sees them too. A script can see that a word is gone, not whether it matters.
+- **The check is measured.** Up to 20 known errors, most of them subtle, are planted on the sheets the checkers read, never in the book, and the report says how many were caught.
+- **A poor result means another full check.** If a check finds real problems in more than 5% of the paragraphs, or catches fewer than 3 in 4 planted errors, the whole book is checked again by new helpers, at most three times.
 - **Every result is a file.** An interrupted run continues where it stopped.
 
 ## Results so far
@@ -90,6 +93,17 @@ The trials changed the instructions more than the code:
 - At first every book came out at 5 to 8% filler, padded or not, because paragraphs were judged one at a time. Requiring a reason for each cut separated them.
 - Reviewers who compared drafts only with the labels missed ideas the labels had missed. Now they read the original too. In a test with one gap left in on purpose, a new reviewer found it and four more.
 
+**The first whole book** had 43,000 words and kept 61% of them. Its accuracy checks taught the most:
+
+| Check of the whole book | Paragraphs with a real problem | Planted errors caught |
+|---|---:|---:|
+| First: long sheets, mostly obvious planted errors | 1 of 657 | 19 of 20 |
+| Second: short sheets, hints from the script, subtle planted errors | 67 of 679 | 16 of 20 |
+
+The first check looked excellent and was not. It caught what is easy to see, and passed 1 paragraph in 10 with a small loss: "can" or "usually" gone, one of two effects missing, a reported view turned into a fact. So the second way is now the only way.
+
+The writers' instructions changed too: they now name the words that are never padding. One chapter of 79 paragraphs was written again with them. The first version, already reviewed once, turned out to have a real problem in 11 paragraphs. The new one, not reviewed yet, had 2 after one check. It is about 10% longer. One chapter is too little to be sure.
+
 The rebuild was tested on a 211,000-word public-domain book. With nothing cut, every word came back. With a third of the paragraphs removed, [EPUBCheck](https://www.w3.org/publishing/epubcheck/), the standard EPUB validator, found no errors that were not in the original.
 
 ## Use it
@@ -106,8 +120,10 @@ The script also works on its own:
 python condense.py extract book.epub    # number the paragraphs, split into chunks
 python condense.py status WORK          # what is done, what is left
 python condense.py check WORK drafts    # find skipped points and invented names
+python condense.py check WORK wording   # list lost words such as "often" and "may"
 python condense.py sheets WORK          # put the short version next to the original
 python condense.py check WORK accuracy  # find paragraphs with an open issue or no check
+python condense.py recheck WORK         # check the accuracy of the whole book again
 python condense.py build WORK           # write the new EPUB
 python condense.py report WORK          # length before and after, by chapter
 ```
@@ -117,8 +133,9 @@ python condense.py report WORK          # length before and after, by chapter
 ## Limits
 
 - **The script proves that a point is claimed, not that its meaning survived.** That depends on the agents that review and check it. The planted errors measure how many mistakes they catch, but real mistakes can be harder to see than planted ones, so read the number as an upper limit.
-- The accuracy check is new. It has not been run on a real book yet, so there is no catch rate to report.
-- Only single chapters have been condensed so far, not yet a whole book.
+- **Some small losses will remain.** On the one book measured, a full check missed about 1 in 5 subtle errors. The report gives a rough estimate of what is left.
+- The limits for another full check (5%, 3 in 4) come from that one book and may need adjusting.
+- The list of limiting words is English. In other languages the script gives no hints, and only the helpers look.
 - EPUB only. Copy-protected files are refused.
 - Made for books you learn from, such as technical, science, history, business and academic books. Not for novels.
 

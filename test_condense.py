@@ -7,6 +7,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 from urllib.parse import quote
 
 import condense as c
@@ -740,6 +741,42 @@ class Checks(Case):
         self.assertEqual(c.forecast(work), (100, 20, 52))  # words, filler words, expected words: 60 * 0.7 + 20 * 0.5
 
 
+class Limits(Case):
+    """Words that limit a claim, such as "often": which ones did the short version lose?"""
+
+    def test_lost_and_new_words(self):
+        for short, original, found in (
+                ("Green tests hide a broken build.", "Green tests can often hide a broken build.", "gone: can, often"),
+                ("A full disk will stop the job.", "A full disk might stop the job.", "gone: might; new: will"),
+                ("The alarm is about the disk.", "In general, the alarm is about the disk: check it first.", "gone: general"),
+                ("Every team skips the restore test.", "Many teams skip the restore test.", "gone: many; new: every"),
+                ("The backup reads the disk.", "The backup doesn’t read the disk.", "gone: not")):
+            with self.subTest(short):
+                self.assertEqual(c.lost_limits(short, [original]), [(found, original)])
+
+    def test_nothing_to_report(self):
+        for short, original in (("Green tests can hide a broken build.", "And yet green tests can hide a badly broken build."),
+                                ("The job *can* fail.", "The job can fail."),
+                                ("We’ll restore a file.", "We will restore a file."),
+                                ("No test seems to see it.", "It does not seem that a test can’t see it."),
+                                ("Restore one file.", "Perhaps the weather was nicer in those days."), ("", "It may rain.")):
+            with self.subTest(short):
+                self.assertEqual(c.lost_limits(short, [original]), [])
+
+    def test_the_sentence_it_comes_from(self):
+        originals = ["Disks fail. Tapes may stretch in a warm room.", "Tapes are cheap."]
+        self.assertEqual(c.lost_limits("Disks fail. Tapes stretch in a warm room.", originals), [("gone: may", "Tapes may stretch in a warm room.")])
+
+    def test_check_wording(self):
+        work = self.work({"a.xhtml": "<p>Tapes may stretch in a warm room.</p><p>Disks fail without a warning.</p>"})
+        c.write(work / "marks/c01-01.txt", "c01.0001 P tapes\nc01.0002 P disks\n")
+        self.assertEqual([i.message for i in c.check_wording(work)], [c.NOT_YET])
+        c.write(work / "drafts/c01-01.txt", "[c01.0001+0002] Tapes stretch in a warm room. Disks fail without a warning.")
+        issues = c.check_wording(work, ["c01-01"])
+        self.assertEqual([(i.level, i.message) for i in issues], [("LOOK", "c01.0001 gone: may — Tapes may stretch in a warm room.")])
+        self.assertFalse((work / "log.tsv").exists())  # a hint is not a failed check
+
+
 class Accuracy(Case):
     BODY = ("<h1>Top</h1><p>Restore one file every month, but only when the job is idle.</p><p>Let me start with a question for you.</p>"
             "<p>Anna warned Mark that the disk would fail.</p><p>Half of the forty teams ignored her.</p>")
@@ -793,6 +830,33 @@ class Accuracy(Case):
         self.assertEqual(self.messages(c.check_verdicts), [])
         self.assertEqual(self.messages(), [])
         self.assertEqual(c.make_sheets(self.folder), [])
+
+    def test_long_chunk_gets_several_sheets(self):
+        with mock.patch.object(c, "SHEET_WORDS", 45):
+            self.assertEqual(c.make_sheets(self.folder), ["c01-01.1", "c01-01.2"])
+        self.assertIn("c01.0002", self.sheet(1))
+        self.assertTrue(self.sheet(2).startswith("# Top\n\n"))  # each sheet names its section
+        self.assertIn("[c01.0004+c01.0005]", self.sheet(2))        # a merged paragraph is never split
+        self.verdicts(1, only=["0002", "0003"])
+        self.assertEqual([i.chunk for i in c.check_verdicts(self.folder)], ["c01-01.2"])
+        self.verdicts(2, only=["0004", "0005"])
+        self.assertEqual(self.messages(c.check_verdicts), [])
+        self.assertEqual(self.messages(), [])
+
+    def test_sheet_without_verdicts_is_replaced_and_numbers_are_not_reused(self):
+        with mock.patch.object(c, "SHEET_WORDS", 45):
+            c.make_sheets(self.folder)
+        self.verdicts(2, only=["0004", "0005"])
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.3"])  # what sheet 1 was about
+        self.assertEqual(c.sheet_names(self.folder, "c01-01"), ["c01-01.2", "c01-01.3"])
+        self.assertNotIn("c01.0004", self.sheet(3))
+
+    def test_sheet_shows_lost_words_as_a_hint(self):
+        self.draft("[c01.0002] Restore one file every month when the job is idle.", self.GOOD[1])
+        c.make_sheets(self.folder)
+        self.assertIn("job is idle.\n  LOOK gone: only — Restore one file every month, but only when the job is idle.\n", self.sheet(1))
+        self.verdicts(_0002="OK Restore one file every month | Restore one file every month")
+        self.assertEqual(self.messages(c.check_verdicts), [])
 
     def test_later_edit_reopens_only_that_paragraph(self):
         c.make_sheets(self.folder)
@@ -977,6 +1041,104 @@ class Accuracy(Case):
         self.draft("[c01.0002] Restore a file monthly, only when the job is idle.", self.GOOD[1])
         c.build(self.folder, self.dir / "out")
         self.assertNotIn("Planted", c.report(self.folder, self.dir / "out"))
+
+    # checking the whole book again
+    def fix(self, n):
+        """The writer agrees with the issue on sheet n - 1, and a new checker is content."""
+        self.draft(*self.GOOD)
+        c.make_sheets(self.folder)
+        self.verdicts(n, only=["0002"])
+
+    def test_many_real_problems_ask_for_another_check(self):
+        self.raise_issue()
+        self.assertEqual(c.advice(self.folder), "")  # not finished yet
+        self.fix(2)
+        text = c.advice(self.folder)
+        self.assertIn("Full check 1: real problems in 1 of 4 paragraphs (25%)", text)
+        self.assertIn("recheck", text)
+        self.assertIn(f"recheck {self.folder.as_posix()}", c.status(self.folder, self.dir / "out"))
+
+    def test_withdrawn_issues_do_not_count(self):
+        self.raise_issue()
+        self.answer(1, "c01.0002 DISAGREE the next section says it")
+        c.make_sheets(self.folder)
+        self.verdicts(2, only=["0002"], _0002="OK only when the job is idle | Restore one file every month")
+        self.assertIn("real problems in 0 of 4", c.advice(self.folder))
+        self.assertNotIn("recheck", c.advice(self.folder))
+
+    def test_limit_of_real_problems(self):
+        self.raise_issue()
+        self.fix(2)
+        with mock.patch.object(c, "REPEAT_SHARE", .25):  # one in four is not more than one in four
+            self.assertNotIn("recheck", c.advice(self.folder))
+
+    def test_poor_catch_rate_asks_for_another_check(self):
+        self.plant()
+        self.verdicts(_0002="OK restore one file | restore one file")
+        c.make_sheets(self.folder)
+        self.verdicts(2, only=["0002"])
+        self.assertIn("0 of 1 planted errors caught", c.advice(self.folder))
+        self.assertIn("recheck", c.advice(self.folder))
+
+    def test_recheck_starts_over_and_counts_on_its_own(self):
+        self.raise_issue()
+        with self.assertRaisesRegex(c.BookError, "[Ff]inish"):
+            c.recheck(self.folder)
+        self.fix(2)
+        self.assertEqual(c.recheck(self.folder), 2)
+        self.assertIn("4 paragraphs need a check", self.messages()[0])
+        self.assertEqual(c.make_sheets(self.folder), ["c01-01.3"])
+        self.verdicts(3)
+        self.assertEqual(self.messages(), [])
+        text = c.advice(self.folder)
+        self.assertIn("Full check 2: real problems in 0 of 4", text)
+        self.assertNotIn("recheck", text)
+        c.build(self.folder, self.dir / "out")
+        text = c.report(self.folder, self.dir / "out")
+        self.assertIn("Paragraphs with a problem: 1 (1 fixed", text)  # the report adds up all checks
+        self.assertIn("Full check 2", text)
+
+    def test_recheck_gets_its_own_planted_errors(self):
+        self.plant()
+        self.verdicts(_0002="OK restore one file | restore one file")
+        c.make_sheets(self.folder)
+        self.verdicts(2, only=["0002"])
+        c.recheck(self.folder)
+        self.assertEqual(c.plant(self.folder), 1)
+        self.assertEqual((self.folder / "plant-2.txt").read_text("utf-8"), "[c01.0004+c01.0005] " + self.GOOD[1].split("] ")[1] + "\n")
+        c.write(self.folder / "planted-2.txt", self.GOOD[1].replace("Half", "Most"))
+        c.make_sheets(self.folder)
+        self.assertIn("Most of the forty", self.sheet(3))
+        self.assertNotIn("never", self.sheet(3))
+        self.verdicts(3, _0005="ISSUE Half of the forty teams | Most of the forty teams | half became most", _0004=self.OK["0004"])
+        c.make_sheets(self.folder)
+        self.verdicts(4, only=["0004", "0005"])
+        self.assertEqual(self.messages(), [])
+        self.assertIn("1 of 1 planted errors caught", c.advice(self.folder))
+        c.build(self.folder, self.dir / "out")
+        self.assertIn("Planted errors caught: 1 of 2 (missed: c01.0002)", c.report(self.folder, self.dir / "out"))
+
+    def test_estimate_of_what_was_missed(self):
+        now = {"c01-01": {f"c01.{n:04}": "short" for n in range(100)}}
+        for found, caught, left in ((20, 16, 6), (0, 20, 1), (4, 20, 1), (20, 5, 53)):
+            plants = {(f"c01.{n:04}",): ("a", "b") for n in range(20)}
+            a = c.Accuracy(now=now, found={f"c01.{n:04}": "was" for n in range(found)}, planted={k: n < caught for n, k in enumerate(plants)})
+            with self.subTest(found=found, caught=caught), mock.patch.object(c, "planted_errors", lambda *_: plants):
+                self.assertEqual(c.still_there(self.folder, a), left)
+
+    def test_it_ends_after_the_last_full_check(self):
+        for n in range(1, c.FULL_CHECKS + 1):
+            self.draft("[c01.0002] Restore one file every month.", self.GOOD[1])
+            with mock.patch.object(c, "LAST_ISSUE", 9):
+                name = c.make_sheets(self.folder)[0]
+                k = int(name.split(".")[1])
+                self.verdicts(k, _0002=self.ISSUE)
+                self.fix(k + 1)
+                text = c.advice(self.folder)
+                self.assertEqual("recheck" in text, n < c.FULL_CHECKS, text)
+                if n < c.FULL_CHECKS:
+                    c.recheck(self.folder)
+        self.assertIn("tell the user", text)
 
     # report and status
     def test_report_says_how_it_ended(self):
