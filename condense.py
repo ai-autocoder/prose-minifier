@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import html.entities
 import json
+import os
 import posixpath
 import re
 import sys
@@ -457,7 +458,7 @@ def write(path: Path, text: str) -> None:
 
 
 def read_info(work: Path) -> dict[str, str]:
-    """Where the original book is, and its checksum."""
+    """Where the original book is, seen from the work folder, and its checksum."""
     path = Path(work) / "book.json"
     try:
         info = json.loads(path.read_text("utf-8"))
@@ -482,7 +483,11 @@ def extract(epub: Path, root=Path("work")) -> Path:
         f"{ch.id}\t{ch.role}\t{sum(words(b.text) for b in ch.blocks)}\t{ch.title}\n" for ch in book.chapters))
     for folder in ("marks", "drafts"):
         (work / folder).mkdir(exist_ok=True)
-    write(work / "book.json", json.dumps({"source": str(epub), "sha256": sha}, ensure_ascii=False))  # last: marks it complete
+    try:
+        source = Path(os.path.relpath(epub, work.resolve())).as_posix()  # so that an example works on any computer
+    except ValueError:  # Windows: another drive
+        source = str(epub)
+    write(work / "book.json", json.dumps({"source": source, "sha256": sha}, ensure_ascii=False))  # last: marks it complete
     return work
 
 
@@ -504,7 +509,7 @@ def read_roles(work: Path) -> dict[str, str]:
 def open_work(work: Path) -> Book:
     roles = read_roles(work)
     info = read_info(work)
-    source = Path(info["source"])
+    source = (Path(work) / info["source"]).resolve()
     if not source.exists():
         raise BookError(f"The original book was not found at {source}")
     if hashlib.sha256(source.read_bytes()).hexdigest() != info["sha256"]:

@@ -6,3 +6,6 @@ samples/
 *.epub
 __pycache__/
 .superpowers/
+# finished examples of public-domain books
+!examples/**/work/
+!examples/**/*.epub

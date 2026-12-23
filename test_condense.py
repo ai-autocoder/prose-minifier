@@ -2,6 +2,7 @@ import hashlib
 import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -113,6 +114,12 @@ def texts(book):
     return [b.text for ch in book.chapters for b in ch.blocks]
 
 
+def contents(path):
+    """Every file in an EPUB, without the identifier: build makes a new one each time."""
+    with zipfile.ZipFile(path) as z:
+        return {n: re.sub(rb"urn:uuid:[0-9a-f-]{36}", b"urn:uuid:", z.read(n)) for n in z.namelist()}
+
+
 def titles(book):
     return [ch.title for ch in book.chapters]
 
@@ -214,6 +221,17 @@ class ReadBook(Case):
                     print(f"  {ch.id} {ch.role:5} {sum(c.words(b.text) for b in ch.blocks):6} {ch.title[:60]}")
 
 
+class Repository(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("git") and Path(__file__).with_name(".git").exists(), "not a git checkout")
+    def test_only_examples_may_hold_books(self):
+        def ignored(path):
+            return subprocess.run(["git", "check-ignore", "-q", "--no-index", path], cwd=Path(__file__).parent).returncode == 0
+        for path in ("book.epub", "samples/book.epub", "work/book/book.json", "output/book.epub", "trial/book.epub", "sub/work/a.txt"):
+            self.assertTrue(ignored(path), path)
+        for path in ("examples/book/book.epub", "examples/book/work/book.json", "examples/book/work/drafts/c01-01.txt"):
+            self.assertFalse(ignored(path), path)
+
+
 def para(n, word="word"):
     return "<p>" + " ".join([word] * n) + "</p>"
 
@@ -274,6 +292,21 @@ class Extract(Case):
         (self.dir / "A Book, 2nd ed.epub").unlink()
         with self.assertRaisesRegex(c.BookError, "not found"):
             c.open_work(work)
+
+    def test_source_is_relative_to_the_work_folder(self):
+        work = self.work()
+        self.assertEqual(c.read_info(work)["source"], "../../A Book, 2nd ed.epub")
+        moved = self.dir / "elsewhere"
+        moved.mkdir()
+        shutil.move(self.dir / "work", moved / "work")
+        shutil.move(self.dir / "A Book, 2nd ed.epub", moved)
+        self.assertEqual(len(c.open_work(moved / "work/a-book-2nd-ed").chapters), 2)
+
+    def test_absolute_source_still_works(self):
+        with mock.patch("os.path.relpath", side_effect=ValueError):  # Windows: the book is on another drive
+            work = self.work()
+        self.assertTrue(Path(c.read_info(work)["source"]).is_absolute())
+        self.assertEqual(len(c.open_work(work).chapters), 2)
 
     def test_role_edit_applies(self):
         work = self.work()
@@ -439,6 +472,15 @@ class Build(Case):
             uid = re.search(r'<dc:identifier id="uid">(.*?)<', opf)[1]
             self.assertEqual(uid == "urn:isbn:123", same)
             self.assertIn(uid, ncx)
+
+    def test_two_builds_differ_only_in_the_identifier(self):
+        work = self.condense("<p>a</p>", {"0001": "P"}, {"0001": "A"})
+        one, two = (c.build(work, self.dir / out) for out in ("one", "two"))
+        self.assertEqual(contents(one), contents(two))
+        with zipfile.ZipFile(one) as a, zipfile.ZipFile(two) as b:
+            self.assertEqual([n for n in a.namelist() if a.read(n) != b.read(n)], ["OEBPS/content.opf", "OEBPS/toc.ncx"])
+        (work / "drafts/c01-01.txt").write_text("[c01.0001] B\n", "utf-8")
+        self.assertNotEqual(contents(one), contents(c.build(work, self.dir / "three")))
 
     def test_archive_layout(self):
         work = self.condense({"a.xhtml": "<p>a</p>", "b.xhtml": "<p>b</p>"}, {"0001": "P"}, {"0001": "A"})
