@@ -55,19 +55,20 @@ def make_epub(path, files, toc, nav=False, extra={}):
     page = ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" '
             'xmlns:epub="http://www.idpf.org/2007/ops"><head><title>t</title></head><body>{}</body></html>')
     with zipfile.ZipFile(path, "w") as z:
-        z.writestr("mimetype", "application/epub+zip")
-        z.writestr("META-INF/container.xml",
-                   '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles>'
-                   '<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
-        z.writestr("OEBPS/content.opf", opf)
-        z.writestr("OEBPS/toc.ncx", ncx)
+        add = lambda name, data: z.writestr(zipfile.ZipInfo(name), data)  # a fixed date: the same book is the same file
+        add("mimetype", "application/epub+zip")
+        add("META-INF/container.xml",
+            '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container" version="1.0"><rootfiles>'
+            '<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
+        add("OEBPS/content.opf", opf)
+        add("OEBPS/toc.ncx", ncx)
         if nav:
             flat = "".join(f"<li><a href={link(t)}>{escape(l)}</a></li>" for _, l, t in toc)
-            z.writestr("OEBPS/nav.xhtml", page.format(f'<nav epub:type="toc"><ol>{flat}</ol></nav>'))
+            add("OEBPS/nav.xhtml", page.format(f'<nav epub:type="toc"><ol>{flat}</ol></nav>'))
         for n, body in files.items():
-            z.writestr("OEBPS/" + n, page.format(body))
+            add("OEBPS/" + n, page.format(body))
         for n, data in extra.items():
-            z.writestr(n if "/" in n else "OEBPS/" + n, data)
+            add(n if "/" in n else "OEBPS/" + n, data)
     return Path(path)
 
 
