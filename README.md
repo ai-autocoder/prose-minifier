@@ -119,7 +119,7 @@ Each row adds up to 100% of the chapter's words.
 These lengths are close together, and the script flags drafts far from a length it estimates from the labels. An earlier version of this page said that the flag might pull different books towards the same size. A test found no sign of that. Four writers condensed the same chunk of a chatty lecture, and four others the same chunk of a dense scientific book, half of them without the flag. Both books are in the public domain, so you can repeat the test:
 
 - **Chatty:** Lecture II of *The Chemical History of a Candle* by Michael Faraday, [Project Gutenberg no. 14474](https://www.gutenberg.org/ebooks/14474)
-- **Dense:** *The Origin of Species*, 6th edition, by Charles Darwin, [Project Gutenberg no. 2009](https://www.gutenberg.org/ebooks/2009)
+- **Dense:** 4,000 words from the middle of Chapter IV of *The Origin of Species*, 6th edition, by Charles Darwin, [Project Gutenberg no. 2009](https://www.gutenberg.org/ebooks/2009). `extract` names this chunk `c11-03`.
 
 | Text | Kept, with the flag | Kept, without the flag |
 |---|---:|---:|
