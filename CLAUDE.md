@@ -32,7 +32,7 @@ To continue a book that was started earlier, run `python condense.py status WORK
 
 `work/`, `output/`, `trial/`, `docs/` and `*.epub` hold book text or book titles and stay out of git. This repository is public: never commit the title, author or text of a real book, not even as an example or test data. Invent examples.
 
-**One exception: public-domain books used as an example or a test,** in `examples/`, and only when the user has chosen the book. If it comes from Project Gutenberg, first take out the header, the licence and every mention of the name, from the original as well as the short version. Never change a finished example by hand: a test rebuilds it and compares.
+**One exception: public-domain books used as an example or a test,** in `examples/`, and only when the user has chosen the book. If it comes from Project Gutenberg, first take out the header, the licence and every mention of the name, from the original as well as the short version. Never change a finished example by hand: a test rebuilds it and compares. The README may also name the public-domain books used in trials, but their text stays out.
 
 ## Rules
 

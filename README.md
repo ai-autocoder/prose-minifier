@@ -116,12 +116,15 @@ Words get cut in two ways: filler paragraphs are removed whole, and the paragrap
 
 Each row adds up to 100% of the chapter's words.
 
-These lengths are close together, and the script flags drafts far from a length it estimates from the labels. An earlier version of this page said that the flag might pull different books towards the same size. A test found no sign of that. Four writers condensed the same chunk of a chatty lecture, and four others the same chunk of a dense scientific book, half of them without the flag:
+These lengths are close together, and the script flags drafts far from a length it estimates from the labels. An earlier version of this page said that the flag might pull different books towards the same size. A test found no sign of that. Four writers condensed the same chunk of a chatty lecture, and four others the same chunk of a dense scientific book, half of them without the flag. Both books are in the public domain, so you can repeat the test:
+
+- **Chatty:** Lecture II of *The Chemical History of a Candle* by Michael Faraday, [Project Gutenberg no. 14474](https://www.gutenberg.org/ebooks/14474)
+- **Dense:** *The Origin of Species*, 6th edition, by Charles Darwin, [Project Gutenberg no. 2009](https://www.gutenberg.org/ebooks/2009)
 
 | Text | Kept, with the flag | Kept, without the flag |
 |---|---:|---:|
-| Chatty | 54.0%, 55.4% | 50.2%, 58.5% |
-| Dense | 89.5%, 90.5% | 90.5%, 90.9% |
+| Chatty (Faraday) | 54.0%, 55.4% | 50.2%, 58.5% |
+| Dense (Darwin) | 89.5%, 90.5% | 90.5%, 90.9% |
 
 So a dense text keeps about 90% and a chatty one 50 to 59%, with or without the flag. Neither chunk had a single filler paragraph, which means that the share of filler does not tell you how far a text will shrink. The run used to stop when a book had under 5% filler. Now it writes one trial chunk and looks at the length.
 
@@ -145,7 +148,7 @@ The first check looked excellent and was not. It caught what is easy to see, and
 
 **One verdict per sentence.** The second way still asked for one verdict per paragraph, and in a paragraph of 600 words a single good quote was enough to pass. The check now asks for a verdict on every sentence. Both ways were tried on the four short versions of each chunk above:
 
-| | Chatty text | Dense text |
+| | Chatty text (Faraday) | Dense text (Darwin) |
 |---|---:|---:|
 | Real problems known | 34 | 11 |
 | Found with one verdict per paragraph | 6 | 6 |
@@ -159,7 +162,7 @@ On the example book it caught 13 of 14 planted errors and found a real problem i
 
 The writers' instructions changed too: they now name the words that are never padding. One chapter of 79 paragraphs was written again with them. The first version, already reviewed once, turned out to have a real problem in 11 paragraphs. The new one, not reviewed yet, had 2 after one check. It is about 10% longer. One chapter is too little to be sure.
 
-The rebuild was tested on a 211,000-word public-domain book. With nothing cut, every word came back. With a third of the paragraphs removed, EPUBCheck found no errors that were not in the original.
+The rebuild was tested on the whole of the Darwin book, 211,000 words. With nothing cut, every word came back. With a third of the paragraphs removed, EPUBCheck found no errors that were not in the original.
 
 ## Use it
 
