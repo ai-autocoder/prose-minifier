@@ -47,13 +47,17 @@ flowchart TB
         E -- fails --> D
         E -- passes --> F[Review] --> G[Compare again]
     end
-    subgraph three [3. Make the new book]
+    subgraph three [3. Check the accuracy]
+        direction LR
+        J[Sheets] --> K[Compare with the original] -- issue --> L[Writer fixes or disagrees] --> J
+    end
+    subgraph four [4. Make the new book]
         direction LR
         H[Rebuild] --> I[Report]
     end
-    one --> two --> three
+    one --> two --> three --> four
     classDef script fill:#1f6feb,color:#fff,stroke:#1f6feb
-    class A,E,H,I script
+    class A,E,H,I,J script
 ```
 
 Blue steps are the script. The others are the agent.
@@ -62,6 +66,9 @@ Blue steps are the script. The others are the agent.
 - **Coverage is enforced.** If a draft skips a point, the check fails. If it still skips it after two fixes, the original paragraph goes back in, and the report says so.
 - **Invention is flagged.** Names and numbers that are not in the source are reported.
 - **The writer never reviews its own work.** A separate helper compares each chapter with the original.
+- **The final text is checked, with proof.** After the last edit, a new helper compares every paragraph with the original in both directions and quotes both sides. The script checks that the quotes are real. A later edit makes that paragraph, and only that one, unchecked again.
+- **The checker reports, the writer decides, a new checker confirms.** The checker changes nothing. The writer verifies each issue, then fixes it or says why not. If they cannot settle it, the original paragraph goes back in.
+- **The check is measured.** Up to 20 known errors are planted on the sheets the checkers read, never in the book, and the report says how many were caught.
 - **Every result is a file.** An interrupted run continues where it stopped.
 
 ## Results so far
@@ -99,6 +106,8 @@ The script also works on its own:
 python condense.py extract book.epub    # number the paragraphs, split into chunks
 python condense.py status WORK          # what is done, what is left
 python condense.py check WORK drafts    # find skipped points and invented names
+python condense.py sheets WORK          # put the short version next to the original
+python condense.py check WORK accuracy  # find paragraphs with an open issue or no check
 python condense.py build WORK           # write the new EPUB
 python condense.py report WORK          # length before and after, by chapter
 ```
@@ -107,7 +116,8 @@ python condense.py report WORK          # length before and after, by chapter
 
 ## Limits
 
-- **The script proves that a point is claimed, not that its meaning survived.** That depends on the reviewing agent, and no test covers it.
+- **The script proves that a point is claimed, not that its meaning survived.** That depends on the agents that review and check it. The planted errors measure how many mistakes they catch, but real mistakes can be harder to see than planted ones, so read the number as an upper limit.
+- The accuracy check is new. It has not been run on a real book yet, so there is no catch rate to report.
 - Only single chapters have been condensed so far, not yet a whole book.
 - EPUB only. Copy-protected files are refused.
 - Made for books you learn from, such as technical, science, history, business and academic books. Not for novels.
@@ -131,7 +141,10 @@ CLAUDE.md                       overview and rules for the agent
 ├── mark.md                     label each paragraph
 ├── compare.md                  find repeats and links between chapters
 ├── write.md                    write the short version
-└── review.md                   check it against the original
+├── review.md                   check it against the original
+├── plant.md                    plant known errors, to measure the check
+├── verify.md                   check the final text, with quotes as proof
+└── answer.md                   the writer answers each issue
 condense.py                     the script
 test_condense.py                its tests
 ```

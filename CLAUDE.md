@@ -19,11 +19,14 @@ To continue a book that was started earlier, run `python condense.py status WORK
 | `.claude/skills/condense-book/compare.md` | Find repeats and links between chapters, before and after writing |
 | `.claude/skills/condense-book/write.md` | Write the short version |
 | `.claude/skills/condense-book/review.md` | Check a chapter against the original |
-| `condense.py` | The script: `extract`, `check`, `build`, `report`, `status` |
+| `.claude/skills/condense-book/plant.md` | Plant known errors, to measure the accuracy check |
+| `.claude/skills/condense-book/verify.md` | Accuracy check: compare the final text with the original, report only |
+| `.claude/skills/condense-book/answer.md` | The writer verifies each issue, then fixes it or disagrees |
+| `condense.py` | The script: `extract`, `check`, `plant`, `sheets`, `build`, `report`, `status` |
 | `test_condense.py` | Its tests |
 | `.github/workflows/tests.yml` | Runs the tests on every push, on Linux and Windows |
 | `docs/superpowers/specs/` | The design: what was decided and why (only on this computer) |
-| `work/` | One folder per book: chunks, marks, plan, drafts |
+| `work/` | One folder per book: chunks, marks, plan, drafts, sheets, verdicts, answers |
 | `output/` | Finished books and their length reports |
 
 `work/`, `output/`, `trial/`, `docs/` and `*.epub` hold book text or book titles and stay out of git. This repository is public: never commit the title, author or text of a real book, not even as an example or test data. Invent examples.
