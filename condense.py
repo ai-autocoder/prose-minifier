@@ -1431,8 +1431,9 @@ def build(work: Path, out_dir=Path("output")) -> Path:
     parents = {child: parent for tree in book.trees.values() for parent in tree.iter() for child in parent}
     for d in drafts:
         first = by_id[d.ids[0]]
-        set_text(first.el, d.text, book.tokens)
-        dirty.add(first.file)
+        if len(d.ids) > 1 or d.text != first.text:  # when nothing changed, keep the markup, such as the style and id of a caption
+            set_text(first.el, d.text, book.tokens)
+        dirty.add(first.file)  # also when nothing changed: the index may have given the paragraph an id
     kept = {b.id for b in placed.values()}
     for b in blocks:
         if b.id in kept:

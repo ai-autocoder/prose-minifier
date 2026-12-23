@@ -401,6 +401,16 @@ class Build(Case):
         work = self.condense('<p><span class="big">old <i class="it">x</i></span></p>', {"0001": "P"}, {"0001": "new *y*"})
         self.assertIn(b'<p><span class="big">new <i class="it">y</i></span></p>', self.build(work).raw["OEBPS/a.xhtml"])
 
+    def test_unchanged_caption_keeps_its_markup(self):
+        caption = '<p><img src="fig1.png" alt="Fig. 1." aria-labelledby="caption1"/><br/> <span class="caption" id="caption1">Fig. 1.</span></p>'
+        work = self.work({"a.xhtml": caption + "<p>Wind, wind, wind.</p>"}, name="caption.epub", extra={"fig1.png": b"png"})
+        c.write(work / "marks/c01-01.txt", "c01.0001 E figure\nc01.0002 P wind")
+        text = c.open_work(work).blocks[0].text
+        c.write(work / "drafts/c01-01.txt", f"[c01.0001] {text}\n[c01.0002] Wind.")
+        page = self.build(work).raw["OEBPS/a.xhtml"].decode("utf-8")
+        self.assertIn('<span class="caption" id="caption1">Fig. 1.</span>', page)
+        self.assertIn("<p>Wind.</p>", page)
+
     def test_headings_images_and_tables_are_carried(self):
         body = '<h1>T</h1><p>x</p><div><img src="i.png" alt=""/></div><div><img src="j.png" alt=""/></div><table><tr><td>q</td></tr></table>'
         work = self.condense(body, {"0001": "H", "0002": "P", "0003": "E", "0004": "F", "0005": "P"}, {"0002": "y"})
@@ -549,6 +559,11 @@ class Index(Case):
 
     def entries(self, book):
         return ["".join(b.el.itertext()) for b in book.chapters[-1].blocks[1:]]
+
+    def test_links_into_a_file_where_no_text_changed(self):
+        texts = ["Opening words.", "Edith Arden took photos.", "ACME started small.", "Then it grew.", "ACME won.", "The end."]
+        book = self.index('<p>ACME, <a href="a.xhtml#page_2">2</a></p>', drafts={f"{i:04}": t for i, t in enumerate(texts, 1)})
+        self.assertEqual(self.lands_on(book), ["ACME started small."])
 
     def lands_on(self, book):
         links = [a for b in book.chapters[-1].blocks for a in b.el.iter() if c.tag(a) == "a" and a.get("href")]

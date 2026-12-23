@@ -60,6 +60,8 @@ The last chapter is instructions for repeating the experiments, with a size, a q
 
 The report estimates that 1 paragraph still has a problem nobody saw. That is probably too low. After the check had passed the whole book, reading three passages by hand found one more small loss: an explanation had kept its reason but lost its conclusion. It is fixed now.
 
+[EPUBCheck](https://www.w3.org/publishing/epubcheck/), the standard EPUB validator, finds no errors in either book.
+
 ## How it works
 
 ```mermaid
@@ -157,7 +159,7 @@ On the example book it caught 13 of 14 planted errors and found a real problem i
 
 The writers' instructions changed too: they now name the words that are never padding. One chapter of 79 paragraphs was written again with them. The first version, already reviewed once, turned out to have a real problem in 11 paragraphs. The new one, not reviewed yet, had 2 after one check. It is about 10% longer. One chapter is too little to be sure.
 
-The rebuild was tested on a 211,000-word public-domain book. With nothing cut, every word came back. With a third of the paragraphs removed, [EPUBCheck](https://www.w3.org/publishing/epubcheck/), the standard EPUB validator, found no errors that were not in the original.
+The rebuild was tested on a 211,000-word public-domain book. With nothing cut, every word came back. With a third of the paragraphs removed, EPUBCheck found no errors that were not in the original.
 
 ## Use it
 
@@ -189,6 +191,7 @@ python condense.py report WORK          # length before and after, by chapter
 - **Small losses will remain, probably more than the report estimates.** In the trials the check missed 9 of 34 real problems in one text and 4 of 11 in the other. Planted errors are easier: it caught 13 of 14 in the example book.
 - The limits for another full check (5%, 3 in 4) come from the first whole book, which was checked paragraph by paragraph. They may need adjusting.
 - The list of limiting words is English. In other languages the script gives no hints, and only the helpers look.
+- When a caption or paragraph is rewritten, the spans inside it are lost, with their styles and IDs. Text that did not change keeps its markup.
 - EPUB only. Copy-protected files are refused.
 - Made for books you learn from, such as technical, science, history, business and academic books. Not for novels.
 
