@@ -133,7 +133,7 @@ python condense.py report WORK          # length before and after, by chapter
 ## Limits
 
 - **The script proves that a point is claimed, not that its meaning survived.** That depends on the agents that review and check it. The planted errors measure how many mistakes they catch, but real mistakes can be harder to see than planted ones, so read the number as an upper limit.
-- **Some small losses will remain.** On the one book measured, a full check missed about 1 in 5 subtle errors. The report gives a rough estimate of what is left.
+- **Small losses will remain, probably more than the report estimates.** On the one book measured, a full check missed about 1 in 5 subtle errors, but those errors were planted. A later side-by-side comparison of four short versions of one lecture found that the check had missed most of the small real losses.
 - The limits for another full check (5%, 3 in 4) come from that one book and may need adjusting.
 - The list of limiting words is English. In other languages the script gives no hints, and only the helpers look.
 - EPUB only. Copy-protected files are refused.
